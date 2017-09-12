@@ -6,13 +6,13 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 # Installing #
 {|
 |-
-! Fedora, Red Hat, Mageia
+| Fedora, Red Hat, Mageia
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code>
 |- 
 | Ubuntu, Mint, Debian
 | <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
 |-
-! SUSE
+| SUSE
 | <code>$ sudo -s 'zypper update && zypper install evemu'</code>
 |-
 | Arch Linux, Antergos, Manjaro
