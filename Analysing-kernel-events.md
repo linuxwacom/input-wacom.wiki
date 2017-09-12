@@ -10,7 +10,7 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code>
 |- 
 | Ubuntu, Mint, Debian
-| style="background:#E8EFF8" | <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
+| <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
 |-
 ! SUSE
 | <code>$ sudo -s 'zypper update && zypper install evemu'</code>
