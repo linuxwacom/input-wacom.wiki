@@ -5,6 +5,8 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 
 # Installing #
 | -
+***
+
 | Fedora, Red Hat, Mageia
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code>
 | -
@@ -121,3 +123,29 @@ There are several ways to get around this:
 
 [[Category:DeveloperPages]]
 
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
