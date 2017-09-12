@@ -9,14 +9,14 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 ! Fedora, Red Hat, Mageia
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code>
 |- 
-! style="background:#E8EFF8" | Ubuntu, Mint, Debian
+| Ubuntu, Mint, Debian
 | style="background:#E8EFF8" | <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
 |-
 ! SUSE
 | <code>$ sudo -s 'zypper update && zypper install evemu'</code>
 |-
-! style="background:#E8EFF8" | Arch Linux, Antergos, Manjaro
-| style="background:#E8EFF8" | <code>$ sudo -s 'pacman -Sy && pacman -S evemu'</code>
+| Arch Linux, Antergos, Manjaro
+| <code>$ sudo -s 'pacman -Sy && pacman -S evemu'</code>
 |-
 ! Gentoo
 | <code>$ sudo -s 'emerge --sync && emerge evemu'</code>
