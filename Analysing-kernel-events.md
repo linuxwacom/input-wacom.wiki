@@ -4,23 +4,18 @@ This page describes how to view and analyze kernel events.
 The '''evemu-record''' tool can be used to capture input events from the kernel and display them in a human-readable form. Its often provided as part of a distribution's "evemu" or "evemu-tools" package, and is also available for compiling from source [http://cgit.freedesktop.org/evtest/ here]. This tool takes the place of '''evtest''', which is no longer maintained (but might be the only option for older distributions).
 
 # Installing #
-| -
-***
-
-| Fedora, Red Hat, Mageia
-| <code>$ sudo -s 'yum makecache && yum install evemu'</code>
-| -
-| Ubuntu, Mint, Debian
-| <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
-| -
-| SUSE
-| <code>$ sudo -s 'zypper update && zypper install evemu'</code>
-| -
-| Arch Linux, Antergos, Manjaro
-| <code>$ sudo -s 'pacman -Sy && pacman -S evemu'</code>
-| -
-! Gentoo
+| |
+| Fedora, Red Hat, Mageia | 
+| <code>$ sudo -s 'yum makecache && yum install evemu'</code> | 
+| Ubuntu, Mint, Debian | 
+| <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code> |
+| SUSE |
+| <code>$ sudo -s 'zypper update && zypper install evemu'</code> |
+| style="background:#E8EFF8" | Arch Linux, Antergos, Manjaro |
+| style="background:#E8EFF8" | <code>$ sudo -s 'pacman -Sy && pacman -S evemu'</code> |
+| Gentoo |
 | <code>$ sudo -s 'emerge --sync && emerge evemu'</code>
+| |
 
 
 # Capturing Events #
@@ -122,30 +117,3 @@ There are several ways to get around this:
 
 
 [[Category:DeveloperPages]]
-
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
