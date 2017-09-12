@@ -50,12 +50,12 @@ Once you have changed the code to your liking, commit. The simplest way to do so
   git commit -as
 
 We recommend to commit early and often and reduce the content of a commit to a single ''logical'' change. It is better to err on the side of too many commits, git makes it quite easy to squash two commits together. Git allows partial commits of the code, i.e. if you have made several changes to the code you can commit some hunks only.
-
+<pre>
   git add -p
   # follow the prompt to add the matching hunks
   git commit -s
   # write a proper commit message
-
+</pre>
 Repeat the steps above until everything is committed. Note that if you do commit partially, ensure that each commit builds separately.
 All commits that you intend to submit must be singed off (see [[SubmittingPatches]]).
 
