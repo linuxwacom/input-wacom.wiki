@@ -57,7 +57,7 @@ We recommend to commit early and often and reduce the content of a commit to a s
   # write a proper commit message
 </pre>
 Repeat the steps above until everything is committed. Note that if you do commit partially, ensure that each commit builds separately.
-All commits that you intend to submit must be singed off (see [[SubmittingPatches]]).
+All commits that you intend to submit must be singed off (see [[For-Developers:-Submitting-Patches]]).
 
 ## Creating a patch for submission ##
 <pre>
