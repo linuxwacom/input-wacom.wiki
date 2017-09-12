@@ -5,20 +5,18 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 
 # Installing #
 {|
-|-
-! Fedora, Red Hat, Mageia
+|- Fedora, Red Hat, Mageia
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code>
 |- 
-! style="background:#E8EFF8" | Ubuntu, Mint, Debian
-| style="background:#E8EFF8" | <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
-|-
-! SUSE
+| Ubuntu, Mint, Debian
+| <code>$ sudo -s 'apt-get update && apt-get install evemu-tools'</code>
+|
+|- SUSE
 | <code>$ sudo -s 'zypper update && zypper install evemu'</code>
 |-
 ! style="background:#E8EFF8" | Arch Linux, Antergos, Manjaro
 | style="background:#E8EFF8" | <code>$ sudo -s 'pacman -Sy && pacman -S evemu'</code>
-|-
-! Gentoo
+|- Gentoo
 | <code>$ sudo -s 'emerge --sync && emerge evemu'</code>
 |}
 
