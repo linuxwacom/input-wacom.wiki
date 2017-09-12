@@ -10,7 +10,7 @@ Any patch that meets these requirements can be sent to the [https://lists.source
 
 ## Signing off your patch ##
 A ''Signed-off-by:'' tag in your commit message certifies that you wrote it or
-otherwise have the right to pass it on as a open-source patch. For more information on this tag see [http://lxr.linux.no/linux/Documentation/SubmittingPatches the kernel's Documentation/SubmittingPatches] guidelines.
+otherwise have the right to pass it on as a open-source patch. For more information on this tag see the [kernel guidelines] (https://www.kernel.org/doc/html/v4.12/process/submitting-patches.html).
 
 
 ## Commit message format ##
