@@ -130,8 +130,5 @@ The git-request pull command creates a template email that you can send to someo
 <pre>
   git request-pull origin/master git://myserver.org/path/to/repo.git myfeature
 </pre>
- 
-{{Warning|reason=Never rebase after a pull request! Wait until your branch is pulled, then pull from the other one before starting development.}}
 
-
-[[Category:DeveloperPages]]
+> Warning-Never rebase after a pull request! Wait until your branch is pulled, then pull from the other one before starting development.
