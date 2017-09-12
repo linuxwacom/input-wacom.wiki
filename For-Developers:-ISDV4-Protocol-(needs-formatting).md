@@ -27,15 +27,15 @@ The approach taken by Linux wacom_w8001 driver to initializing a serial device i
 
 This sequence assumes attachdevice has already been executed to set baudrate correctly to either 38400 or 19200.
 
-# Send STOP command to the tablet (ISDV4_STOP)
-# Wait 250 ms
-# Read and discard any old data on line
-# Send query command (ISDV4_QUERY) 
-# Wait for query response
-# Parse valid response to find features of tablet PC.
-# Send touch query command (ISDV4_TOUCH_QUERY).
-# If valid touch response, parse to find features of touchscreen.
-# Send start command (ISDV4_START) when ready to receive coordinate data.
+* Send STOP command to the tablet (ISDV4_STOP)
+* Wait 250 ms
+* Read and discard any old data on line
+* Send query command (ISDV4_QUERY) 
+* Wait for query response
+* Parse valid response to find features of tablet PC.
+* Send touch query command (ISDV4_TOUCH_QUERY).
+* If valid touch response, parse to find features of touchscreen.
+* Send start command (ISDV4_START) when ready to receive coordinate data.
 
 == Format of Packets ==
 
