@@ -3,7 +3,7 @@
 ## lsusb method ##
 First find your VID:PID:
 
-<code>
+<pre>
      $lsusb
      Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
      Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
@@ -16,14 +16,14 @@ First find your VID:PID:
      Bus 003 Device 009: ID 056a:0357 Wacom Co., Ltd 
      Bus 003 Device 002: ID 093a:2510 Pixart Imaging, Inc. Optical Mouse
      Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-</code>
+</pre>
 Your Wacom VID:PID will start with "056a". You may have two listings for one Wacom device, in that case you want to select the VID:PID of the Pen device for the serial number. For the firmware select the pen or touch device as appropriate.
 
 I will use 056a:357 as my example VID:PID below.
 
 Now use 'lsusb' to get more information about the device.
 
-<code>
+<pre>
  $sudo lsusb -vd 056a:0357 | head -n 20
  Bus 003 Device 009: ID 056a:0357 Wacom Co., Ltd 
  Device Descriptor:
@@ -44,13 +44,13 @@ Now use 'lsusb' to get more information about the device.
   Configuration Descriptor:
     bLength                 9
     bDescriptorType         2
-</code>
+</pre>
 
 In the output above, the firmware version is 1.26 ("bcdDevice") and the serial is 6KQS0A1000014 ("iSerial").
 
 ## sysfs method ##
 Here are the steps to find your serial number in sysfs:
-<code>
+<pre>
  $cd /sys/bus/hid/drivers/wacom/
  $ ls
  0003:056A:0357.0011  bind  module  new_id  uevent  unbind
@@ -64,10 +64,10 @@ Here are the steps to find your serial number in sysfs:
  device        id      name      power  subsystem   uniq
  $ cat uniq
  6KQS0A1000014
-
+</pre>
 ## libudev method ##
 You can also use libudev to find the serial number programmatically. The output below is from the first example at http://www.signal11.us/oss/udev/
-<code>
+<pre>
  $ ./udev_example 
  Device Node Path: /dev/hidraw0
    VID/PID: 093a 2510
@@ -89,4 +89,4 @@ You can also use libudev to find the serial number programmatically. The output 
    Lite-On Technology Corp.
    USB Multimedia Keyboard
    serial: (null)
-</code>
+</pre>
