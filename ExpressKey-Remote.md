@@ -1,4 +1,4 @@
-#Resetting the ExpressKey Remote on Linux#
+# Resetting the ExpressKey Remote on Linux #
 You may occasionally find that you need to reset your ExpressKey Remote (EKR) to get 
 it to work properly. These steps will reset the EKR and hopefully fix your problem.
 
@@ -34,7 +34,7 @@ $ echo '*' > unpair_remote<br>
 
 After that you'll have to repair your remote (see below).
 
-#Pairing the ExpressKey Remote#
+# Pairing the ExpressKey Remote #
 
 "How do I pair the ExpressKey Remote? [1]
 
