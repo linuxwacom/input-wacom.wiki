@@ -4,7 +4,7 @@ This page describes how to view and analyze kernel events.
 The '''evemu-record''' tool can be used to capture input events from the kernel and display them in a human-readable form. Its often provided as part of a distribution's "evemu" or "evemu-tools" package, and is also available for compiling from source [http://cgit.freedesktop.org/evtest/ here]. This tool takes the place of '''evtest''', which is no longer maintained (but might be the only option for older distributions).
 
 # Installing #
-| Commands |
+| Distro Specific Commands |
 | ------ |
 | Fedora, Red Hat, Mageia | 
 | <code>$ sudo -s 'yum makecache && yum install evemu'</code> | 
