@@ -180,7 +180,9 @@ When you examine the longer 60-wacom.rules you'll see a similar script being run
 
 Enter ''lsusb'' in a terminal and examine the Wacom line.  That will contain the tablet's product ID.  Simply duplicate a line in the table similar to your model tablet, adding it below the last entry in the table of matches.  Or if you don't recognize which is the last entry, above the line:
 
-  # Convenience links for the common case of a single tablet.  We could do just this:
+  ## Convenience links for the common case of a single tablet. ##
+
+We could do just this:
 
 There's a slight change as the ''lusb'' will ouput the product ID as 0xd1 while the table uses 00d1, for example.  Use your tablet's product ID.  Then enter a short distinctive description of your tablet to ''SYMLINK+="input/tablet-''  closing with a quote and not using any spaces.  If you have a touch device then you use the ''SYMLINK="input/tablet-''  version, closing with ''-$env{WACOM_TYPE}"''.  Not very complicated is it?
 
