@@ -1,4 +1,4 @@
-Before reading this wiki page we advise you first read [[Kernel Input Event Overview]].
+>Before reading this wiki page we advise you first read [[Kernel Input Event Overview]].
 
 This page describes how to view and analyze kernel events.
 
