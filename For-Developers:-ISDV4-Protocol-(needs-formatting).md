@@ -6,20 +6,13 @@ Compared to the Serial Protocol 4/5 communication protocol, the ISDV4 protocol s
 
 ### Summary of Known Command/Requests ###
 
-| border="1" |
-! Request string !! Description|
-|-|
-| * || ISDV4_QUERY - Query stylus configuration data (expects a response)|
-|-|
-| % || ISDV4_TOUCH_QUERY - Query touchscreen configuration data (expects a response)|
-|-|
-| 0 || ISDV4_STOP - Stop sending coordinates|
-|-|
-| 1 || ISDV4_START - Start sending coordinates|
-|-|
-| & || ISDV4_RESET - Touch panel reset request|
-|-|
-||
+| Request string| Description|
+|-|-|
+| * | ISDV4_QUERY - Query stylus configuration data (expects a response)|
+| % | ISDV4_TOUCH_QUERY - Query touchscreen configuration data (expects a response)|
+| 0 | ISDV4_STOP - Stop sending coordinates|
+| 1 | ISDV4_START - Start sending coordinates|
+| & | ISDV4_RESET - Touch panel reset request|
 
 ## Initialization  ##
 
@@ -47,57 +40,32 @@ Response and Event packets are differentiated by the Control bit (bit 6) in the 
 
 | Byte|Bits|Description|
 |--|--|--|
-| 0 || 7 || Always 1 -- marks beginning of packet|
-|-|
-|   || 6 || Always 1 - indicates control packet|
-|-|
-|   || 0-5 || Data ID|
-|-|
-| 1 || 7 || Always 0|
-|-|
-|   || 0-6 || Max X (bits 7-13 of X coordinate)|
-|-|
-| 2 || 7 || Always 0|
-|-|
-|   || 2-6 || Max X (bits 2-6 of X coordinate)|
-|-|
-| 3 || 7 || Always 0|
-|-|
-|   || 0-6 || Max Y (bits 7-13 of Y coordinate)|
-|-|
-| 4 || 7 || Always 0|
-|-|
-|   || 2-6 || Max Y (bits 2-6 of Y coordinate)|
-|-|
-| 5 || 7 || Always 0|
-|-|
-|   || 0-6 || Max Pressure (bits 0-6 of Pressure).|
-|-|
-| 6 || 7 || Always 0 |
-|-|
-|   || 5-6 || Max X (bits 0-1 of X coordinate)|
-|-|
-|   || 3-4 || Max Y (bits 0-1 of Y coordinate)|
-|-|
-|   || 0-2 || Max Pressure (bits 7-9 of Pressure)|
-|-|
-| 7 || 7 || Always 0|
-|-|
-|   || 0-6 || Max Y Tilt|
-|-|
-| 8 || 7 || Always 0|
-|-|
-|   || 0-6 || Max X Tilt|
-|-|
-| 9 || 7 || Always 0|
-|-|
-|   || 0-6 || Version (bits 14-7)|
-|-|
-| 10 || 7 || Always 0|
-|-|
-|   || 0-6 || Version (bits 0-6)|
-|-|
-|}|
+| 0 | 7 | Always 1 -- marks beginning of packet|
+|   | 6 | Always 1 - indicates control packet|
+|   | 0-5 | Data ID|
+| 1 | 7 | Always 0|
+|   | 0-6 | Max X (bits 7-13 of X coordinate)|
+| 2 | 7 | Always 0|
+|   | 2-6 | Max X (bits 2-6 of X coordinate)|
+| 3 | 7 | Always 0|
+|   | 0-6 | Max Y (bits 7-13 of Y coordinate)|
+| 4 | 7 | Always 0|
+|   | 2-6 | Max Y (bits 2-6 of Y coordinate)|
+| 5 | 7 | Always 0|
+|   | 0-6 | Max Pressure (bits 0-6 of Pressure).|
+| 6 | 7 | Always 0 |
+|   | 5-6 | Max X (bits 0-1 of X coordinate)|
+|   | 3-4 | Max Y (bits 0-1 of Y coordinate)|
+|   | 0-2 | Max Pressure (bits 7-9 of Pressure)|
+| 7 | 7 | Always 0|
+|   | 0-6 | Max Y Tilt|
+| 8 | 7 | Always 0|
+|   | 0-6 | Max X Tilt|
+| 9 | 7 | Always 0|
+|   | 0-6 | Version (bits 14-7)|
+| 10 | 7 | Always 0|
+|   | 0-6 | Version (bits 0-6)|
+
 
 Tilt support is optional.  It is supported by device when both Tilt X and Tilt Y values are non-zero.
 
@@ -105,57 +73,32 @@ Tilt support is optional.  It is supported by device when both Tilt X and Tilt Y
 
 | Byte|Bits|Description|
 |--|--|--|
-| 0 || 7 || Always 1 -- marks beginning of packet|
-|-|
-|   || 6 || Always 1 - indicates control packet|
-|-|
-|   || 0-5 || Data ID|
-|-|
-| 1 || 7 || Always 0|
-|-|
-|   || 0-6 || Touch panel resolution|
-|-|
-| 2 || 7 || Always 0 |
-|-|
-|   || 5-6 || Max X (bits 0-1 of X coordinate)|
-|-|
-|   || 3-4 || Max Y (bits 0-1 of Y coordinate)|
-|-|
-|   || 0-2 || Sensor ID|
-|-|
-| 3 || 7 || Always 0|
-|-|
-|   || 0-6 || Max X (bits 7-13 of X coordinate)|
-|-|
-| 4 || 7 || Always 0|
-|-|
-|   || 2-6 || Max X (bits 2-6 of X coordinate)|
-|-|
-| 5 || 7 || Always 0|
-|-|
-|   || 0-6 || Max Y (bits 7-13 of Y coordinate)|
-|-|
-| 6 || 7 || Always 0|
-|-|
-|   || 2-6 || Max Y (bits 2-6 of Y coordinate)|
-|-|
-| 7 || 7 || Always 0|
-|-|
-|   || 0-6 || Capacitance resolution|
-|-|
-| 8 || 7 || Always 0|
-|-|
-|   || 0-6 || Reserved|
-|-|
-| 9 || 7 || Always 0|
-|-|
-|   || 0-6 || Version (bits 14-7)|
-|-|
-| 9 || 7 || Always 0|
-|-|
-|   || 0-6 || Version (bits 0-6)|
-|-|
-|}|
+| 0 | 7 | Always 1 -- marks beginning of packet|
+|   | 6 | Always 1 - indicates control packet|
+|   | 0-5 | Data ID|
+| 1 | 7 | Always 0|
+|   | 0-6 | Touch panel resolution|
+| 2 | 7 | Always 0 |
+|   | 5-6 | Max X (bits 0-1 of X coordinate)|
+|   | 3-4 | Max Y (bits 0-1 of Y coordinate)|
+|   | 0-2 | Sensor ID|
+| 3 | 7 | Always 0|
+|   | 0-6 | Max X (bits 7-13 of X coordinate)|
+| 4 | 7 | Always 0|
+|   | 2-6 | Max X (bits 2-6 of X coordinate)|
+| 5 | 7 | Always 0|
+|   | 0-6 | Max Y (bits 7-13 of Y coordinate)|
+| 6 | 7 | Always 0|
+|   | 2-6 | Max Y (bits 2-6 of Y coordinate)|
+| 7 | 7 | Always 0|
+|   | 0-6 | Capacitance resolution|
+| 8 | 7 | Always 0|
+|   | 0-6 | Reserved|
+| 9 | 7 | Always 0|
+|   | 0-6 | Version (bits 14-7)|
+| 9 | 7 | Always 0|
+|   | 0-6 | Version (bits 0-6)|
+
 
 Some older touchscreens reported zero for X/Y and these need to default to 1024 maximums and a panel resolution of 10.  If these same touchscreens report a panel resolution then the maximum X/Y can be computed by (1 << panel resolution).
 
@@ -167,57 +110,32 @@ This should be decided when first coming into proximity.  If decided its an eras
 
 | Byte|Bits|Description|
 |--|--|--|
-| 0 || 7 || Always 1 -- marks beginning of packet|
-|-|
-|   || 6 || Always 0 - indicates event packet|
-|-|
-|   || 5 || Proximity|
-|-|
-|   || 3-4 || Reserved|
-|-|
-|   || 2 || Side Button 2/Eraser pressed|
-|-|
-|   || 1 || Side Button 1 pressed|
-|-|
-|   || 0 || Tip pressed|
-|-|
-| 1 || 7 || Always 0|
-|-|
-|   || 0-6 || X (bits 7-13 of X coordinate)|
-|-|
-| 2 || 7 || Always 0|
-|-|
-|   || 2-6 || X (bits 2-6 of X coordinate)|
-|-|
-| 3 || 7 || Always 0|
-|-|
-|   || 0-6 || Y (bits 7-13 of Y coordinate)|
-|-|
-| 4 || 7 || Always 0|
-|-|
-|   || 2-6 || Y (bits 2-6 of Y coordinate)|
-|-|
-| 5 || 7 || Always 0 |
-|-|
-|   || 0-6 || Pressure (bits 0-6 of Pressure)|
-|-|
-| 6 || 7 || Always 0 |
-|-|
-|   || 5-6 || X (bits 0-1 of X coordinate)|
-|-|
-|   || 3-4 || Y (bits 0-1 of Y coordinate)|
-|-|
-|   || 0-2 || Pressure (bits 7-9 of Pressure)|
-|-|
-| 7 || 7 || Always 0|
-|-|
-|   || 0-6 || Y Tilt|
-|-|
-| 8 || 7 || Always 0|
-|-|
-|   || 0-6 || X Tilt|
-|-|
-|}|
+| 0 | 7 | Always 1 -- marks beginning of packet|
+|   | 6 | Always 0 - indicates event packet|
+|   | 5 | Proximity|
+|   | 3-4 | Reserved|
+|   | 2 | Side Button 2/Eraser pressed|
+|   | 1 | Side Button 1 pressed|
+|   | 0 | Tip pressed|
+| 1 | 7 | Always 0|
+|   | 0-6 | X (bits 7-13 of X coordinate)|
+| 2 | 7 | Always 0|
+|   | 2-6 | X (bits 2-6 of X coordinate)|
+| 3 | 7 | Always 0|
+|   | 0-6 | Y (bits 7-13 of Y coordinate)|
+| 4 | 7 | Always 0|
+|   | 2-6 | Y (bits 2-6 of Y coordinate)|
+| 5 | 7 | Always 0 |
+|   | 0-6 | Pressure (bits 0-6 of Pressure)|
+| 6 | 7 | Always 0 |
+|   | 5-6 | X (bits 0-1 of X coordinate)|
+|   | 3-4 | Y (bits 0-1 of Y coordinate)|
+|   | 0-2 | Pressure (bits 7-9 of Pressure)|
+| 7 | 7 | Always 0|
+|   | 0-6 | Y Tilt|
+| 8 | 7 | Always 0|
+|   | 0-6 | X Tilt|
+
 
 ## Touch Event Packets ##
 
@@ -229,63 +147,34 @@ Capacitance is not currently used by any drivers.  It could be used as an approx
 
 | Byte|Bits|Description|
 |--|--|--|
-| 0 || 7 || Always 1 -- marks beginning of packet|
-|-|
-|   || 6 || Always 0 - indicates event packet|
-|-|
-|   || 0-5 || Reserved|
-|-|
-|   || 1 || 2nd finger touch|
-|-|
-|   || 0 || 1st finger touch|
-|-|
-| 1 || 7 || Always 0|
-|-|
-|   || 0-6 || X (bits 7-13 of X coordinate)|
-|-|
-| 2 || 7 || Always 0 |
-|-|
-|   || 0-6 || X (bits 0-6 of X coordinate)|
-|-|
-| 3 || 7 || Always 0|
-|-|
-|   || 0-6 || Y (bits 7-13 of Y coordinate)|
-|-|
-| 4 || 7 || Always 0 |
-|-|
-|   || 0-6 || Y (bits 0-6 of Y coordinate)|
-|-|
-| 5 || 7 || Always 0|
-|-|
-|   || 0-6 || Capacitance (bits 7-13 of ouch capacitance)|
-|-|
-| 6 || 7 || Always 0 |
-|-|
-|   || 0-6 || Capacitance (bits 0-6 of Touch capacitance)|
-|-|
-| 7 || 7 || Always 0|
-|-|
-|   || 0-6 || X (bits 7-13 of X coordinate)|
-|-|
-| 8 || 7 || Always 0 |
-|-|
-|   || 0-6 || X (bits 0-6 of X coordinate)|
-|-|
-| 9 || 7 || Always 0|
-|-|
-|   || 0-6 || Y (bits 7-13 of Y coordinate)|
-|-|
-| 10 || 7 || Always 0 |
-|-|
-|   || 0-6 || Y (bits 0-6 of Y coordinate)|
-|-|
-| 11 || 7 || Always 0|
-|-|
-|   || 0-6 || Capacitance (bits 7-13 of ouch capacitance)|
-|-|
-| 12 || 7 || Always 0 |
-|-|
-|   || 0-6 || Capacitance (bits 0-6 of Touch capacitance)|
-|-|
-|||
+| 0 | 7 | Always 1 -- marks beginning of packet|
+|   | 6 | Always 0 - indicates event packet|
+|   | 0-5 | Reserved|
+|   | 1 | 2nd finger touch|
+|   | 0 | 1st finger touch|
+| 1 | 7 | Always 0|
+|   | 0-6 | X (bits 7-13 of X coordinate)|
+| 2 | 7 | Always 0 |
+|   | 0-6 | X (bits 0-6 of X coordinate)|
+| 3 | 7 | Always 0|
+|   | 0-6 | Y (bits 7-13 of Y coordinate)|
+| 4 | 7 | Always 0 |
+|   | 0-6 | Y (bits 0-6 of Y coordinate)|
+| 5 | 7 | Always 0|
+|   | 0-6 | Capacitance (bits 7-13 of ouch capacitance)|
+| 6 | 7 | Always 0 |
+|   | 0-6 | Capacitance (bits 0-6 of Touch capacitance)|
+| 7 | 7 | Always 0|
+|   | 0-6 | X (bits 7-13 of X coordinate)|
+| 8 | 7 | Always 0 |
+|   | 0-6 | X (bits 0-6 of X coordinate)|
+| 9 | 7 | Always 0|
+|   | 0-6 | Y (bits 7-13 of Y coordinate)|
+| 10 | 7 | Always 0 |
+|   | 0-6 | Y (bits 0-6 of Y coordinate)|
+| 11 | 7 | Always 0|
+|   | 0-6 | Capacitance (bits 7-13 of ouch capacitance)|
+| 12 | 7 | Always 0 |
+|   | 0-6 | Capacitance (bits 0-6 of Touch capacitance)|
+
 
