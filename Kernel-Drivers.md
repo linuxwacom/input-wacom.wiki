@@ -1,42 +1,15 @@
+Last Edit February 2012
+
 There exist a number of different kernel drivers that work with Wacom hardware.
 
-{| border="1" cellpadding="3" class="wikitable"
-|-
-! Interface
-! Driver
-! Module Name
-! Location
-|-
-| USB
-| wacom.ko
-| wacom
-| Upstream
-|-
-| Bluetooth
-| wacom-hid.ko
-| ???
-| Upstream
-|-
-| Serial (ISDv4)
-| wacom_w8001.ko
-| w8001
-| Upstream
-|-
-| Serial (Protocol 4)
-| wacom_serial.ko
-| ???
-| http://cipht.net/2011/07/02/wacom_serial-initial-release.html
-|-
-| Serial (Protocol 5)
-| wacom_serial5.ko
-| ???
-| https://github.com/RoaldFre/wacom_serial5
-|-
-| I2C
-| wacom_i2c.ko
-| wacom_i2c
-| Posted to input-wacom mailinglist
-|}
+| Interface|Driver|Module Name|Location|
+|-|-|-|-|
+| USB| wacom.ko| wacom| Upstream|
+| Bluetooth| wacom-hid.ko| ???|Upstream|
+| Serial (ISDv4)|wacom_w8001.ko|w8001|Upstream|
+| Serial (Protocol 4)|wacom_serial.ko|???|http://cipht.net/2011/07/02/wacom_serial-initial-release.html|
+| Serial (Protocol 5)|wacom_serial5.ko|???| https://github.com/RoaldFre/wacom_serial5|
+| I2C|wacom_i2c.ko| wacom_i2c|Posted to input-wacom mailinglist|
 
 
 ## wacom.ko ##
