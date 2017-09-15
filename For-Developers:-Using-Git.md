@@ -76,7 +76,7 @@ These patches are now ready for submission ([[For-Developers:-Submitting-Patches
 * http://www.freedesktop.org/wiki/Infrastructure/git/Developers freedesktop.org's git tutorial provides the same use-cases that apply to xf86-input-wacom development.
 
 # Advanced topics #
-The following are advanced topic for using git. Before attemping any of these, we recommend reading the [[For-Developers:-Using-Git#recommended-reading]] first and getting familiar with git. This section is more a quick reminder and an outline of how we handle things in the linuxwacom project than a real tutorial.
+The following are advanced topic for using git. Before attemping any of these, we recommend reading the [[recommended reading |For-Developers:-Using-Git#recommended-reading]] first and getting familiar with git. This section is more a quick reminder and an outline of how we handle things in the linuxwacom project than a real tutorial.
 
 ## Using branches ##
 If you are working on a specific feature-set, we recommend the use of feature branches. This way, feature-specific patches are contained and easy to review. Plus, branches make it easier for the maintainer to pull a swath of patches into the main repository. To create a branch from the current HEAD, use
