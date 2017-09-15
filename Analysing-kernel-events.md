@@ -2,9 +2,9 @@
 
 This page describes how to view and analyze kernel events.
 
-The '''evemu-record''' tool can be used to capture input events from the kernel and display them in a human-readable form. Its often provided as part of a distribution's "evemu" or "evemu-tools" package, and is also available for compiling from source [http://cgit.freedesktop.org/evtest/ here]. This tool takes the place of '''evtest''', which is no longer maintained (but might be the only option for older distributions).
+The '''evemu-record''' tool can be used to capture input events from the kernel and display them in a human-readable form. Its often provided as part of a distribution's "evemu" or "evemu-tools" package, and is also available for compiling from source [here](http://cgit.freedesktop.org/evtest/). This tool takes the place of '''evtest''', which is no longer maintained (but might be the only option for older distributions).
 
-# Installing #
+## Installing ##
 | Distro Specific Commands |
 | ------ |
 | Fedora, Red Hat, Mageia | 
@@ -25,7 +25,7 @@ To capture events with '''evemu-record''', simply run the command as root or wit
 
 If you are using the older '''evtest''' command, a list of devices will not be printed out for you to choose from. Instead, you will need to provide an appropriate device node on the command line. If you are unsure what device to use, you can examine the contents of ''/proc/bus/input/devices''. The "Handlers" line for each listed device defines what device node should be used (e.g. Handlers#"event14 mouse3" indicates that you should use ''/dev/input/event14'').
 
-'''Note: If you are running xf86-input-wacom 0.17.0 or earlier, neither evemu-record nor evtest will be able to run while the X driver is running. See "[[#Disabling the X driver|Disabling the X driver]]" below if necessary.'''
+'''Note: If you are running xf86-input-wacom 0.17.0 or earlier, neither evemu-record nor evtest will be able to run while the X driver is running. See "[[disabling the x driver|Analysing-kernel-events#disabling-the-x-driver]]" below if necessary.'''
 
 = Analyzing Output #
 The output below is shortened for brevity.
@@ -107,15 +107,12 @@ E: 0.022000 0000 0000 0000      # ------------ SYN_REPORT (0) ----------
 
 ''SYN_REPORT'' divides the different hardware events. i.e in the above output, you can see three event frames. The events themselves update various axes (x, y, distance, etc.). The output itself is mostly self-explanatory.
 
-If you don't see any events, the most common cause is that you forgot to [[#Disabling the X driver|disable the X driver]]. If you are sure you have done so, the kernel driver does not work with your model. You need to [[Submitting Bugs|submit a bug]].
+If you don't see any events, the most common cause is that you forgot to [[disable the x driver|Analysing-kernel-events#disabling-the-x-driver]]. If you are sure you have done so, the kernel driver does not work with your model. You need to [[submit a bug]].
 
-# Disabling the X driver #
+## Disabling the X driver ##
 Older versions of the X driver (xf86-input-wacom 0.17 and earlier) tell the kernel that it would like to "grab" the device file for exclusive access. Once the grab is established, only a single process (the X server) will receive events from that device. Thus, if you run evemu-record or evtest from within X, you will see device information, but no events will be printed out.
 
 There are several ways to get around this:
 * VT switch away by pressing Ctrl+Alt+F1. This puts you on a TTY where you can log in and run evtest from. To get back to X, press Ctrl+Alt+F7. Note that distributions use TTYs differently, so you may have to cycle through the various Fx keys to find the right ones. This is the recommended method. It is fast and does not destroy your session.
 * Disable the device in X by running ''xinput set-prop "device name" "Device Enabled" 0''. Note that you need to do this for all tools (stylus, eraser, etc.).
 * Stop X. Usually this can be achieved by switching into runlevel 3 with ''sudo init 3''. Note that this will close your session.
-
-
-[[Category:DeveloperPages]]
