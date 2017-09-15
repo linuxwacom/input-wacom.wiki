@@ -3,14 +3,14 @@ A patch that is suitable for merging has to meet a number of formal requirements
 * it must be signed off
 * it must have a single-line subject (less than 72 characters)
 * it must have a meaningful commit message
-* The driver must pass [[''make check''|TestSuite]]
+* If applicable, the driver must pass [<code>make check</code>](https://github.com/linuxwacom/xf86-input-wacom/wiki/Test-Suite)
 
-Any patch that meets these requirements can be sent to the [https://lists.sourceforge.net/lists/listinfo/linuxwacom-devel linuxwacom-devel] mailing list for review and merging. Below is more information on each of these three points.
+Any patch that meets these requirements can be sent to the [linuxwacom-devel](https://lists.sourceforge.net/lists/listinfo/linuxwacom-devel)  mailing list for review and merging. Below is more information on each of these three points.
 
 
 ## Signing off your patch ##
 A ''Signed-off-by:'' tag in your commit message certifies that you wrote it or
-otherwise have the right to pass it on as a open-source patch. For more information on this tag see the [kernel guidelines] (https://www.kernel.org/doc/html/v4.12/process/submitting-patches.html).
+otherwise have the right to pass it on as a open-source patch. For more information on this tag see the [kernel guidelines](https://www.kernel.org/doc/html/v4.12/process/submitting-patches.html).
 
 
 ## Commit message format ##
@@ -53,6 +53,3 @@ Changes to previous version:
 [...]
 </pre>
 
-
-
-[[Category:DeveloperPages]]
