@@ -27,7 +27,7 @@ If you are using the older '''evtest''' command, a list of devices will not be p
 
 '''Note: If you are running xf86-input-wacom 0.17.0 or earlier, neither evemu-record nor evtest will be able to run while the X driver is running. See "[[disabling the x driver|Analysing-kernel-events#disabling-the-x-driver]]" below if necessary.'''
 
-= Analyzing Output #
+# Analyzing Output #
 The output below is shortened for brevity.
 
 <pre>
