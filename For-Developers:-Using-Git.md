@@ -1,14 +1,14 @@
-__TOC__
-# Basic usage #
+### Basic usage ###
 This page gives you a very basic outline of the git commands you will
 need to get the driver, hack and commit as well as to generate patches for
 submission. Treat this page as a quick reference only, it is strongly
 recommended that you peruse the links provided at the end of the page
 for a better understanding of git commands.
 
-## Getting the latest source ##
-
+### Getting the latest source ###
+<pre>
   git clone git://linuxwacom.git.sourceforge.net/gitroot/linuxwacom/xf86-input-wacom
+</pre>
 
 This gets the latest upstream source and clones it into a ''xf86-input-wacom'' directory.
 If you already have a checked-out version, we recommend that you do a rebasing pull to update.
@@ -67,7 +67,7 @@ To create a patch from the very last commit. Or, if you have multiple commits, c
 <pre>
   git format-patch -n HEAD~7
 </pre>
-These patches are now ready for [[SubmittingPatches | submission]].
+These patches are now ready for submission ([[For-Developers:-Submitting-Patches]]).
 
 
 ## Recommended reading ##
@@ -76,7 +76,7 @@ These patches are now ready for [[SubmittingPatches | submission]].
 * http://www.freedesktop.org/wiki/Infrastructure/git/Developers freedesktop.org's git tutorial provides the same use-cases that apply to xf86-input-wacom development.
 
 # Advanced topics #
-The following are advanced topic for using git. Before attemping any of these, we recommend reading the [[#Recommended reading|tutorials]] first and getting familiar with git. This section is more a quick reminder and an outline of how we handle things in the linuxwacom project than a real tutorial.
+The following are advanced topic for using git. Before attemping any of these, we recommend reading the [[For-Developers:-Using-Git#recommended-reading]] first and getting familiar with git. This section is more a quick reminder and an outline of how we handle things in the linuxwacom project than a real tutorial.
 
 ## Using branches ##
 If you are working on a specific feature-set, we recommend the use of feature branches. This way, feature-specific patches are contained and easy to review. Plus, branches make it easier for the maintainer to pull a swath of patches into the main repository. To create a branch from the current HEAD, use
@@ -111,7 +111,7 @@ Usually, you need to merge a local branch into your current checked out one.
 <pre>
   git pull . branchname
 </pre>
-{{Tip|text=Feature branches should usually be merged into master, not the other way round}}
+>Tip: Feature branches should usually be merged into master, not the other way round}}
 
 If you're merging someone else's branch, replace the . with the remote:
 <pre>
@@ -123,7 +123,7 @@ If you always rebase on top of the other branch, pulling in your feature branch 
 
 When pulling a branch, the branch's sha1 will show up in your history. Since you now have the other branch but that branch doesn't have your history, you now need to get the other branch to pull from you if the other branch doesn't have any more patches since you pulled, git will simply rebase. Otherwise, you get another merge commit, etc.
 
-{{Warning|reason=Once a branch, you must not rebase that branch! That branch needs to now pull yours}}
+>Warning: Once a branch, you must not rebase that branch! That branch needs to now pull yours}}
 
 ### Sending a pull request ###
 The git-request pull command creates a template email that you can send to someone else to request a pull from them.
