@@ -5,17 +5,17 @@ The "input-wacom" driver is a backported version of the upstream Wacom kernel dr
 ### Prerequisites ###
 Before beginning, you'll need to be sure your development machine has a copy of `git` installed and that you have clones of both the Linux kernel repository and our own input-wacom repository. Because development will not typically take place on Linus' upstream repository, additional "remotes" will need to be added that point to active development trees. The two remotes we deal most often with are Jiri's (HID subsystem) and Dmitry's (Input subsystem).
 
-<code>
+<pre>
  (kernel.git)~ git remote add jiri https://git.kernel.org/pub/scm/linux/kernel/git/jikos/hid.git
  (kernel.git)~ git remote add dtor https://git.kernel.org/pub/scm/linux/kernel/git/dtor/input.git
-</code>
+</pre>
 
 In addition, to keep [https://github.com/linuxwacom/input-wacom our Github mirror] in sync with Sourceforge, it will need to be added as a "remote" of the input-wacom repository as well. Furthermore, if you would like the full benefit of our continuous integration tests, it is recommended to fork the Github repository and then [https://travis-ci.org/ sign up for a Travis-CI account]. Once the fork has been made and the repository enabled in Travis-CI, you can add it as a remote as well:
 
-<code>
+<pre>
  (input-wacom.git)~ git remote add mirror https://github.com/linuxwacom/input-wacom.git
  (input-wacom.git)~ git remote add fork https://github.com/${USERNAME}/input-wacom.git
-</code>
+</pre>
 
 The remainder of this document assumes that the remotes "jiri", "dtor", "mirror", and "fork" exist as described above. If you choose different names, please substitute them where necessary.
 
@@ -25,7 +25,7 @@ The remainder of this document assumes that the remotes "jiri", "dtor", "mirror"
 
 In the sample below, we fetch updates for all upstream repositories by running `git remote update`. The output lists a number of branches of interest: "jiri/for-4.5/upstream", "jiri/for-4.5/upstream-fixes", "jiri/for-4.6/upstream", "jiri/for-4.6/upstream-fixes", and "jiri/for-4.6/wacom". Additionally, there are new RCs tagged by Linus that could also be investigated.
 
-<code>
+<pre>
  (kernel.git)~ git remote update
  Fetching origin
  remote: Counting objects: 319561, done.
@@ -67,7 +67,7 @@ In the sample below, we fetch updates for all upstream repositories by running `
     f212bd9..e1c9b9f  for-linus  -> jiri/for-linus
     369032a..ab99ccb  for-next   -> jiri/for-next
     851328f..d66435c  master     -> jiri/master
-</code>
+</pre>
 
 '''Step 2:''' For each branch or tag of interest from step 1, you will need to see if they contain any new commits that have not already been added to the input-wacom repository. The easiest way of doing this is to look at the last commit in each of input-wacom's upstream mirror branches. For example, we might find that the commit message of the last commit to our "jiri/for-4.5" branch contains the message "[jason.gerecke@wacom.com: Imported into input-wacom repository (0bbfe28)]". This indicates that the branch should contain all commits prior to 0bbfe28 and that anything newer may need to be added.
 
@@ -75,14 +75,14 @@ For each branch that may have new upstream commits (e.g., "jiri/for-4.5" and "ji
 
 '''Step 3:''' With the information gathered in step 2, we can have git export all commits newer than than that commit which affect our driver. To do this, we can run a command similar to the following example. The command should be run for each branch that may have new commits on it, replacing the commit SHA with the SHA from step 2 and the branch name with the branch of interest. The final path argument will depend on the remote -- for Jiri's branches you will want to use "drivers/hid/wacom*", while for Dmitry's use "drivers/input/touchscreen/wacom*".
 
-<code>
+<pre>
  (kernel.git)~ git format-patch 0bbfe28..jiri/for-4.5/upstream -- drivers/hid/wacom*
  # No output.
-</code>
+</pre>
 
 If nothing is printed out, that means that none of the new upstream commits to "jiri/for-4.5/upstream" directly affect our driver. In such a case you can run the command again for the next branch of interest. If something is printed out, however, proceed to step 4 to integrate the patches into input-wacom.
 
-<code>
+<pre>
  (kernel.git)~ git format-patch 0bbfe28..jiri/for-4.5/upstream-fixes -- drivers/hid/wacom*
  # No output.
  (kernel.git)~ git format-patch f620516..jiri/for-4.6/wacom -- drivers/hid/wacom*
@@ -93,27 +93,27 @@ If nothing is printed out, that means that none of the new upstream commits to "
  0001-HID-wacom-fix-Bamboo-ONE-oops.patch
  0002-HID-wacom-Initialize-hid_data.inputmode-to-1.patch
  0003-HID-wacom-Support-switching-from-vendor-defined-devi.patch
-</code>
+</pre>
 
 After checking several branches, each with no commits of interest, we see that 3 patches were generated for the "jiri/for-4.6/upstream-fixes" branch. We should now proceed to step 4 to integrate these patches into input-wacom.
 
 '''Step 4:''' The patch files generated in step 3 will need to be slightly modified before importing them into the input-wacom repository. Firstly, we need to change the path to coincide with the path used by input-wacom:
 
-<code>
+<pre>
  (kernel.git)~ sed -i 's!drivers/hid/!3.17/!' *.patch
-</code>
+</pre>
 or
-<code>
+<pre>
  (kernel.git)~ sed -i 's!drivers/input/touchscreen!3.17!' *.patch
-</code>
+</pre>
 
 Secondly, we need to edit the files to add in the "Imported" message and a new "Signed-off-by" line to the end of the commit message. When writing the "Imported" message, the first 7 characters of the commit ID (listed in full on the first line of the patch file) should be used.
 
 '''Step 5:''' At this point the files are ready and you can attempt to import them into the input-wacom repository:
 
-<code>
+<pre>
  (input-wacom.git)~ git am ${KERNELDIR}/*.patch
-</code>
+</pre>
 
 If a merge error occurs during the import process, git will suggest trying to apply the patch manually (e.g. with <code>patch -p1 < .git/rebase-apply/patch</code>). Go ahead and try this, and then resolve any patch errors by looking at the generated ".rej" files. Commit the fixed version, and then continue applying patches by running <code>git am --continue</code>.
 
@@ -123,30 +123,30 @@ If a merge error occurs during the import process, git will suggest trying to ap
 
 '''Step 8:''' Post your changes to the Linux Wacom developer list and push your changes with, for example:
 
-<code> 
+<pre> 
  ~ git push fork dtor47:dtor/for-4.7
  ~ git push mirror dtor47:dtor/for-4.7
  ~ git push origin dtor47:dtor/for-4.7
-</code>
+</pre>
 
 '''Step 9:''' After all the upstream changes have been imported, the next step is to go see if any of them need to be backported to earlier kernel versions (e.g. 3.7, 2.6.38, etc.). Determining if a particular change needs to be backported will require an understanding of whether the change fixes a bug or adds a feature that is applicable to older kernel versions. Any backported changes should be added to the input-wacom "master" branch rather than one of the upstream mirror branches like "jiri/for-4.6".
 
 ### Creating New input-wacom Branches ###
 To accomplish the above you will need to create new branches when new branches are created at the (jiri, dtor, etc) kernel remotes. To do this, merge master on to the current (soon to be old) import branch (eg jiri/for-4.5). Then create a new import branch from the current (now 'old') import branch. Then push those branches up to origin.
 
-<code>
+<pre>
 $ git merge master <br>
 $ git branch j46 <br>
 $ git push origin j45:jiri/for-4.5<br>
 $ git push origin j46:jiri/for-4.6<br>
-</code>
+</pre>
 
 Also merge the 'old' current branch (eg j45) into master.
 
-<code>
+<pre>
 $ git checkout master
 $ git merge j45
-</code>
+</pre>
 
 ### Backporting Patches to Earlier Kernels ###
 
@@ -161,5 +161,3 @@ The following types of changes will be encountered: new features, new devices, b
 ## Some bits of knowledge about backporting ##
 
 Kernel 2.6.36 has a transitional touch system. Patches for new devices which have touch are mostly not backported to this branch.
-
-[[Category:DeveloperPages]]
