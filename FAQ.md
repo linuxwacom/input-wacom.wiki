@@ -1,5 +1,7 @@
-Which devices are supported? 
-See the Device IDs page.
+### Which devices are supported? ###
 
-How do I file bugs / get support?
+See the [[Device IDs]] page.
+
+### How do I file bugs / get support? ###
+
 (see the mailing lists page)
