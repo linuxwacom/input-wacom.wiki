@@ -1,8 +1,8 @@
 
-The USB Wacom tablet may be assigned to a different ''/dev/input/event#'' after each reboot. To resolve this issue, you can link Wacom USB tablet to ''/dev/input/wacom''. It can be done by adding the following rules in ''/etc/udev/rules.d/60-wacom.rules''. Some distributions use a different number for the file name. Please look for proper one with wacom under ''/etc/udev/rules.d'' or ''/lib/udev/rules.d''.
+The USB Wacom tablet may be assigned to a different <code>/dev/input/event# </code> after each reboot. To resolve this issue, you can link Wacom USB tablet to <code>/dev/input/wacom</code>. It can be done by adding the following rules in <code>/etc/udev/rules.d/60-wacom.rules</code>. Some distributions use a different number for the file name. Please look for proper one with wacom under <code>/etc/udev/rules.d</code> or <code>/lib/udev/rules.d</code>.
 
->Tip: There is little reason to do this. The most common consumer of Wacom events, the X server, will automatically detect the correct device files. This setup is only needed if you are planning to have a static [[xorg.conf]] setup.
-In other words the two versions of 60-wacom.rules below provide you with USB symlinks to use in your xorg.conf.  Two symlinks are supported, ''/dev/input/wacom'' for stylus, eraser, cursor, and pad.  And ''/dev/input/wacom-touch'' for touch and the Bamboo Pen & Touch pad.  Rules for ISDV4 serial Wacom tablets are also shown.
+>Tip: There is little reason to do this. The most common consumer of Wacom events, the X server, will automatically detect the correct device files. This setup is only needed if you are planning to have a static [xorg.conf](https://github.com/linuxwacom/xf86-input-wacom/wiki/Configuring-X) setup.
+In other words the two versions of 60-wacom.rules below provide you with USB symlinks to use in your xorg.conf.  Two symlinks are supported, <code>/dev/input/wacom</code> for stylus, eraser, cursor, and pad.  And <code>/dev/input/wacom-touch</code> for touch and the Bamboo Pen & Touch pad.  Rules for ISDV4 serial Wacom tablets are also shown.
 
 ## 60-wacom.rules ##
 Below are examples from Debian GNU/Linux distribution:
@@ -172,7 +172,7 @@ LABEL="wacom_end"
 </pre>
 
 ## Writing Wacom udev rules ##
-[http://reactivated.net/writing_udev_rules.html "Writing udev rules"] by Daniel Drake is a good review on how to write a udev rule.  Additionally the udev manual (''man udev'' entered in a terminal) will provide you with a quick overview.  The udevadm manual (''man udevadm'' in a console) will show you how to do an attributes walk on a device to find appropriate matches.
+[Writing udev rules](http://reactivated.net/writing_udev_rules.html) by Daniel Drake is a good review on how to write a udev rule.  Additionally the udev manual (''man udev'' entered in a terminal) will provide you with a quick overview.  The udevadm manual (''man udevadm'' in a console) will show you how to do an attributes walk on a device to find appropriate matches.
 
 However writing a Wacom udev rule is easier because the wacom.rules above provide you with templates of the "best" matches to use.  If you have a single tablet for your system all you need is the first short version ''Systems with only one Wacom device''.  It makes a generic match to any Wacom USB tablet/tablet PC and runs a little script to generate the symlinks.
 
