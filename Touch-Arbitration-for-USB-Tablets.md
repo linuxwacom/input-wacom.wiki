@@ -1,5 +1,5 @@
 
-USB tablets with touch include USB tablet PCs and the Bamboo Pen & Touch series of tablets.  Because their stylus/eraser & touch or touch/pad are exported as two separate kernel devices they have some idiosyncrasies we'll explore briefly.  BambooPT examples will be shown because except for the pad (tablet buttons) they also apply to a USB tablet PC. See also [[USB Tablets with Touch]] in the X driver wiki.
+USB tablets with touch include USB tablet PCs and the Bamboo Pen & Touch series of tablets.  Because their stylus/eraser & touch or touch/pad are exported as two separate kernel devices they have some idiosyncrasies we'll explore briefly.  BambooPT examples will be shown because except for the pad (tablet buttons) they also apply to a USB tablet PC. See also [USB Tablets with Touch](https://github.com/linuxwacom/xf86-input-wacom/wiki/USB-Tablets-with-Touch) in the X driver wiki.
 
 ### Touch arbitration ###
 Historically, we turn touch off when stylus is in proximity, in the kernel and X server. So, clients in userland would not get touch events when stylus is active. That was mainly a workaround to cope with the lack of palm rejection on Linux.
