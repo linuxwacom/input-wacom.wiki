@@ -13,7 +13,7 @@ By breaking the responsibility for the data into three distinct levels, the kern
 
 ## Embedded Devices - Tablet PC with Wacom Digitizer ##
 
-Refer to the [[Tablet PC]] page for detail.
+Refer to the [Tablet PC](https://github.com/linuxwacom/xf86-input-wacom/wiki/Tablet-PC-Configuration) page for detail.
 
 ## Serial Tablets (Legacy) ##
 
