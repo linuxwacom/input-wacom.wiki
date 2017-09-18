@@ -1,4 +1,4 @@
-Data stream obtained with [http://people.freedesktop.org/~whot/evtest/ evtest]. This data stream is valid for an Intuos4 USB device, as of August 2010.
+Data stream obtained with [evtest] (http://people.freedesktop.org/~whot/evtest/). This data stream is valid for an Intuos4 USB device, as of August 2010.
 
 <pre>
 Input driver version is 1.0.0
