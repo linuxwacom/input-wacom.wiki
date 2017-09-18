@@ -25,7 +25,7 @@ When the serial tablet is reset, it defaults to a standard baud rate, often 3840
 
 Once configured, the tablet streams data back to the application as tools are brought into and out of proximity, are pressed against the tablet surface, or are tilted or inverted.
 
-If you have trouble with your serial tablet you can try some of the suggestions found in the [[Serial Help]] page.
+If you have trouble with your serial tablet you can try some of the suggestions found in the [Serial Help](http://linuxwacom.sourceforge.net/wiki/index.php/Serial_Help) page on the old Sourceforge wiki.
 
 
 # Tools #
@@ -35,7 +35,7 @@ kernel device into multiple X devices or ''tools''. X applications such as the [
 tool an event is coming from, assign different settings to different tools,
 etc.
 
-Usually, the first device that is initialized is the [[Stylus | Stylus]]. This device is also referred to as the ''parent device'', with all other devices being referred to as ''dependent devices''.
+Usually, the first device that is initialized is the [[Stylus |How-Wacom-tablets-work#stylus]]. This device is also referred to as the ''parent device'', with all other devices being referred to as ''dependent devices''.
 
 ## Stylus ##
 This is the default tool all Wacom tablets have. It is the tip of the physical
