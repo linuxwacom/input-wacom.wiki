@@ -1,4 +1,4 @@
-Last edit July 2011
+>Last edit July 2011
 
 This information was derived from reading xf86-input-wacom source code and linux wacom_w8001 driver source code.
 
