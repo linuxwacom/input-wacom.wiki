@@ -4,4 +4,4 @@ See the [[Device IDs]] page.
 
 ### How do I file bugs / get support? ###
 
-FIXME: (see the mailing lists page)
+See the [[Mailing-lists-and-Support]] page and the [[submit-a-bug]] page.
