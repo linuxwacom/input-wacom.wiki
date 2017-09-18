@@ -1,6 +1,6 @@
 The '''input-wacom''' driver is a set of loadable kernel modules which allows new tablets to be used with systems using kernels as old as Linux 2.6.30. While this gets many of the updates that are pushed to the upstream Linux kernel driver, some differences may exist. This will be particularly apparent for users of older kernels. Because of this, we recommend upgrading your kernel if possible and only installing this driver when absolutely necessary.
 
-This driver builds two separate kernel modules: [[wacom.ko]] and [[wacom_w8001.ko]]. The former is used for the vast majority of tablets (USB-attached for 2.6.30 - 3.16; USB/Bluetooth/I2C-attached for 3.17+), while the latter is used for older tablet PCs whose digitizers are connected via an internal serial interface. The [[hid-wacom.ko]] and [[wacom_i2c.ko]] modules (legacy modules for Bluetooth and I2C tablets, respectively) are ''not'' included with this driver.
+This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Kernel-Drivers]]. The former is used for the vast majority of tablets (USB-attached for 2.6.30 - 3.16; USB/Bluetooth/I2C-attached for 3.17+), while the latter is used for older tablet PCs whose digitizers are connected via an internal serial interface. The [[hid-wacom.ko and wacom_i2c.ko|Kernel-Drivers]] modules (legacy modules for Bluetooth and I2C tablets, respectively) are ''not'' included with this driver.
 
 ## Installation ##
 ### Prerequisites ###
@@ -69,7 +69,5 @@ The input-wacom driver is available through git for developers to hack on. Befor
 Note that the '''configure''' script will not exist when building from git. We provide a helper ''autogen.sh'' script that wraps executing the autotools steps as well as executing the configure step. After running it, you can either install the modules as normal, or use insmod with the files directly in the build directory.
 
 ## X driver ##
-Upgrading both the kernel driver and the X driver to the same version is recommended. Please see [[xf86-input-wacom]] for the X driver required for X servers 1.7 and later.
-
-[[Category:DeveloperPages]]
+Upgrading both the kernel driver and the X driver to the same version is recommended. Please see [xf86-input-wacom](https://github.com/linuxwacom/xf86-input-wacom) for the X driver required for X servers 1.7 and later.
 
