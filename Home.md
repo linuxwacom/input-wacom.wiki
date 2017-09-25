@@ -1,4 +1,4 @@
-UNDER CONSTRUCTION. Please use the old [Sourceforge wiki](https://linuxwacom.sourceforge.net/wiki/index.php/Main_Page) for now. 
+UNDER CONSTRUCTION. Please use the old [Sourceforge wiki](http://linuxwacom.sourceforge.net/wiki/index.php/Main_Page) for now. 
 
 If you are running on kernels older than 2.6.30 or X servers older than 1.7, the old website is still available
 [here](http://linuxwacom.sourceforge.net/index_old.php).
