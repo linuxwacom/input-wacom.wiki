@@ -7,39 +7,24 @@ Recent Centos 7/RHEL 7 break support for newer Wacom devices by transferring con
 0. Mobile Studio Pro
 0. DTH-1152
 
-> Note: Future devices will also be affected.
+> Note: Future devices will also be affected. You still need to update [wacom.ko](http://linuxwacom.sourceforge.net/wiki/index.php/Input-wacom) for the affected devices.
 
 ### Operating systems affected: ###
 This change took place sometime between the following two releases:
-"CentOS Linux release 7.2.1511 (Core)" (kernel 3.10.0-327.el7.x86_64) and "CentOS Linux release 7.4.1708"(kernel 3.10.0-693.el7.x86_64). To check if you are affected [install lsb_release](https://www.unixmen.com/linux-troubleshooting-fix-lsb_release-command-found-centos/) and issue the command:
+"CentOS Linux release 7.2.1511 (Core)" (kernel 3.10.0-327.el7.x86_64) and "CentOS Linux release 7.4.1708"(kernel 3.10.0-693.el7.x86_64). To check if you are affected, issue the command:
 
 <pre>
-sudo lsb_release -a
+lsmod | grep wacom
 </pre>
 
 Example output:
 
 <pre>
-LSB Version:	:core-4.1-amd64:core-4.1-noarch
-Distributor ID:	CentOS
-Description:	CentOS Linux release 7.4.1708 (Core) 
-Release:	7.4.1708
-Codename:	Core
+wacom                  88002  0 
+hid_wacom              91810  0 
 </pre>
 
-To find your kernel version issue the command:
-
-<pre>
-uname -a
-</pre>
-
-Example output:
-
-<pre>
-Linux localhost.localdomain 3.10.0-693.el7.x86_64 #1 SMP Tue Aug 22 21:09:27 UTC 2017 x86_64 x86_64 x86_64 GNU/Linux
-</pre>
-
-We can see from the OS version (7.4.1708) and kernel version (3.10.0-693.el7.x86_64) that this OS is affected.
+If you see both wacom and hid_wacom listed and you are not using an Intuos 4 wireless tablet, your system is affected.
 
 
 ### Issue Fix ###
