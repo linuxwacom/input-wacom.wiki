@@ -45,11 +45,19 @@ We can see from the OS version (7.4.1708) and kernel version (3.10.0-693.el7.x86
 ### Issue Fix ###
 To fix this issue you must blacklist the HID driver from controlling your device. To do this, add the line <code>usbhid.quirks=0xVID:0xPID:0x00000004</code> to your kernel command line, where the VID and PID of your device are obtained from lsusb. (Example: the VID/PID of the Inutuos Pro 2 is <code>0x056A:0x0357</code>.
 
+Example lsusb:
+<pre>
+$ lsusb
+Bus 002 Device 003: ID 056a:0357 Wacom Co., Ltd PTH-660 [Intuos Pro (M)]
+...
+</pre>
+
+To edit the grub config:
 <pre>
 sudo vim /etc/default/grub
 </pre>
 
-Example edited GRUB_CMDLINE_LINUX command line:
+Example edited GRUB_CMDLINE_LINUX:
 
 <pre>
 GRUB_CMDLINE_LINUX="crashkernel=auto rd.lvm.lv=centos/root rd.lvm.lv=centos/swap rhgb quiet usbhid.quirks=0x056A:0x0357:0x00000004"
