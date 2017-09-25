@@ -43,7 +43,7 @@ We can see from the OS version (7.4.1708) and kernel version (3.10.0-693.el7.x86
 
 
 ### Issue Fix ###
-To fix this issue you must blacklist the HID driver from controlling your device. To do this, add the line <code>usbhid.quirks=0xVID:0xPID:0x00000004</code> to your kernel command line, where the VID and PID of your device are obtained from lsusb. (Example: the VID/PID of the Inutuos Pro 2 is <code>0x056A:0x0357</code>.
+To fix this issue you must stop ("blacklist") the HID driver from controlling your device. To do this, add the line <code>usbhid.quirks=0xVID:0xPID:0x00000004</code> to your kernel command line, where the VID and PID of your device are obtained from lsusb. (Example: the VID/PID of the Inutuos Pro 2 is <code>0x056A:0x0357</code>.
 
 Example lsusb:
 <pre>
