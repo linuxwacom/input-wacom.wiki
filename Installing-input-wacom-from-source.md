@@ -35,12 +35,12 @@ Note that if the <code>./configure</code> script does not exist (as will be the 
 ### Module Loading ###
 Finally, you'll need to have the module loaded by the kernel so that it can be used by the rest of the system. The easiest way to do this is to simply reboot; the kernel will automatically load the newly-installed module when necessary. Alternatively, you can use the commands below to force the running kernel to reload the module without rebooting:
 
-<code>
+<pre>
  sudo modprobe -r wacom
  sudo modprobe -r wacom_w8001
  sudo modprobe wacom
  sudo modprobe wacom_w8001
-</code>
+</pre>
 
 To verify that the input-wacom kernel module is loaded, use the following command. The output should look something like "v2.00-0.32.0" if it was loaded correctly. A version number of just "v2.00" indicates that something went wrong and that the stock module is still in use.
 
