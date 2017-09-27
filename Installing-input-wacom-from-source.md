@@ -6,12 +6,12 @@ This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Ke
 ### Prerequisites ###
 Before building, you'll need to ensure the necessary dependencies have been installed on your system:
 
-<code>
+<pre>
  sudo apt-get install linux-headers-$(uname -r) build-essential # on Debian, Ubuntu, Mint
  sudo yum install gcc "kernel-devel-uname-r == $(uname -r)"     # on RHEL, CentOS, Fedora
  sudo zypper install kernel-devel                               # on open SUSE 11.4
  sudo zypper install --type pattern devel_basis                 # on open SUSE 11.4
-</code>
+</pre>
 
 ### Download ###
 Please download the latest release from the [https://sourceforge.net/projects/linuxwacom/files/xf86-input-wacom/input-wacom/ sourceforge download section] and unpack it with:
