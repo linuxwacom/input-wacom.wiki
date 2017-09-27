@@ -4,7 +4,7 @@ Submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/vger-lists.h
 
 See also:
 
-* http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-* to-feedback/
+* http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/
 * http://elixir.free-electrons.com/linux/latest/source/Documentation/process
 * https://kernelnewbies.org/FirstKernelPatch
 
