@@ -4,14 +4,11 @@ Recent Centos 7/RHEL 7 break support for newer Wacom devices by transferring con
 ### Wacom Devices Affected as of September 2017: ###
 1. Intuos Pro (Second Generation)
 0. Cintiq Pro 13 and 16
-0. Mobile Studio Pro
 0. DTH-1152
-
-> Note: Future devices will also be affected. You still need to update [wacom.ko](http://linuxwacom.sourceforge.net/wiki/index.php/Input-wacom) for the affected devices.
+> Note: Future devices will also be affected.
 
 ### Operating systems affected: ###
-This change took place sometime between the following two releases:
-"CentOS Linux release 7.2.1511 (Core)" (kernel 3.10.0-327.el7.x86_64) and "CentOS Linux release 7.4.1708"(kernel 3.10.0-693.el7.x86_64). To check if you are affected, issue the command:
+This change took place at the RHEL/Centos 7.4 release. To check if you are affected, issue the command:
 
 <pre>
 lsmod | grep wacom
@@ -26,6 +23,23 @@ hid_wacom              91810  0
 
 If you see both wacom and hid_wacom listed and you are not using an Intuos 4 wireless tablet, your system is affected.
 
+### Issue Fix ###
+Build an input-wacom driver version 0.37.0 or later. Then add remove the old module and insert the new:
+
+<pre>
+sudo modprobe -r wacom
+sudo modprobe -r hid-wacom
+sudo modprobe wacom
+sudo modprobe hid-wacom
+</pre>
+
+Finally, to make these changes permanent you have to issue the command:
+
+<pre>
+sudo dracut --force
+</pre>
+
+## As of input-wacom-0.37.0 the directions below this line are no longer necessary, and will be removed. ##
 
 ### Issue Fix ###
 To fix this issue you must stop ("blacklist") the HID driver from controlling your device. To do this, add <code>usbhid.quirks=0xVID:0xPID:0x00000004</code> to your kernel command line, where the VID and PID of your device are obtained from lsusb. 
