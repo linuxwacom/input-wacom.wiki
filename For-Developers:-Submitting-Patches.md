@@ -1,6 +1,6 @@
 **If you are developing support for new devices, please develop against upstream kernels first.**
 
-Patches in input-wacom may not find their way into upstream kernels. Once a device is supported upstream, feel free to submit patches for backported support to the [https://patchwork.kernel.org/project/linux-input/ linux-input mailing list].
+### Developing ###
 
 The input-wacom driver is available through git for developers to hack on. Before using it, you should install your distribution's **git**, **autoconf**, and **automake** tools. Afterwards, you may clone the repository as follows:
 
@@ -9,14 +9,20 @@ The input-wacom driver is available through git for developers to hack on. Befor
  cd linuxwacom-input-wacom
 </pre>
 
-Patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first.
+### Submitting ###
+Patches to input-wacom have no guarantee of being accepted into upstream kernels. Thus, patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first.
 
-Submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/vger-lists.html#linux-input) where they must be approved by Jiri Kosina before they can be (backported and) applied to input-wacom.
+To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/vger-lists.html#linux-input) where they must be approved by Jiri Kosina. After Jiri accepts them into one of his trees, they can be (backported and) applied to input-wacom.
 
-See also:
+#### Resources for submitting upstream patches ####
 
 * http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/
 * http://elixir.free-electrons.com/linux/latest/source/Documentation/process
 * https://kernelnewbies.org/FirstKernelPatch
 
-This page is under construction September 2017
+### input-wacom (backport) support ###
+
+Once a device is supported upstream, feel free to submit patches for backported support to the the [linuxwacom-devel](https://lists.sourceforge.net/lists/listinfo/linuxwacom-devel) mailing list
+
+
+
