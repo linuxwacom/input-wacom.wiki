@@ -62,14 +62,9 @@ Note that if building on newer Fedoras (at least Fedora 24, RHEL and Centos 7.4)
 However, if you have manually installed other kernel modules, this may or may not interfere with those modules. We need to investigate further to understand how to use dracut safely.
 
 ## Development ##
-**If you are developing support for new devices, please develop against upstream kernels first.** Patches in input-wacom may not find their way into upstream kernels. Once a device is supported upstream, feel free to submit patches for backported support to the [https://patchwork.kernel.org/project/linux-input/ linux-input mailing list].
 
-The input-wacom driver is available through git for developers to hack on. Before using it, you should install your distribution's **git**, **autoconf**, and **automake** tools. Afterwards, you may clone the repository as follows:
-
-<pre>
- git clone git://git.code.sf.net/p/linuxwacom/input-wacom linuxwacom-input-wacom
- cd linuxwacom-input-wacom
-</pre>
+**If you are developing support for new devices, please develop against upstream kernels first.**
+See [[For-Developers:-Submitting-Patches]]
 
 ### configure / autogen ###
 
