@@ -9,18 +9,15 @@ Nevertheless, many users will want to know how to [install input-wacom from sour
 
 Users may also want to [[submit a bug|submit-a-bug]]. There is also a small [[FAQ]] which we hope will grow over time.
 
+[[Wacom Tablet Set Up|Set-Up Your Tablet]]
+
 Please see the sidebar for other topics, and see the Wacom X Driver, and libwacom for issues associated with those projects. 
 
 ### For Developers ###
 
 Please see the [[submitting patches page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-Submitting-Patches]]. Also, please note the topics beginning with "For Developers" in the sidebar.
 
-| | | |
-|-|-|-|
-| [[File:Document-save.png|link=Downloads]]  | [[File:Help-browser.png|link=:Category:HOWTO]] | [[File:Applications-development.png|link=:Category:DeveloperPages]]|
-| [[Downloads|Get the Drivers]]| | [https://sourceforge.net/tracker/?atid=525124&group_id=69596 Submit A Bug Report]|
-| [[Wacom Tablet Set Up|Set-Up Your Tablet]]| 
-| [[external applications|Find Applications]]| [[:Mailing lists|Mailing List]] / [[IRC]]| [[Submitting Patches]]|
+### Mailing Lists ###
 
 ### Legacy support ###
 If you are running on kernels older than 2.6.30 or X servers older than 1.7, the old (old) website is still available
