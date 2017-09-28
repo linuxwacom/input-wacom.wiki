@@ -1,5 +1,3 @@
-input-wacom
-
 This section describes how to do a new input-wacom release.
 
 0.   Merge master into all current branches, and then merge those branches into master. Use the '--no-ff' option with 'git merge' to force a commit message.
