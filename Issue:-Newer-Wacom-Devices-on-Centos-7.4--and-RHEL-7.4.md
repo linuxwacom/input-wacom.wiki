@@ -24,7 +24,7 @@ hid_wacom              91810  0
 If you see both wacom and hid_wacom listed and you are not using an Intuos 4 wireless tablet, your system is affected.
 
 ### Issue Fix ###
-[[Build an input-wacom driver|Installing-input-wacom-from-source]] version 0.37.0 or later. Then add remove the old modules and insert the new modules:
+[[Build an input-wacom driver|Installing-input-wacom-from-source]] version 0.37.0 or later. Then remove the old modules and insert the new modules:
 
 <pre>
 sudo modprobe -r wacom
