@@ -17,8 +17,8 @@ Before building, you'll need to ensure the necessary dependencies have been inst
 Please download the latest release from the [https://sourceforge.net/projects/linuxwacom/files/xf86-input-wacom/input-wacom/ sourceforge download section] and unpack it with:
 
 <pre>
- tar xjvf input-wacom-`<version number>`.tar.bz2
- cd input-wacom-`<version number>`
+ tar xjvf input-wacom-VERSION.tar.bz2
+ cd input-wacom-VERSION
 </pre>
 
 ### Build / Install ###
