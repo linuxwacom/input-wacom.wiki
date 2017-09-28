@@ -16,10 +16,10 @@ Before building, you'll need to ensure the necessary dependencies have been inst
 ### Download ###
 Please download the latest release from the [https://sourceforge.net/projects/linuxwacom/files/xf86-input-wacom/input-wacom/ sourceforge download section] and unpack it with:
 
-<code>
- tar xjvf input-wacom-<version number>.tar.bz2
- cd input-wacom-<version number>
-</code>
+<pre>
+ tar xjvf input-wacom-`<version number>`.tar.bz2
+ cd input-wacom-`<version number>`
+</pre>
 
 ### Build / Install ###
 From within the extracted input-wacom directory, run the following commands to build the driver and install it where your system can find it.
