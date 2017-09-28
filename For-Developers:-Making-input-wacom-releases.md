@@ -7,7 +7,7 @@ This section describes how to do a new input-wacom release.
 0.    Tag the module: <code>git tag -m "input-wacom VERSION" -s input-wacom-VERSION</code>. You will use your pgp key for this step.
 0.    Run make dist. Verify the name of the tarball (<code>input-wacom-VERSION.tar.bz2</code>). If this is a clean clone of the repository, you will need to first run <code>autogen.sh</code> to generate the Makefile.
 0.    Build, install, and load the driver from the tarball.
-0.    Verify the version number of the loaded driver with `<code>modinfo wacom | grep version</code>`.
+0.    Verify the version number of the loaded driver with <code>modinfo wacom | grep version</code>.
 0.    Push to the remote: <code>git push origin master</code>.
 0.    By default, the git push command doesn’t transfer tags to remote servers. Push the tag to the remote: <code>git push origin input-wacom-VERSION</code>.
 0.    <This step ins't correct with the move to Github> Run the release script: sh release.sh with the correct arguments (--user <username>@ <path>). Your path is probably 'dot' (.). This script will push the tag and upload the tarball to the remote.
