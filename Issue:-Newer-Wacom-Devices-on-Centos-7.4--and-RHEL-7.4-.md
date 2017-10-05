@@ -1,3 +1,5 @@
+Issue: Newer Wacom Devices on Centos 7.4+ and RHEL 7.4+
+
 ### Issue Summary ###
 "Recent Centos 7/RHEL 7 *changed* support for newer Wacom devices by
 transferring control of Wacom devices to the hid subsystem. While the
