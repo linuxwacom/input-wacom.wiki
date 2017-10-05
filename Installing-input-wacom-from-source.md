@@ -50,14 +50,15 @@ To verify that the input-wacom kernel module is loaded, use the following comman
 
 ### Extra steps for newer RHEL / CentOS / Fedora distributions ###
 
-> Note: This no longer seems to work with Fedora 26
+> Note: This applies to Fedora 24, Fedora 25, RHEL 7.4+ and Centos 7.4+
 
-Note that if building on newer Fedoras (at least Fedora 24, RHEL and Centos 7.4), you will need to rebuild your intramfs in order for the changes to be permanent. You can do this by loading the module (directly above) and then issuing the command:
+> Note: This no longer works with Fedora 26
+
+Note that if building these distributions, you will need to rebuild your intramfs in order for the changes to be permanent. You can do this by loading the module (directly above) and then issuing the command:
 
 <code>
  sudo dracut --force
 </code>
-
 
 However, if you have manually installed other kernel modules, this may or may not interfere with those modules. We need to investigate further to understand how to use dracut safely.
 
