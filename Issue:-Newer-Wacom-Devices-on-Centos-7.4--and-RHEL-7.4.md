@@ -13,5 +13,5 @@ RHEL/Centos kernel does not."
 > Note: Future devices will also be affected.
 
 ### Issue Fix ###
-Build an input-wacom driver version 0.37.0 or later. Please view the installation instructions for input-wacom on the [[input-wacom installation page|Installing-input-wacom-from-source]].
+Build an input-wacom driver version 0.37.0 or later. Please view the installation instructions on the [[input-wacom installation page|Installing-input-wacom-from-source]].
 
