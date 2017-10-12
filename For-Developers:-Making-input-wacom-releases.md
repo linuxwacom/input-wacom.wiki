@@ -17,6 +17,6 @@ This section describes how to do a new input-wacom release.
 #### Release script Parameters ####
 | Parameter | Value | Exaplanation |
 | ---------- | ---------- | ---- |
-| <code>--user | `<Sourceforge username>`@ | for the Sourceforge release |
-| <code>--github </code> |  `<your Github username>` | If you do not use 2 Factor Authentication (2FA), you will be prompted for your password. If you use 2FA you need to append ":KEY" to your username where ":KEY" is an authentication token you can generate here: https://github.com/settings/tokens |
+| <code>--user</code> | `<Sourceforge username>`@ | for the Sourceforge release |
+| <code>--github</code> |  `<your Github username>` | If you do not use 2 Factor Authentication (2FA), you will be prompted for your password. If you use 2FA you need to append ":KEY" to your username where ":KEY" is an authentication token you can generate here: https://github.com/settings/tokens |
 | | 'dot' (<code>.</code>) | takes the place of the project name |
