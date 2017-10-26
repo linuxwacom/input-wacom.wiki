@@ -9,6 +9,10 @@ Before building, you'll need to ensure the necessary dependencies have been inst
 <pre>
  sudo apt-get install linux-headers-$(uname -r) build-essential # on Debian, Ubuntu, Mint
  sudo yum install gcc "kernel-devel-uname-r == $(uname -r)"     # on RHEL, CentOS, Fedora
+ sudo pacman -Syy                                               # on Arch
+ sudo pacman -S linux                                           # on Arch
+ sudo reboot                                                    # on Arch
+ sudo pacman -S linux-headers                                   # on Arch
  sudo zypper install kernel-devel                               # on open SUSE 11.4
  sudo zypper install --type pattern devel_basis                 # on open SUSE 11.4
 </pre>
