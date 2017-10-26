@@ -26,11 +26,11 @@ Where 18437 is the serial number of your device.
 
 Reset your remote by changing to your wacom_remote directory and issuing the following commands (example):
 
-<code>
+<pre>
 $ cd ./devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0/0003:056A:0331.0001/wacom_remote<br>
 $ sudo su<br>
 $ echo '*' > unpair_remote<br>
-</code>
+</pre>
 
 After that you'll have to repair your remote (see below).
 
