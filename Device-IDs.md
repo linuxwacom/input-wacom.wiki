@@ -1,7 +1,6 @@
-The most up-to-date list of supported device IDs can be found in [https://sourceforge.net/p/linuxwacom/input-wacom/ci/master/tree/3.7/wacom_wac.c wacom_ids]
+The most up-to-date list of supported device IDs can be found at [wacom_ids](https://sourceforge.net/p/linuxwacom/input-wacom/ci/master/tree/3.7/wacom_wac.c).
 
-
-## USB Peripherals ##
+## USB Peripherals
 
 | Device ID| Model Number| Model Name| Notes| Linux| input-wacom| libwacom|
 |-|-|-|-|-|-|-|
@@ -140,11 +139,12 @@ The most up-to-date list of supported device IDs can be found in [https://source
 | WCOM501D|||||||
 
 
-* * Excluding Linux 2.6.36 and 2.6.37
+* \* Excluding Linux 2.6.36 and 2.6.37
 * † Touch features of tablet unavailable prior to 2.6.38
 * ‡ Touch features of tablet unavailable on 2.6.36
 
-## Bluetooth Peripherals ##
+## Bluetooth Peripherals
+
 | Device ID| Model Number| Model Name| Notes| Linux| input-wacom| libwacom|
 |-|-|-|-|-|-|-|
 |056a:0081| CTE-630BT| Graphire Wireless (6x8)|| 2.6.31| 3.17|
@@ -152,7 +152,7 @@ The most up-to-date list of supported device IDs can be found in [https://source
 |056a:0360| PTH-660| Intuos Pro medium| 2nd-generation (Bluetooth interface)| 4.11| 3.17|
 |056a:0361| PTH-860| Intuos Pro large| 2nd-generation (Bluetooth interface)| 4.11| 3.17|
 
-## Tablet PCs ##
+## Tablet PCs
 
 | ID| Model Number| Model Name| Note| Linux| input-wacom | libwacom|
 |-|-|-|-|-|-|-|
