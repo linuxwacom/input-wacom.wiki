@@ -31,7 +31,7 @@ $ if test -x ./autogen.sh; then ./autogen.sh; else ./configure; fi && make && su
 > Fedora 24+, RHEL 7.4+, and CentOS 7.4+ require that you rebuild the initramfs to finish the installation. The command `sudo dracut --force` can be used for this. Note that this does not appear to work with Fedora 26 for some reason. Also note that if you have manually installed other kernel modules, running this command may or may not interfere with those modules. We need to investigate further to understand how to use dracut safely.
 
 ### Module Loading ###
-The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the [Troubleshooting](#Troubleshooting) section below if the version number does not match what you expect.
+The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
 
 ```sh
 $ grep "" /sys/module/wacom*/version
