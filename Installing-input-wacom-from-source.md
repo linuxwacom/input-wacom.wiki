@@ -18,63 +18,38 @@ Before building, you'll need to ensure the necessary dependencies have been inst
 </pre>
 
 ### Download ###
-Please download the latest release from the [releases page](https://github.com/linuxwacom/input-wacom/releases) and unpack it with:
-
-<pre>
- tar xjvf input-wacom-VERSION.tar.bz2
- cd input-wacom-VERSION
-</pre>
+In general, you should simply download and untar the latest release from the [releases page](https://github.com/linuxwacom/input-wacom/releases). If, however, you need to build a development version of the driver you will need to install and use the "git" tool to clone a copy of our repository. The developer should provide you with a git command to perform the necessary clone.
 
 ### Build / Install ###
-From within the extracted input-wacom directory, run the following commands to build the driver and install it where your system can find it.
+Open a terminal and navigate into the extracted/cloned input-wacom directory. Next, copy and paste the following command to build and install the driver. If you get a "Build Failed" message at the end if your output, please contact the linuxwacom developers for support.
 
-Note that if the <code>./configure</code> script does not exist (as will be the case with code from git or pre-release versions), you will need to run <code>./autogen.sh</code> instead.
+```sh
+$ if test -x ./autogen.sh; then ./autogen.sh; else ./configure; fi && make && sudo make install || echo "Build Failed"
+```
 
-<code>
- ./configure
- make
- sudo make install
-</code>
+> **Note for Fedora, RHEL, & CentOS Users:**
+> Fedora 24+, RHEL 7.4+, and CentOS 7.4+ require that you rebuild the initramfs to finish the installation. The command `sudo dracut --force` can be used for this. Note that this does not appear to work with Fedora 26 for some reason. Also note that if you have manually installed other kernel modules, running this command may or may not interfere with those modules. We need to investigate further to understand how to use dracut safely.
 
 ### Module Loading ###
-Finally, you'll need to have the module loaded by the kernel so that it can be used by the rest of the system. The easiest way to do this is to simply reboot; the kernel will automatically load the newly-installed module when necessary. Alternatively, you can use the commands below to force the running kernel to reload the module without rebooting:
+The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the [Troubleshooting](#Troubleshooting) section below if the version number does not match what you expect.
 
-<pre>
- sudo modprobe -r wacom
- sudo modprobe -r wacom_w8001
- sudo modprobe wacom
- sudo modprobe wacom_w8001
-</pre>
+```sh
+$ grep "" /sys/module/wacom*/version
+```
 
-To verify that the input-wacom kernel module is loaded, use the following command. The output should look something like "v2.00-0.32.0" if it was loaded correctly. A version number of just "v2.00" indicates that something went wrong and that the stock module is still in use.
-
-<code>
- cat /sys/module/wacom*/version
-</code>
-
-### Extra steps for newer RHEL / CentOS / Fedora distributions ###
-
-> Note: This applies to Fedora 24, Fedora 25, RHEL 7.4+ and Centos 7.4+
-
-> Note: This no longer works with Fedora 26
-
-Note that if building these distributions, you will need to rebuild your intramfs in order for the changes to be permanent. You can do this by loading the module (directly above) and then issuing the command:
-
-<code>
- sudo dracut --force
-</code>
-
-However, if you have manually installed other kernel modules, this may or may not interfere with those modules. We need to investigate further to understand how to use dracut safely.
+## Next Steps ##
+Upgrading both the kernel driver and the X driver to the same version is recommended. Please see the instructions for [updating the xf86-input-wacom driver](https://github.com/linuxwacom/xf86-input-wacom/wiki/Building-The-Driver).
 
 ## Development ##
-
 **If you are developing support for new devices, please develop against upstream kernels first.**
 See [[For-Developers:-Submitting-Patches]]
 
-### configure / autogen ###
+## Troubleshooting ##
+If the kernel driver does not seem to load after a reboot, please try running the following commands. This will force the kernel to reload the modules from the disk, which may be necessary if an old version is cached in your distribution's initramfs. If you experience this issue, please contact the linuxwacom developers.
 
-Note that the **configure** script will not exist when building from git. We provide a helper <code>autogen.sh</code> script that wraps executing the autotools steps as well as executing the configure step. After running it, you can either install the modules as normal, or use insmod with the files directly in the build directory.
-
-## X driver ##
-Upgrading both the kernel driver and the X driver to the same version is recommended. Please see [xf86-input-wacom](https://github.com/linuxwacom/xf86-input-wacom) for the X driver required for X servers 1.7 and later.
-
+```sh
+sudo rmmod wacom
+sudo rmmod wacom_w8001
+sudo modprobe wacom
+sudo modprobe wacom_w8001
+```
