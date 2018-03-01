@@ -15,7 +15,7 @@ Please see the sidebar for other topics, and see the Wacom X Driver, and libwaco
 
 ### For Developers ###
 
-Please see the [[submitting patches page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-Submitting-Patches]]. Also, please note the topics beginning with "For Developers" in the sidebar.
+input-wacom contains the downstream and backport versions of the Linux Kernel Wacom driver. Please see the [[submitting patches page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-Submitting-Patches]]. Also, please note the topics beginning with "For Developers" in the sidebar.
 
 ### Mailing Lists ###
 
