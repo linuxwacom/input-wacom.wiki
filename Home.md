@@ -1,4 +1,4 @@
-UNDER CONSTRUCTION. Please use the old [Sourceforge wiki](http://linuxwacom.sourceforge.net/wiki/index.php/Main_Page) for now. 
+
 
 **The Linux Wacom Project** manages the drivers, libraries, and documentation for configuring and running Wacom tablets under the Linux operating system. Our drivers are included in most major distributions and provide out-of-the box support for a wide variety of Wacom tablets and TabletPCs. The project consist of this (input-wacom) driver, the X driver and libwacom.
 
@@ -23,3 +23,6 @@ Please see the [[submitting patches page | https://github.com/linuxwacom/input-w
 If you are running on kernels older than 2.6.30 or X servers older than 1.7, the old (old) website is still available
 [here](http://linuxwacom.sourceforge.net/index_old.php).
 </div>
+
+### Sourceforge ###
+This project was formerly hosted on Sourceforge, for historic questions you may want to check the [Sourceforge wiki archive](http://linuxwacom.sourceforge.net/wiki/index.php/Main_Page). 
