@@ -7,9 +7,15 @@ Please note many tablets will be supported by a the kernel on your newer operati
 
 Nevertheless, many users will want to know how to [install input-wacom from source](https://github.com/linuxwacom/input-wacom/wiki/Installing-input-wacom-from-source). 
 
-Users may also want to [[submit a bug|submit-a-bug]]. There is also a small [[FAQ]] which we hope will grow over time.
+Bugs:
+-----
+To submit a [bug](https://github.com/linuxwacom/input-wacom/issues), create an
+issue on Github.
+
 
 [[Wacom Tablet Set Up|Set-Up Your Tablet]]
+
+ There is also a small [[FAQ]] which we hope will grow over time.
 
 Please see the sidebar for other topics, and see the Wacom X Driver, and libwacom for issues associated with those projects. 
 
