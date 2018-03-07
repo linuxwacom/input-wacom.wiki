@@ -100,11 +100,11 @@ After checking several branches, each with no commits of interest, we see that 3
 **Step 4:** The patch files generated in step 3 will need to be slightly modified before importing them into the input-wacom repository. Firstly, we need to change the path to coincide with the path used by input-wacom:
 
 <pre>
- (kernel.git)~ sed -i 's!drivers/hid/!3.17/!' *.patch
+ (kernel.git)~ sed -i 's!drivers/hid/!4.5/!' *.patch
 </pre>
 or
 <pre>
- (kernel.git)~ sed -i 's!drivers/input/touchscreen!3.17!' *.patch
+ (kernel.git)~ sed -i 's!drivers/input/touchscreen!4.5!' *.patch
 </pre>
 
 Secondly, we need to edit the files to add in the "Imported" message and a new "Signed-off-by" line to the end of the commit message. When writing the "Imported" message, the first 7 characters of the commit ID (listed in full on the first line of the patch file) should be used.
