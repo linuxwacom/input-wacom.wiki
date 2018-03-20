@@ -11,7 +11,7 @@ This section describes how to do a new input-wacom release.
 0. Make sure you have the dependencies for the release script: <code>jq</code> and <code>curl</code>.
 0. Run the release script: <code>release.sh</code> with the correct arguments. This script will push the tag and upload the tarball to the remote. example: 
 <code> ./release.sh --github skomra:de0e4dc3efbf2d008053027708227b365b7f80bf --sourceforge skomra@ . </code> See below for an explanation of the parameters to the script.
-0.    Sign off the generated .announce email and add a short announcement summarizing the new features in this version.   Send it to the linuxwacom-announce list using <code>git send-email</code>.
+0.    Sign off the generated .announce email and add a short announcement summarizing the new features in this version. Check that the tarball url in the .announce email is a valid link. Send it to the linuxwacom-announce list using <code>git send-email</code>.
 0.    Close all Sourceforge and Github bugs that were fixed in this release and which are fixed in an upstream Linux release by setting the status to "closed-fixed" and posting the following message: "Fix available in Linux <version> and input-wacom <version>" 
 
 #### Release script Parameters ####
