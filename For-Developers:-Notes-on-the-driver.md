@@ -6,7 +6,7 @@ internal workings of the Wacom Kernel driver.
 Hopefully this clarifies "in range while exiting"... I'll be using the
 classic definition of "in range" (i.e., "in range" is further from the
 tablet than "in prox") and assuming the use of one of the classic
-non-HID tablets (Cobra, Osprey, Swift, etc.)
+non-HID tablets (Intuos5, Intuos Pro, Cintiq 24, Cintiq 27)
 
 Imagine that you have a pen on the tablet surface (i.e., BTN_TOUCH = 1
 and ABS_PRESSURE > 0) and that you pick it up and completely remove it
