@@ -134,14 +134,16 @@ The most up-to-date list of supported device IDs can be found at [wacom_ids](htt
 | 056a:0358| PTH-860| Intuos Pro large| 2nd-generation (USB interface)| 4.11| 2.6.30|
 | 056a:035A| DTH-1152 Pen||| 4.10| 2.6.30|
 | 056a:0368| DTH-1152 Touch||| 4.10| 2.6.30||}||||
-| 056a:0374| | Intuos S| 3rd-generation (USB interface)| 4.10| 2.6.30|
-| 056a:0375| | Intuos M| 3rd-generation (USB interface)| 4.10| 2.6.30|
-| 056a:0376| | Intuos BT S| 3rd-generation (USB interface)| 4.10| 2.6.30|
-| 056a:0378| | Intuos BT M| 3rd-generation (USB interface)| 4.10| 2.6.30|
+| 056a:0374| CTL-4100| Intuos S| 3rd-generation (USB interface)| 4.10| 2.6.30|
+| 056a:0375| NA| Intuos M| 3rd-generation (USB interface)| 4.10| 2.6.30|
+| 056a:0376| CTL-4100WL| Intuos BT S| 3rd-generation (USB interface)| 4.10| 2.6.30|
+| 056a:0378| CTL-6100WL| Intuos BT M| 3rd-generation (USB interface)| 4.10| 2.6.30|
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
 
+ Small: , (Bluetooth model)
+Medium:  (Bluetooth model)
 
 * \* Excluding Linux 2.6.36 and 2.6.37
 * † Touch features of tablet unavailable prior to 2.6.38
@@ -155,8 +157,8 @@ The most up-to-date list of supported device IDs can be found at [wacom_ids](htt
 |056a:00bd| PTK-540WL| Intuos4 Wireless|| 2.6.35| 3.17|
 |056a:0360| PTH-660| Intuos Pro medium| 2nd-generation (Bluetooth interface)| 4.11| 3.17|
 |056a:0361| PTH-860| Intuos Pro large| 2nd-generation (Bluetooth interface)| 4.11| 3.17|
-| 056a:0377| | Intuos BT S| 3rd-generation (USB interface)| 4.17| 3.17|
-| 056a:0379| | Intuos BT M| 3rd-generation (USB interface)| 4.17| 3.17|
+| 056a:0377| CTL-4100WL| Intuos BT S| 3rd-generation (USB interface)| 4.17| 3.17|
+| 056a:0379| CTL-6100WL| Intuos BT M| 3rd-generation (USB interface)| 4.17| 3.17|
 
 ## Tablet PCs
 
