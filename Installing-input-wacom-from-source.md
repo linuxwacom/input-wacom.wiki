@@ -36,6 +36,11 @@ The updated driver should automatically load after rebooting the system. You can
 ```sh
 $ grep "" /sys/module/wacom*/version
 ```
+or, if you do not have a tablet attached to the computer:
+
+```sh
+$ modinfo wacom | grep version
+```
 
 ## Next Steps ##
 Upgrading both the kernel driver and the X driver to the same version is recommended. Please see the instructions for [updating the xf86-input-wacom driver](https://github.com/linuxwacom/xf86-input-wacom/wiki/Building-The-Driver).
