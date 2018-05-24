@@ -8,6 +8,7 @@ Before building, you'll need to ensure the necessary dependencies have been inst
 
 <pre>
  sudo apt-get install linux-headers-$(uname -r) build-essential # on Debian, Ubuntu, Mint
+ sudo apt-get install autoconf                                  # on Debian, Ubuntu, Mint
  sudo yum install gcc "kernel-devel-uname-r == $(uname -r)"     # on RHEL, CentOS, Fedora
  sudo pacman -Syy                                               # on Arch
  sudo pacman -S linux                                           # on Arch
