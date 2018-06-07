@@ -7,10 +7,10 @@ for a better understanding of git commands.
 
 ### Getting the latest source ###
 <pre>
-  git clone git://linuxwacom.git.sourceforge.net/gitroot/linuxwacom/xf86-input-wacom
+  git clone https://github.com/linuxwacom/input-wacom.git
 </pre>
 
-This gets the latest upstream source and clones it into a ''xf86-input-wacom'' directory.
+This gets the latest upstream source and clones it into an ''input-wacom'' directory.
 If you already have a checked-out version, we recommend that you do a rebasing pull to update.
 <pre>
   git pull --rebase
