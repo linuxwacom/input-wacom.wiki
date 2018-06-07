@@ -6,7 +6,7 @@ The input-wacom driver is available through git for developers to hack on. Befor
 
 <pre>
  git clone https://github.com/linuxwacom/input-wacom.git
- cd linuxwacom-input-wacom
+ cd input-wacom
 </pre>
 
 ### Submitting ###
