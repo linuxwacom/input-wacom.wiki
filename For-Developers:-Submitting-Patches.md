@@ -5,7 +5,7 @@
 The input-wacom driver is available through git for developers to hack on. Before using it, you should install your distribution's **git**, **autoconf**, and **automake** tools. Afterwards, you may clone the repository as follows:
 
 <pre>
- git clone git://git.code.sf.net/p/linuxwacom/input-wacom linuxwacom-input-wacom
+ git clone https://github.com/linuxwacom/input-wacom.git
  cd linuxwacom-input-wacom
 </pre>
 
