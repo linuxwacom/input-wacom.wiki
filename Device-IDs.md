@@ -164,27 +164,31 @@ Medium:  (Bluetooth model)
 
 ## Tablet PCs
 
-| ID| Model Number| Model Name| Note| Linux| input-wacom | libwacom|
+| ID| Model Number(s)| Model Name(s)| Note| Linux| input-wacom | libwacom|
 |-|-|-|-|-|-|-|
-| 056a:0090||| pen only| 2.6.28| 2.6.30|
-| 056a:0093||| pen & single-finger touch| 2.6.28| 2.6.30|
+| 056a:0090||Xplore iX104| pen only| 2.6.28| 2.6.30| 0.10 |
+| 056a:0093||HP Pavilion tx2690e0| pen & single-finger touch| 2.6.28| 2.6.30| 0.10 |
 | 056a:0097||| pen only| 3.1| 2.6.30|
 | 056a:009a||| pen & single-finger touch| 2.6.28| 2.6.30|
 | 056a:009f|||| 2.6.33| 2.6.30|
-| 056a:00e2||| pen & two-finger touch| 2.6.33| 2.6.30|
-| 056a:00e3||| two-finger touch only| 2.6.33| 2.6.30|
-| 056a:00e5|||| 3.5| 2.6.36|
-| 056a:00e6||| pen & two-finger touch| 2.6.39| 2.6.30|
-| 056a:00ec|||| 3.2| 2.6.38|
-| 056a:00ed|||| 3.6| 2.6.38|
-| 056a:00ef|||| 3.6| 2.6.38|
-| 056a:0100|||| 3.8| 2.6.30*|
-| 056a:0101|||| 3.8| 2.6.30*|
-| 056a:010d|||| 3.9| 2.6.30*|
-| 056a:010e|||| 3.12| 2.6.38|
-| 056a:010f|||| 3.12| 2.6.30*|
-| 056a:0116|||| 3.16| 2.6.30|
-| 056a:012c|||| 3.18| 2.6.30|
+| 056a:00e2||HP Pavilion dv6| pen & two-finger touch| 2.6.33| 2.6.30| 0.25 |
+| 056a:00e3||HP Touchsmart tm2| two-finger touch only| 2.6.33| 2.6.30| 0.10 |
+| 056a:00e5|||| 3.5| 2.6.36| 0.10 |
+| 056a:00e6||Lenovo ThinkPad X220 / X230T| pen & two-finger touch| 2.6.39| 2.6.30| 0.10 |
+| 056a:00ec||Samsung Series 7 Slate / Lenovo ThinkPad S1 Yoga 12|| 3.2| 2.6.38| 0.10 |
+| 056a:00ed|||| 3.6| 2.6.38| 0.10 |
+| 056a:00ef|||| 3.6| 2.6.38| 0.10 |
+| 056a:0100|||| 3.8| 2.6.30*| 0.10 |
+| 056a:0101|||| 3.8| 2.6.30*| 0.10 |
+| 056a:0104||Cube i7 Stylus|| 3.17 | 3.17 | 0.25 |
+| 056a:010d|||| 3.9| 2.6.30*| 0.10 |
+| 056a:010e||Fujitsu T732|| 3.12| 2.6.38| 0.25 |
+| 056a:010f|||| 3.12| 2.6.30*| 0.10 |
+| 056a:0114||Lenovo ThinkPad Helix 2 / Lenovo ThinkPad Tablet 10|| 3.17| 3.17| 0.21 |
+| 056a:0116|||| 3.16| 2.6.30| 0.10 |
+| 056a:0117||Panasonic CF-C7|| 3.16| 2.6.30| 0.25 |
+| 056a:0124||Fujitsu ARROWS Tab Q55/M||3.17|3.17|0.25|
+| 056a:012c|||| 3.18| 2.6.30| 0.10 |
 | 056a:0307| DTH-A1300| Cintiq Companion Hybrid| pen/pad sensor| 3.13| 2.6.38| 0.9 |
 | 056a:0309| DTH-A1300| Cintiq Companion Hybrid| touch sensor| 3.13| 2.6.38| 0.9|
 | 056a:030a| DTH-W1300| Cintiq Companion| pen/pad sensor| 3.18| 2.6.38| 0.11|
@@ -196,16 +200,41 @@ Medium:  (Bluetooth model)
 | 056a:034d| DTH-W1320| MobileStudio Pro 13| pen/pad sensor| 4.10| 2.6.30| 0.23|
 | 056a:034e| DTH-W1620| MobileStudio Pro 16| pen/pad sensor| 4.10| 2.6.30| 0.23|
 | 056a:4001|||| 3.8| 2.6.30*|
-| 056a:4004|||| 3.16| 2.6.30*|
-| 056a:5000|||| 3.16| 2.6.30*|
-| 056a:5002|||| 3.16| 2.6.30*|
-| 056a:5010|||| 3.17| 2.6.30*|
-| 056a:5013|||| 3.17| 3.17|
-| 056a:503e| | | Lenovo X1 Yoga| 3.17| 3.17|
-| 056a:5048| | | Lenovo Thinkpad Yoga 260| 3.17| 3.17|
-| 17ef:6004|||
-| 2.6.38
-| 2.6.30|
+| 056a:4004|||| 3.16| 2.6.30*| 0.10 |
+| 056a:4800|||| 3.17 | 3.17 | 0.15 |
+| 056a:4807|| Dell Latitude 11 5175 | | 3.17 | 3.17 | 0.31 |
+| 056a:4809|| Dell Venue 8 Pro 5855 | | 3.17 | 3.17 | 0.26 |
+| 056a:4814|| HP Elite x2 1012 G1 | | 3.17 | 3.17 | 0.25 |
+| 056a:481a|| HP EliteBook x360 1030 G2 | | 3.17 | 3.17 | 0.26 |
+| 056a:4822|| Dell XP 12 9250 | | 3.17 | 3.17 | 0.26 |
+| 056a:4824|| Dell Venue 8 Pro 5855 | | 3.17 | 3.17 | 0.26 |
+| 056a:4831|| Dell XPS 13 9365 | | 3.17 | 3.17 | 0.27 |
+| 056a:484c|| Dell Latitude 5285 | | 3.17 | 3.17 | 0.26 |
+| 056a:485e|| HP Elite x2 1012 G2 | | 3.17 | 3.17 | 0.30 |
+| 056a:5000|||| 3.16| 2.6.30*| 0.10 |
+| 056a:5002|| Fujitsu T904|| 3.16| 2.6.30*| 0.10 |
+| 056a:5010|| Lenovo ThinkPad T550 || 3.17| 2.6.30*| 0.26 |
+| 056a:5013|| Toshiba dynabook KIRA L93/39M|| 3.17| 3.17| 0.25 |
+| 056a:5014|| Lenovo ThinkPad Helix 2 || 3.17 | 3.17 | 0.25 |
+| 056a:503e|| Lenovo ThinkPad X1 Yoga|| 3.17| 3.17| 0.25 |
+| 056a:503f|| Lenovo ThinkPad X1 Yoga|| 3.17| 3.17| 0.25 |
+| 056a:5040|| Lenovo ThinkPad X1 Yoga|| 3.17| 3.17| 0.23 |
+| 056a:5044|| Lenovo Thinkpad Yoga 260|| 3.17| 3.17| 0.25 |
+| 056a:5048|| Lenovo Thinkpad Yoga 260|| 3.17| 3.17| 0.25 |
+| 056a:504a|| Lenovo ThinkPad P40 Yoga || 3.17 | 3.17 | 0.19 |
+| 056a:5090|| Lenovo ThinkPad Yoga 260 || 3.17 | 3.17 | 0.28 |
+| 056a:5099|| Lenovo MIIX 720-12IKB|| 3.17 | 3.17 | 0.28 |
+| 056a:509d|| Lenovo ThinkPad Yoga 370|| 3.17 | 3.17 | 0.28 |
+| 056a:50b4|| Lenovo ThinkPad X1 Yoga 2nd|| 3.17 | 3.17 | 0.29 |
+| 056a:50b6|| Lenovo ThinkPad X1 Yoga 2nd|| 3.17 | 3.17 | 0.28 |
+| 056a:50b8|| Lenovo ThinkPad X1 Yoga 2nd|| 3.17 | 3.17 | 0.28 |
+| 056a:50f1|| Lenovo Yoga 720|| 3.17 | 3.17 | 0.28 |
+| 056a:50f8|| Lenovo Yoga 720|| 3.17 | 3.17 | 0.28 |
+| 056a:50fd|| Lenovo Yoga 720|| 3.17 | 3.17 | 0.31 |
+| 056a:5110|| Lenovo Yoga 920|| 3.17 | 3.17 | 0.28 |
+| 056a:5146|| Lenovo ThinkPad X1 Yoga 3rd || 3.17 | 3.17 | 0.30 |
+| 17ef:6004|||| 2.6.38 | 2.6.30|
+| 2d1f:0012|| Acer Spin 11 CP311 || ? | N/A |
 | FUJ02E9||||||
 | FUJ02E5||||||
 | FUJ02E7||||||
