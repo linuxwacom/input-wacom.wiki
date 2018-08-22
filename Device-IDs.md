@@ -1,4 +1,6 @@
-The most up-to-date list of supported device IDs can be found at [wacom_ids](https://sourceforge.net/p/linuxwacom/input-wacom/ci/master/tree/3.7/wacom_wac.c).
+This page lists all known Wacom devices. The "Linux" column indicates that minimum kernel version that natively supports the tablet. The "input-wacom" column indicates the minimum kernel version that the tablet can be made to work with if you [install the input-wacom driver](https://github.com/linuxwacom/input-wacom/wiki/Installing-input-wacom-from-source). The "libwacom" column indicates the minimum version of the [libwacom library](https://github.com/linuxwacom/libwacom/wiki) that must be installed to configure the tablet through the GNOME Control Center.
+
+You can check your kernel version by running `uname -r`, and check your libwacom version with the help of your distribution's package management tools.
 
 ## USB Peripherals
 
