@@ -154,9 +154,6 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | WCOM4000||||||
 | WCOM501D|||||||
 
- Small: , (Bluetooth model)
-Medium:  (Bluetooth model)
-
 * \* Excluding Linux 2.6.36 and 2.6.37
 * † Touch features of tablet unavailable prior to 2.6.38
 * ‡ Touch features of tablet unavailable on 2.6.36
