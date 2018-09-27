@@ -138,6 +138,7 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | 056a:0356| DTH-3220| Cintiq Pro 32| touch sensor| 4.12 | 2.6.30 | 0.28 |
 | 056a:0357| PTH-660| Intuos Pro medium| 2nd-generation (USB interface)| 4.11| 2.6.30| 0.24 |
 | 056a:0358| PTH-860| Intuos Pro large| 2nd-generation (USB interface)| 4.11| 2.6.30| 0.24 |
+| 056a:0359| DTU-1141B|| pen sensor| 4.10| 2.6.32| 0.42 |
 | 056a:035A| DTH-1152|| pen sensor| 4.10| 2.6.30| 0.26 |
 | 056a:0368| DTH-1152|| touch sensor| 4.10| 2.6.30| 0.26 |
 | 056a:0374| CTL-4100| Intuos S| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
