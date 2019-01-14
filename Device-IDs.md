@@ -151,6 +151,7 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | 056a:037d| DTH-2452|| pen sensor| 4.10| 2.6.30| 0.28 |
 | 056a:037e| DTH-2452|| touch sensor| 4.10| 2.6.30| 0.29 |
 | 056a:0382| DTK-2451||| 4.10| 2.6.30| 0.28 |
+| 056a:0390| DTH-1660| Cintiq 16| | 4.10| 2.6.32| ~~0.33~~ |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
