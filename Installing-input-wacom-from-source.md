@@ -7,15 +7,19 @@ This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Ke
 Before building, you'll need to ensure the necessary dependencies have been installed on your system:
 
 <pre>
- sudo apt-get install linux-headers-$(uname -r) build-essential # on Debian, Ubuntu, Mint
- sudo apt-get install autoconf                                  # on Debian, Ubuntu, Mint
- sudo yum install gcc "kernel-devel-uname-r == $(uname -r)"     # on RHEL, CentOS, Fedora
- sudo pacman -Syy                                               # on Arch
- sudo pacman -S linux                                           # on Arch
- sudo reboot                                                    # on Arch
- sudo pacman -S linux-headers                                   # on Arch
- sudo zypper install kernel-devel                               # on open SUSE 11.4
- sudo zypper install --type pattern devel_basis                 # on open SUSE 11.4
+# Debian, Ubuntu, and Mint users:
+sudo apt-get install build-essential autoconf linux-headers-$(uname -r)
+
+# RHEL, CentOS, and Fedora users:
+sudo yum groupinstall 'Development Tools'
+sudo yum install "kernel-devel-uname-r == $(uname -r)"
+
+# Arch Linux and Manjaro users:
+sudo pacman -S base-devel linux-headers
+
+# SUSE users:
+sudo zypper install --type pattern devel_basis
+sudo zypper install kernel-devel
 </pre>
 
 ### Download ###
