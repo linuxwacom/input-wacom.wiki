@@ -130,12 +130,12 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | 056a:0343| DTK-1651| | | 4.4| 2.6.30| 0.19 |
 | 056a:034f| DTH-1320| Cintiq Pro 13| pen/pad sensor| 4.12| 2.6.30| 0.25 |
 | 056a:0350| DTH-1620| Cintiq Pro 16| pen/pad sensor| 4.12| 2.6.30| 0.25 |
-| 056a:0351| DTH-2420| Cintiq Pro 24| pen/pad sensor| 4.12 | 2.6.30 | 0.28 |
-| 056a:0352| DTH-3220| Cintiq Pro 32| pen/pad sensor| 4.12 | 2.6.30 | 0.28 |
+| 056a:0351| DTH-2420/DTH-2421| Cintiq Pro 24| pen/pad sensor| 4.12 | 2.6.30 | 0.28 |
+| 056a:0352| DTH-3220/DTH-3221| Cintiq Pro 32| pen/pad sensor| 4.12 | 2.6.30 | 0.28 |
 | 056a:0353| DTH-1320| Cintiq Pro 13| touch sensor| 4.12| 2.6.30| 0.25 |
 | 056a:0354| DTH-1620| Cintiq Pro 16| touch sensor| 4.12| 2.6.30| 0.25 |
-| 056a:0355| DTH-2420| Cintiq Pro 24| touch sensor| 4.12 | 2.6.30 | 0.28 |
-| 056a:0356| DTH-3220| Cintiq Pro 32| touch sensor| 4.12 | 2.6.30 | 0.28 |
+| 056a:0355| DTH-2420/DTH-2421| Cintiq Pro 24| touch sensor| 4.12 | 2.6.30 | 0.28 |
+| 056a:0356| DTH-3220/DTH-3221| Cintiq Pro 32| touch sensor| 4.12 | 2.6.30 | 0.28 |
 | 056a:0357| PTH-660| Intuos Pro medium| 2nd-generation (USB interface)| 4.11| 2.6.30| 0.24 |
 | 056a:0358| PTH-860| Intuos Pro large| 2nd-generation (USB interface)| 4.11| 2.6.30| 0.24 |
 | 056a:0359| DTU-1141B|| pen sensor| 4.10| 2.6.32| 0.42 |
@@ -147,7 +147,7 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | 056a:0378| CTL-6100WL| Intuos BT M| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
 | 056a:037a| CTL-472 | One by Wacom (s) | 2nd-generation | 4.16 | 2.6.30 | 0.28 |
 | 056a:037b| CTL-672 | One by Wacom (m) | 2nd-generation | 4.16 | 2.6.30 | 0.28 |
-| 056a:037c| DTK-2420| Cintiq Pro 24| pen-only model| 4.12 | 2.6.30 | 0.28 |
+| 056a:037c| DTK-2420/DTK-2421| Cintiq Pro 24| pen-only model| 4.12 | 2.6.30 | 0.28 |
 | 056a:037d| DTH-2452|| pen sensor| 4.10| 2.6.30| 0.28 |
 | 056a:037e| DTH-2452|| touch sensor| 4.10| 2.6.30| 0.29 |
 | 056a:0382| DTK-2451||| 4.10| 2.6.30| 0.28 |
