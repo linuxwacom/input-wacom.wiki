@@ -1,4 +1,4 @@
-Guides
+# Guides
 * [[Installing input-wacom from source]]
 * Tablet Operation
   * [[ExpressKey Remote]]
@@ -14,27 +14,27 @@ Guides
   * [[Making Backports|For Developers: Backports]]
   * [[Making Releases|For Developers: Making input-wacom releases]]
 
-Support
+# Support
 * [[Mailing lists and support]]
 
-* Advanced
-  * [[Kernel tablet events|Kernel Input Event Overview]]
-  * [[Kernel Datastream Example]]
-  * [[Wacom Protocols]]
-  * [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
-  * [[How Wacom tablets work]]
+# Advanced
+* [[Kernel tablet events|Kernel Input Event Overview]]
+* [[Kernel Datastream Example]]
+* [[Wacom Protocols]]
+* [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
+* [[How Wacom tablets work]]
 
-References
+# References
 * [[Device IDs]]
 * [[FAQ]]
 * [[History]]
 * [[Kernel drivers]]
 
-Debugging
+# Debugging
 * [[Common Issues]]
 * [[Testing Tablet Detection]]
 * [[Analysing kernel events]]
 
-Miscellaneous
+# Miscellaneous
 * [[Notes on the Driver|For Developers: Notes on the driver]]
 * [[Issue: Newer Wacom Devices on Centos 7.4  and RHEL 7.4]]
