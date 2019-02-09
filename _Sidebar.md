@@ -17,13 +17,6 @@
 # Support
 * [[Mailing lists and support]]
 
-# Advanced
-* [[Kernel tablet events|Kernel Input Event Overview]]
-* [[Kernel Datastream Example]]
-* [[Wacom Protocols]]
-* [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
-* [[How Wacom tablets work]]
-
 # References
 * [[Device IDs]]
 * [[FAQ]]
@@ -34,6 +27,13 @@
 * [[Common Issues]]
 * [[Testing Tablet Detection]]
 * [[Analysing kernel events]]
+
+# Advanced
+* [[Kernel tablet events|Kernel Input Event Overview]]
+* [[Kernel Datastream Example]]
+* [[Wacom Protocols]]
+* [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
+* [[How Wacom tablets work]]
 
 # Miscellaneous
 * [[Notes on the Driver|For Developers: Notes on the driver]]
