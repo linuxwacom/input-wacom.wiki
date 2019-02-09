@@ -1,0 +1,40 @@
+Guides
+* [[Installing input-wacom from source]]
+* Tablet Operation
+  * [[ExpressKey Remote]]
+  * [[Touch Arbitration for USB Tablets]]
+* Tips & Tricks
+  * [[Fixed device files with udev]]
+  * [[Secure Boot]]
+  * [[sysfs: Serial number and firmware version from Linux]]
+* Contributing
+  * [[submit a bug]]
+  * [[Using Git|For Developers: Using Git]]
+  * [[Submitting Patches|For Developers: Submitting Patches]]
+  * [[Making Backports|For Developers: Backports]]
+  * [[Making Releases|For Developers: Making input-wacom releases]]
+
+Support
+* [[Mailing lists and support]]
+
+* Advanced
+  * [[Kernel tablet events|Kernel Input Event Overview]]
+  * [[Kernel Datastream Example]]
+  * [[Wacom Protocols]]
+  * [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
+  * [[How Wacom tablets work]]
+
+References
+* [[Device IDs]]
+* [[FAQ]]
+* [[History]]
+* [[Kernel drivers]]
+
+Debugging
+* [[Common Issues]]
+* [[Testing Tablet Detection]]
+* [[Analysing kernel events]]
+
+Miscellaneous
+* [[Notes on the Driver|For Developers: Notes on the driver]]
+* [[Issue: Newer Wacom Devices on Centos 7.4  and RHEL 7.4]]
