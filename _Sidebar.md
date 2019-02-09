@@ -7,6 +7,10 @@
   * [[Fixed device files with udev]]
   * [[Secure Boot]]
   * [[sysfs: Serial number and firmware version from Linux]]
+* Debugging
+  * [[Common Issues]]
+  * [[Testing Tablet Detection]]
+  * [[Analysing kernel events]]
 * Contributing
   * [[submit a bug]]
   * [[Using Git|For Developers: Using Git]]
@@ -22,11 +26,6 @@
 * [[FAQ]]
 * [[History]]
 * [[Kernel drivers]]
-
-# Debugging
-* [[Common Issues]]
-* [[Testing Tablet Detection]]
-* [[Analysing kernel events]]
 
 # Advanced
 * [[Kernel tablet events|Kernel Input Event Overview]]
