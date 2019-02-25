@@ -4,7 +4,7 @@
   * [[ExpressKey Remote]]
   * [[Touch Arbitration for USB Tablets]]
 * **Tips & Tricks**
-  * [[Brightness and Contrast Controls]]
+  * [[Display Settings (Brightness, Contrast, etc.)]]
   * [[Fixed device files with udev]]
   * [[Secure Boot]]
   * [[sysfs: Serial number and firmware version from Linux]]
