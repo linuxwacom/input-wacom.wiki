@@ -1,5 +1,7 @@
 Several of Wacom's Cintiq displays use software rather than hardware controls to adjust brightness and contrast. Linux has a pair of utilities that may be used to change the settings depending on your distribution.
 
+# DDC Monitor Control
+
 ## Prerequisites
 Before running any of the commands below, you must first ensure the kernel's I2C driver has been loaded. This can be done temporarily by running `sudo modprobe i2c-dev`. Alternatively, the I2C driver can be automatically loaded whenever the system starts by adding `i2c-dev` to your system's module load file (one of `/etc/modules`, `/etc/modules.conf`, or file inside `/etc/modules-load.d/`). After loading the I2C driver, there should be one or more files named `/dev/i2c-<n>` that correspond to the various I2C devices connected to the system.
 
@@ -97,3 +99,20 @@ The ddccontrol program is an alternative to ddcutil that may be available on old
 
 ## Adjusting in another OS
 As a last resort, the display settings can usually be adjusted by temporarily connecting the Cintiq to a computer running Windows or macOS. The Wacom driver includes a "Wacom Display Settings" tool that can quickly adjust the monitor to your preferences. The values are stored on the device and will persist after returning to the Linux environment. Instructions on using "Wacom Display Settings" tool can be found [here](http://101.wacom.com/UserHelp/en/OSD.htm).
+
+
+# Other Settings
+This is a list of other settings that might be useful to adjust:
+
+## Full-range RGB
+The Intel graphics driver for Linux sends "limited range" (16-235) RGB values to HDMI displays by default. To prevent blacks from being crushed and whites from being blown out, you will want to run the following command to have it send the full 0-255 range of RGB values. Note that this preference will be reset if you restart the computer, and possibly even if you logout. If you are using a color-managed workflow, be sure this setting is the same when calibrating the display and viewing content.
+
+~~~
+$ xrandr --output "<OUTPUT>" --set "Broadcast RGB" "Full"
+~~~
+
+You can return to using limited range with the following command:
+
+~~~
+$ xrandr --output "<OUTPUT>" --set "Broadcast RGB" "Limited 16:235"
+~~~
