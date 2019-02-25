@@ -1,17 +1,18 @@
 # Guides
 * [[Installing input-wacom from source]]
-* Tablet Operation
+* **Tablet Operation**
   * [[ExpressKey Remote]]
   * [[Touch Arbitration for USB Tablets]]
-* Tips & Tricks
+* **Tips & Tricks**
+  * [[Brightness and Contrast Controls]]
   * [[Fixed device files with udev]]
   * [[Secure Boot]]
   * [[sysfs: Serial number and firmware version from Linux]]
-* Debugging
+* **Debugging**
   * [[Common Issues]]
   * [[Testing Tablet Detection]]
   * [[Analysing kernel events]]
-* Contributing
+* **Contributing**
   * [[submit a bug]]
   * [[Using Git|For Developers: Using Git]]
   * [[Submitting Patches|For Developers: Submitting Patches]]
