@@ -31,6 +31,13 @@ Open a terminal and navigate into the extracted/cloned input-wacom directory. Ne
 ```sh
 $ if test -x ./autogen.sh; then ./autogen.sh; else ./configure; fi && make && sudo make install || echo "Build Failed"
 ```
+
+If your system requires kernel modules to be signed to satisfy secure boot requirements, use the following command instead (only available with input-wacom 0.43.0 and later). Also, be sure you've configured your system as outlined in the [[Secure Boot]] tutorial:
+
+```sh
+$ if test -x ./autogen.sh; then ./autogen.sh --enable-module-signing; else ./configure --enable-module-signing; fi && make && sudo make install || echo "Build Failed"
+```
+
 ### Module Loading ###
 The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
 
