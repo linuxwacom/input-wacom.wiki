@@ -74,8 +74,8 @@ You can check your kernel version by running `uname -r`, and check your libwacom
 | 056a:00c0| DTF-720| | | 2.6.22| 2.6.30| 0.5 |
 | 056a:00c2| | | DTF-720a?| 2.6.31| 2.6.30|
 | 056a:00c4| DTF-521| | | 2.6.22| 2.6.30|
-| 056a:00c5| DTZ-20WSX| Cintiq 20WSX| | 2.6.26| 2.6.30| 0.3 |
-| 056a:00c6| DTZ-12WX| Cintiq 12WX| | 2.6.25| 2.6.30| 0.3 |
+| 056a:00c5| DTZ-2000W| Cintiq 20WSX| | 2.6.26| 2.6.30| 0.3 |
+| 056a:00c6| DTZ-1200W| Cintiq 12WX| | 2.6.25| 2.6.30| 0.3 |
 | 056a:00c7| DTU-1931| | | 2.6.28| 2.6.30| 0.8 |
 | 056a:00cc| DTK-2100| Cintiq 21UX| | 2.6.35| 2.6.30| 0.2 |
 | 056a:00ce| DTU-2231| | | 2.6.36| 2.6.30| 0.5 |
