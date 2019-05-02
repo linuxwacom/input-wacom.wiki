@@ -2,6 +2,8 @@ This page lists all known Wacom devices. The "Linux" column indicates that minim
 
 You can check your kernel version by running `uname -r`, and check your libwacom version with the help of your distribution's package management tools.
 
+Basic information on the format of model numbers can be found in the [[model number cheatsheet]].
+
 ## USB Peripherals
 
 | Device ID| Model Number| Model Name| Notes| Linux| input-wacom| libwacom|
