@@ -4,10 +4,10 @@ it to work properly. These steps will reset the EKR and hopefully fix your probl
 
 Find the sysfs wacom_remote directory:
 
-<code>
-$ cd /sys <br>
+<pre>
+$ cd /sys
 $ find . -iname *wacom*
-</code>
+</pre>
 
 There will be a line like the following:
 ./devices/pci0000:00/0000:00:14.0/usb3/3-4/3-4:1.0/0003:056A:0331.0001/wacom_remote
