@@ -29,7 +29,7 @@ Because Protocol 4 and Protocol 5 devices share the same communication protocol 
 
 But to keep everyone on their toes, the term Protocol 4/5 is also used to refer to the original serial port communication protocol and its related command set.
 
-See [Serial Protocol IV](http://linuxwacom.sourceforge.net/wiki/index.php/Serial_Protocol_IV) for more information on this serial protocol.
+See [Serial Protocol IV](https://github.com/jigpu/linuxwacom-wiki-archive/blob/master/wiki/Serial_Protocol_IV.md) for more information on this serial protocol.
 
 ## Serial ISDV4 Protocol ##
 
@@ -37,7 +37,7 @@ A communication protocol still in use is for wacom devices that communicate over
 
 Depending on the hardware, this protocol can support 2 different Event Data Packets.  One is used for typical stylus data while the other is used for touchscreen touch data.
 
-See the [ISDV4 Protocol](http://linuxwacom.sourceforge.net/wiki/index.php/ISDV4_Protocol) page for further information.
+See the [ISDV4 Protocol](https://github.com/jigpu/linuxwacom-wiki-archive/blob/master/wiki/ISDV4_Protocol.md) page for further information.
 
 ## HID-Wacom Protocol ##
 Last Modified August 2011
@@ -49,4 +49,4 @@ I've not compared like serial devices to like USB devices but there is a good ch
 
 Recently, several Tablet PC's that used to use serial ISDV4 links are now using USB links and sometimes have ISD V4 in their name.  This can cause some confusion to end users since this devices do not use the serial ISDV4 Communication Protocol nor does their Event Data Packet formats look anything like ISDV4 packets.  The ISDV4 name in this case is only indicating that its a Tablet PC using the HID-Wacom Communication Protocol along with the Tablet PC Event Packet format.
 
-See the [USB Protocol](http://linuxwacom.sourceforge.net/wiki/index.php/USB_Protocol) page for further information.
+See the [USB Protocol](https://github.com/jigpu/linuxwacom-wiki-archive/blob/master/wiki/USB_Protocol.md) page for further information.
