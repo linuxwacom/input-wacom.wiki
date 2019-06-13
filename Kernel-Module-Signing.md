@@ -35,7 +35,7 @@ The module signing process consists of three parts: generating a key, getting th
 
 ## Generating a Key
 
-When compiling a kernel for yourself with module verification enable,d the kernel will automatically generate a key for you as part of the build process. The resulting private and public keys will be stored at `/certs/signing_key.pem` and `signing_key.x509`. This key will be implicitly trusted as outlined in the [Trusting a Key](#trusting-a-key) section below.
+When compiling a kernel for yourself with module verification enabled, the kernel will automatically generate a key for you as part of the build process. The resulting private and public keys will be stored at `/certs/signing_key.pem` and `signing_key.x509`. This key will be implicitly trusted as outlined in the [Trusting a Key](#trusting-a-key) section below.
 
 Keys can also be manually generated. This is primarily useful for users of distribution-provided kernels, but can also be helpful if you want to perform the key generation on a seperate machine or rely on cryptographic hardware. Unless you can point the kernel at the generated key before compiling (or make use of the `CONFIG_SYSTEM_EXTRA_CERTIFICATE` option), you *must* take steps to add the key to the kernel's list of trusted keys as described in the [Trusting a Key](#trusting-a-key) section below.
 
