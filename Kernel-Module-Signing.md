@@ -15,7 +15,7 @@ While module signing can provide valuable security benefits, it often impacts us
 
 # Workarounds
 
-We recommend following the (Module Signing)[#module-signing] instructions below if possible. However, the module signing framework can be bypassed or disabled in the following ways:
+We recommend following the [Module Signing](#module-signing) instructions below if possible. However, the module signing framework can be bypassed or disabled in the following ways:
 
   * Lockdown mode can be disabled until the next reboot with a "Magic SysRq" keypress. You will need to run `sudo sysctl kernel.sysrq=1` and then press `ALT+SysRq+x`. Afterwards, these two messages should be appended to the dmesg log: `sysrq : SysRq : Disabling Secure Boot restrictions` and `Lifting lockdown`.
 
