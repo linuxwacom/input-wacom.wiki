@@ -10,13 +10,12 @@ This section describes how to do a new input-wacom release.
 0.    By default, the git push command doesn’t transfer tags to remote servers. Push the tag to the remote: <code>git push origin input-wacom-VERSION</code>.
 0. Make sure you have the dependencies for the release script: <code>jq</code> and <code>curl</code>.
 0. Run the release script: <code>release.sh</code> with the correct arguments. This script will push the tag and upload the tarball to the remote. example: 
-<code> ./release.sh --github skomra:de0e4dc3efbf2d008053027708227b365b7f80bf --sourceforge skomra@ . </code> See below for an explanation of the parameters to the script.
-0.    Sign off the generated .announce email and add a short announcement summarizing the new features in this version. Check that the tarball url in the .announce email is a valid link. Send it to the linuxwacom-announce list using <code>git send-email</code>.
-0.    Close all Sourceforge and Github bugs that were fixed in this release and which are fixed in an upstream Linux release by setting the status to "closed-fixed" and posting the following message: "Fix available in Linux <version> and input-wacom <version>" 
+<code> ./release.sh --github skomra:de0e4dc3efbf2d008053027708227b365b7f80bf . </code> See below for an explanation of the parameters to the script.
+0.    Summarize the new features in this release and add it to the release description on Github.
+0.    Close all Github bugs that were fixed in this release and which are fixed in an upstream Linux release by setting the status to "closed-fixed" and posting the following message: "Fix available in Linux <version> and input-wacom <version>" 
 
 #### Release script Parameters ####
 | Parameter | Value | Exaplanation |
 | ---------- | ---------- | ---- |
-| <code>--sourceforge</code> | `<Sourceforge username>`@ | for the Sourceforge release |
 | <code>--github</code> |  `<your Github username>` | If you do not use 2 Factor Authentication (2FA), you will be prompted for your password. If you use 2FA you need to append ":KEY" to your username where ":KEY" is an authentication token you can generate here: https://github.com/settings/tokens |
 | | 'dot' (<code>.</code>) | takes the place of the project name |
