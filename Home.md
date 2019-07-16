@@ -23,10 +23,5 @@ input-wacom contains the downstream and backport versions of the Linux Kernel Wa
 
 ### Mailing Lists ###
 
-### Legacy support ###
-If you are running on kernels older than 2.6.30 or X servers older than 1.7, the old (old) website is still available
-[here](http://linuxwacom.sourceforge.net/index_old.php).
-</div>
-
 ### Sourceforge ###
-This project was formerly hosted on Sourceforge, for historic questions you may want to check the [Sourceforge wiki archive](http://linuxwacom.sourceforge.net/wiki/index.php/Main_Page). 
+This project was formerly hosted on Sourceforge, for historical information you may want to check the [Sourceforge wiki archive](https://github.com/jigpu/linuxwacom-wiki-archive/tree/master/wiki). 
