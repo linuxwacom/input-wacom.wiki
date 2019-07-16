@@ -22,7 +22,7 @@ To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/
 
 ### input-wacom (backport) support ###
 
-Once a device is supported upstream, feel free to submit patches for backported support to the the [linuxwacom-devel](https://lists.sourceforge.net/lists/listinfo/linuxwacom-devel) mailing list
+Once a device is supported upstream, feel free to submit patches for backported support using pull requests on Github.
 
 
 
