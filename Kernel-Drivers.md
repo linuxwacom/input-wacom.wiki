@@ -19,10 +19,10 @@ The '''wacom.ko''' kernel driver provides hardware support for Wacom tablets whi
 The '''wacom-hid.ko''' kernel driver provides support for Wacom tablets that communicate over Bluetooth. At the moment, this is limited to the Graphire4 Wireless and the Intuos4 Wireless. Despite the appearance, the "Wireless Accessory Kit" available for use with some Bamboo-series tablets is '''not''' a Bluetooth adapter and is handled by the wacom.ko driver.
 
 ### wacom_w8001.ko ###
-The '''wacom_w8001.ko''' kernel driver provides support for Wacom digitizers which communicate over a serial bus and use the [ISDV4 Protocol](http://linuxwacom.sourceforge.net/wiki/index.php/ISDV4_Protocol). The ISDv4 protocol is used exclusively by digitizers integrated into 3rd-party products (e.g. Tablet PCs). While most ISDv4 digitizers use the serial bus for communication, there are a few which use USB and are handled by wacom.ko.
+The '''wacom_w8001.ko''' kernel driver provides support for Wacom digitizers which communicate over a serial bus and use the [ISDV4 Protocol](https://github.com/linuxwacom/input-wacom/wiki/For-Developers%3A-ISDV4-Protocol). The ISDv4 protocol is used exclusively by digitizers integrated into 3rd-party products (e.g. Tablet PCs). While most ISDv4 digitizers use the serial bus for communication, there are a few which use USB and are handled by wacom.ko.
 
 ### wacom_serial.ko ###
-The '''wacom_serial.ko''' kernel driver provides support for Wacom tablets that communicate over a serial bus and use [Serial Protocol IV](http://linuxwacom.sourceforge.net/wiki/index.php/Serial_Protocol_IV). This protocol was used by the Digitizer II (UD series), PenPartner, Graphire, and Cintiq series of Wacom serial tablets.
+The '''wacom_serial.ko''' kernel driver provides support for Wacom tablets that communicate over a serial bus and use [Serial Protocol IV](https://github.com/jigpu/linuxwacom-wiki-archive/blob/master/wiki/Serial_Protocol_IV.md). This protocol was used by the Digitizer II (UD series), PenPartner, Graphire, and Cintiq series of Wacom serial tablets.
 
 ### wacom_serial5.ko ###
 The '''wacom_serial5.ko''' kernel driver provides support for Wacom tablets that communicate over a serial bus and use Serial Protocol V. This protocol was used by the Intuos and Intuos2 serial tablets.
