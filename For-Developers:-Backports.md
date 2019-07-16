@@ -10,7 +10,7 @@ Before beginning, you'll need to be sure your development machine has a copy of 
  (kernel.git)~ git remote add dtor https://git.kernel.org/pub/scm/linux/kernel/git/dtor/input.git
 </pre>
 
-In addition, to keep [our Github repo](https://github.com/linuxwacom/input-wacom) in sync with our backup repo (currently Sourceforge), it will need to be added as a "remote" of the input-wacom repository as well. Furthermore, if you would like the full benefit of our continuous integration tests, it is recommended to fork the Github repository and then [sign up for a Travis-CI account](https://travis-ci.org/). Once the fork has been made and the repository enabled in Travis-CI, you can add it as a remote as well:
+In addition, if you would like the full benefit of our continuous integration tests, it is recommended to fork the Github repository and then [sign up for a Travis-CI account](https://travis-ci.org/). Once the fork has been made and the repository enabled in Travis-CI, you can add it as a remote as well:
 
 <pre>
  (input-wacom.git)~ git remote add mirror https://github.com/linuxwacom/input-wacom.git
