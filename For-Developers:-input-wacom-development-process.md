@@ -10,7 +10,7 @@ The input-wacom driver is available through git for developers to hack on. Befor
 </pre>
 
 ### Submitting ###
-Patches to input-wacom have no guarantee of being accepted into upstream kernels. Thus, patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first.
+We try to keep the 4.5 and 3.17 drivers as close to upstream as possible. Therefore, patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first. 
 
 To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/vger-lists.html#linux-input) where they must be approved by Jiri Kosina. After Jiri accepts them into one of his trees, they can be (backported and) applied to input-wacom.
 
