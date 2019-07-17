@@ -10,18 +10,11 @@ Bugs:
 To submit a [bug](https://github.com/linuxwacom/input-wacom/issues), create an
 issue on Github.
 
-
-[[Wacom Tablet Set Up|Set-Up Your Tablet]]
-
- There is also a small [[FAQ]] which we hope will grow over time.
-
-Please see the sidebar for other topics, and see the Wacom X Driver, and libwacom for issues associated with those projects. 
+Please see the sidebar for other topics, and see the Wacom X Driver, and libwacom for issues associated with those projects. There is also a small [[FAQ]] which we hope will grow over time.
 
 ### For Developers ###
 
-input-wacom contains the downstream and backport versions of the Linux Kernel Wacom driver. Please see the [[submitting patches page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-Submitting-Patches]]. Also, please note the topics beginning with "For Developers" in the sidebar.
-
-### Mailing Lists ###
+input-wacom contains the downstream and backport versions of the Linux Kernel Wacom driver. Please see the [[development process page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-input-wacom-development-process]]. Also, please note the topics beginning with "For Developers" in the sidebar.
 
 ### Sourceforge ###
 This project was formerly hosted on Sourceforge, for historical information you may want to check the [Sourceforge wiki archive](https://github.com/jigpu/linuxwacom-wiki-archive/tree/master/wiki). 
