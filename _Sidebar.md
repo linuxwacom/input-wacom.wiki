@@ -15,7 +15,7 @@
 * **Contributing**
   * [[submit a bug]]
   * [[Using Git|For Developers: Using Git]]
-  * [[Submitting Patches|For Developers: Submitting Patches]]
+  * [[Development Process|For Developers: input wacom development process]]
   * [[Making Backports|For Developers: Backports]]
   * [[Making Releases|For Developers: Making input-wacom releases]]
 
