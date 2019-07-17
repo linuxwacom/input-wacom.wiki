@@ -25,4 +25,6 @@ To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/
 Once a device is supported upstream, feel free to submit patches for backported support using pull requests on Github.
 
 
+### Pull Requests ###
 
+For information on making a pull request please see https://help.github.com/en/articles/about-pull-requests
