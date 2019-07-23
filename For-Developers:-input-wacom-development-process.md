@@ -26,7 +26,3 @@ To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/
 
 Once a device is supported upstream, feel free to submit patches for backported support using pull requests on Github. Please see [[Submitting Patches|https://github.com/linuxwacom/xf86-input-wacom/wiki/For-Developers:-Making-Patches]] for the linuxwacom project's guidelines for the submission process.
 
-
-### Pull Requests ###
-
-For information on making a pull request please see https://help.github.com/en/articles/about-pull-requests
