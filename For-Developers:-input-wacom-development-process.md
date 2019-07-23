@@ -16,6 +16,13 @@ We try to keep the 4.5 and 3.17 drivers as close to upstream as possible. Theref
 
 To do this, submit them to [linux-input@vger.kernel.org](http://vger.kernel.org/vger-lists.html#linux-input) where they must be approved by Jiri Kosina or Benjamin Tissoires. After Jiri or Benjamin accepts them into one of thier trees, they can be (backported and) applied to input-wacom.
 
+A rough guide to doing this is:
+
+0. Clone the kernel source tree <pre> https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git </pre>
+0. Make and commit your changes <pre> git commit drivers/hid/wacom... </pre>
+0. Create a patch <pre> git format-patch HEAD~ # for one commit</pre> 
+0. Send your patch to the list <pre> git send-email --to linux-input@vger.kernel.org 0001-patch-name.patch
+
 #### Resources for submitting upstream patches ####
 
 * http://nickdesaulniers.github.io/blog/2017/05/16/submitting-your-first-patch-to-the-linux-kernel-and-responding-to-feedback/
