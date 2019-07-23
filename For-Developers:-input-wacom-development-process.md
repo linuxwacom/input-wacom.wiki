@@ -9,7 +9,7 @@ The input-wacom driver is available through git for developers to hack on. Befor
  cd input-wacom
 </pre>
 
-Please see [[Making Patches|https://github.com/linuxwacom/xf86-input-wacom/wiki/For-Developers:-Making-Patches]] for general patch format.
+Please see [[Making Patches|https://github.com/linuxwacom/xf86-input-wacom/wiki/For-Developers:-Making-Patches]] for general patch format. See [[Installing |https://github.com/linuxwacom/input-wacom/wiki/Installing-input-wacom-from-source]] for info on how to build and install the driver.
 
 ### Submitting Upstream ###
 We try to keep the 4.5 and 3.17 drivers as close to upstream as possible. Therefore, patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first. 
