@@ -153,7 +153,9 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:037d| DTH-2452|| pen sensor| 4.10| 2.6.30| 0.28 |
 | 056a:037e| DTH-2452|| touch sensor| 4.10| 2.6.30| 0.29 |
 | 056a:0382| DTK-2451||| 4.10| 2.6.30| 0.28 |
-| 056a:0390| DTH-1660| Cintiq 16| | 4.10| 2.6.32| ~~0.33~~ |
+| 056a:0390| DTH-1660| Cintiq 16| | 4.10| 2.6.32| 0.33 |
+| 056a:0392| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 2.6.32| 0.43 |
+| 056a:0396| DTK-1660E| Cintiq 16| | 4.10| 2.6.32| 0.43 |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
@@ -172,7 +174,7 @@ Basic information on the format of model numbers can be found in the [[model num
 |056a:0361| PTH-860| Intuos Pro large| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 0.26 |
 | 056a:0377| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
 | 056a:0379| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
-
+|056a:0393| PTH-460| Intuos Pro small| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 0.43 |
 ## Tablet PCs
 
 | ID| Model Number(s)| Model Name(s)| Note| Linux| input-wacom | libwacom|
