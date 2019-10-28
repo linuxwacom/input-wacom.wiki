@@ -48,7 +48,7 @@ $ modinfo wacom | grep version
 ```
 
 ## Next Steps ##
-If in the future your kernel is updated by your distribution you will need to re-install the driver for that kernel version. To do so, rerun ./autogen.sh or ./configure and then follow the original installation instructions.
+If in the future your kernel is updated by your distribution you will need to re-install the driver for that kernel version. To do so, rerun <code>./autogen.sh</code> or <code>./configure</code> and then follow the original installation instructions.
 
 Upgrading the X driver might also be necessary. Please see the instructions for [updating the xf86-input-wacom driver](https://github.com/linuxwacom/xf86-input-wacom/wiki/Building-The-Driver) if you need to update your X driver.
 
