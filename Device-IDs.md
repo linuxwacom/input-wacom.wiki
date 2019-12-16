@@ -216,8 +216,8 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:0399| DTH-W1620| MobileStudio Pro 16| pen/pad sensor| 5.3| 2.6.30| 1.2? |
 | 056a:039a| DTH-W1320| MobileStudio Pro 13| touch sensor| 4.10| 2.6.30| 1.2? |
 | 056a:039b| DTH-W1620| MobileStudio Pro 16| touch sensor| 4.10| 2.6.30| 1.2? |
-| 056a:03aa| DTH-W1620| MobileStudio Pro 16| touch sensor| 4.10| 2.6.32| 1.2? |
-| 056a:03ac| DTH-W1620| MobileStudio Pro 16| pen/pad sensor| 5.5?| 2.6.32| 1.2? |
+| 056a:03aa| DTH-W1620| MobileStudio Pro 16| pen/pad sensor| 5.5?| 2.6.32| 1.2? |
+| 056a:03ac| DTH-W1620| MobileStudio Pro 16| touch sensor| 4.10| 2.6.32| 1.2? |
 | 056a:4001|||| 3.8| 2.6.30*|
 | 056a:4004|||| 3.16| 2.6.30*| 0.10 |
 | 056a:4800|||| 3.17 | 3.17 | 0.15 |
