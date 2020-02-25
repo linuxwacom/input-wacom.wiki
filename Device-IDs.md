@@ -156,6 +156,8 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:0390| DTH-1660| Cintiq 16| | 4.10| 2.6.32| 0.33 |
 | 056a:0392| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 2.6.32| 0.43 |
 | 056a:0396| DTK-1660E| Cintiq 16| | 4.10| 2.6.32| 0.43 |
+| 056a:03aa| DTH-W1620| Mobile Studio Pro 16|pen sensor | 4.10| 2.6.32| 0.45 |
+| 056a:03ac| DTH-W1620| Mobile Studio Pro 16|touch sensor | 4.10| 2.6.32| 0.45 |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
