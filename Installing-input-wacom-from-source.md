@@ -36,7 +36,7 @@ If your system requires kernel modules to be signed to satisfy secure boot requi
 
 
 ### Module Loading ###
-The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
+The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command with a tablet connected. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
 
 ```sh
 grep "" /sys/module/wacom*/version
