@@ -12,6 +12,7 @@
   * [[Common Issues]]
   * [[Testing Tablet Detection]]
   * [[Analysing kernel events]]
+  * [[Using git bisect]]
 * **Contributing**
   * [[submit a bug]]
   * [[Using Git|For Developers: Using Git]]
