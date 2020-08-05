@@ -143,10 +143,10 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:0359| DTU-1141B|| pen sensor| 4.10| 2.6.32| 0.42 |
 | 056a:035A| DTH-1152|| pen sensor| 4.10| 2.6.30| 0.26 |
 | 056a:0368| DTH-1152|| touch sensor| 4.10| 2.6.30| 0.26 |
-| 056a:0374| CTL-4100| Intuos S| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
-| 056a:0375| CTL-6100| Intuos M| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
-| 056a:0376| CTL-4100WL| Intuos BT S| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
-| 056a:0378| CTL-6100WL| Intuos BT M| 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
+| 056a:0374| CTL-4100| Intuos S| **[FAQ](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
+| 056a:0375| CTL-6100| Intuos M| **[FAQ](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
+| 056a:0376| CTL-4100WL| Intuos BT S| **[FAQ](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
+| 056a:0378| CTL-6100WL| Intuos BT M| **[FAQ](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 2.6.30| 0.30 |
 | 056a:037a| CTL-472 | One by Wacom (s) | 2nd-generation | 4.16 | 2.6.30 | 0.28 |
 | 056a:037b| CTL-672 | One by Wacom (m) | 2nd-generation | 4.16 | 2.6.30 | 0.28 |
 | 056a:037c| DTK-2420/DTK-2421| Cintiq Pro 24| pen-only model| 4.12 | 2.6.30 | 0.28 |
