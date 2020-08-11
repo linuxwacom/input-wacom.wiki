@@ -153,7 +153,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:037d| DTH-2452|| pen sensor| 4.10| 2.6.30| 0.28 |
 | 056a:037e| DTH-2452|| touch sensor| 4.10| 2.6.30| 0.29 |
 | 056a:0382| DTK-2451||| 4.10| 2.6.30| 0.28 |
-| 056a:0390| DTH-1660| Cintiq 16| | 4.10| 2.6.32| 0.33 |
+| 056a:0390| DTK-1660| Cintiq 16| | 4.10| 2.6.32| 0.33 |
 | 056a:0392| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 2.6.32| 0.43 |
 | 056a:0396| DTK-1660E| Cintiq 16| | 4.10| 2.6.32| 0.43 |
 | 056a:03a6| DTC133| Wacom One Creative Pen Display|| 4.10| 2.6.32| 1.3 |
