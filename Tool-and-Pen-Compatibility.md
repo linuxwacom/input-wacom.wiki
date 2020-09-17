@@ -1,3 +1,5 @@
+# Professional Products
+
 # Consumer Products
 
 ## L-Series Tools (Gen 3)
@@ -157,6 +159,8 @@ Names: Bamboo Pen
 * **Replacement nibs:** PSI-A011 (Polyacetal); PSI-A023 (Ink refill, black)
 * **Designed for:** Graphire (ET-0405)
 * **Compatibility:** See section header for "E-Series Tools"
+
+# Business Products
 
 # Sources
 * [Product manuals](https://www.wacom.com/en-us/support/product-support/drivers)
