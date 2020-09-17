@@ -160,3 +160,4 @@ Names: Bamboo Pen
 
 # Sources
 * https://tablet.wacom.co.jp/products/products_option24.html (And other "products_optionXX.html" pages)
+* https://machollywood.com/blogs/news/wacom-pen-compatibility
