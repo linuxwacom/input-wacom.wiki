@@ -25,6 +25,7 @@
 
 # References
 * [[Device IDs]]
+* [[Tool and Pen Compatibility]]
 * [[FAQ]]
 * [[History]]
 * [[Kernel drivers]]
