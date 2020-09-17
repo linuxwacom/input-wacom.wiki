@@ -159,5 +159,6 @@ Names: Bamboo Pen
 * **Compatibility:** See section header for "E-Series Tools"
 
 # Sources
+* [Product manuals](https://www.wacom.com/en-us/support/product-support/drivers)
 * https://tablet.wacom.co.jp/products/products_option24.html (And other "products_optionXX.html" pages)
 * https://machollywood.com/blogs/news/wacom-pen-compatibility
