@@ -1,6 +1,6 @@
 # LP170
 * Names: "Pen, standard, without eraser"; "Pen, premium, with eraser"
-* Variants: LP-170-0K / LP-170 (No eraser, Black); LP-170G (No eraser, Green); LP-170E-0K / LP-170E (Eraser, Black); LP-170E-0W (Eraser, White); LP-170E-0P (Eraser, Pink); LP-170ES (Eraser; Silver)
+* Variants: LP-170-0K / LP-170 (No eraser, Black); LP-170G (No eraser, Green); LP-170E-0K / LP-170E (Eraser, Black); LP-170E-0W (Eraser, White); LP-170E-0P (Eraser, Pink); LP-170ES (Eraser, Silver)
 * Replacement nibs: ACK-204-01K (Black); ACK-204-01W (White)
 * Designed for: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670)
 * Compatible with: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670); Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
