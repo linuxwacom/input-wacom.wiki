@@ -1,16 +1,23 @@
+# LP170
+* Names: "Pen, standard, without eraser"; "Pen, premium, with eraser"
+* Variants: LP-170-0K / LP-170 (No eraser, Black); LP-170G (No eraser, Green); LP-170E-0K / LP-170E (Eraser, Black); LP-170E-0W (Eraser, White); LP-170E-0P (Eraser, Pink); LP-170ES (Eraser; Silver)
+* Replacement nibs: ACK-204-01K (Black); ACK-204-01W (White)
+* Designed for: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670)
+* Compatible with: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670); Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+
 # LP161
 * Names: "Pen, For Bamboo Tablet"
 * Variants: LP-161E-0S / LP-161E (Silver, Eraser); LP-161E-0W (White, Eraser)
 * Replacement nibs: ACK20101W (Polyacetal)
 * Designed for: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661)
-* Compatible with: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+* Compatible with: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670); Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
 
 # LP160
 * Names: "Pen, For Bamboo Tablet"
 * Variants: LP-160-0K / LP-160 (Black, No eraser); LP-160E-0K / LP-160E (Black, Eraser)
 * Replacement nibs: ACK20101K (Polyacetal)
 * Designed for: 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
-* Compatible with: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+* Compatible with: 3rd-gen "Bamboo" tablets (CTL-470, CTH-470, CTH-670); Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
 
 # EC155
 * Names: Bamboo Fun Cordless Mouse
@@ -90,3 +97,6 @@ Names: Bamboo Pen
 * Replacement nibs: PSI-A011 (Polyacetal); PSI-A023 (Ink refill, black)
 * Designed for: Graphire (ET-0405)
 * Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# Sources
+* https://tablet.wacom.co.jp/products/products_option24.html (And other "products_optionXX.html" pages)
