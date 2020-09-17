@@ -1,0 +1,92 @@
+# LP161
+* Names: "Pen, For Bamboo Tablet"
+* Variants: LP-161E-0S / LP-161E (Silver, Eraser); LP-161E-0W (White, Eraser)
+* Replacement nibs: ACK20101W (Polyacetal)
+* Designed for: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661)
+* Compatible with: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+
+# LP160
+* Names: "Pen, For Bamboo Tablet"
+* Variants: LP-160-0K / LP-160 (Black, No eraser); LP-160E-0K / LP-160E (Black, Eraser)
+* Replacement nibs: ACK20101K (Polyacetal)
+* Designed for: 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+* Compatible with: Gen 2.5 "Bamboo" tablets (CTH-461, CTH-661); 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
+
+# EC155
+* Names: Bamboo Fun Cordless Mouse
+* Variants: EC-155-0K / EC155K (Black), EC-155-0W / EC155W (White); EC-155-0S / EC155S (Silver); EC-155-0P / EC155P (Pink)
+* Designed for: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP155
+* Names: Bamboo Fun Pen
+* Variants: EP-155E-0K / EP155EK (Black); EP-155E-0W / EP155EW (White); EP-155E-0S / EP155ES (Silver); EP-155E-0P / EP155P (Pink)
+* Replacement nibs: ???? (High Density Polyethylene)
+* Designed for: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP150
+Names: Bamboo Pen
+* Variants: EP-150E-0K (Black)
+* Replacement nibs: PSI-A048-01 (Polyacetal)
+* Designed for: 1st-gen "Bamboo" tablets (MTE-450)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EC140
+* Names: Graphire4 Cordless Mouse
+* Variants: EC-140-0S / EC140S (Silver); EC-140-0W / EC140W (White); EC-140-0P / EC140P (Pink); EC-140-0B / EC140B (Blue)
+* Designed for: Graphire4 (CTE-440, CTE-640)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP140
+* Names: Graphire4 Pen
+* Variants: EP-140E-0S / EP140ES (Silver); EP-140E-0W / EP140EW (White); EP-140E-0P / EP140EP (Pink); EP-140E-0B / EP140EB (Blue)
+* Replacement nibs: PSI-A007 (Polyacetal)
+* Designed for: Graphire4 (CTE-440, CTE-640)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EC130
+* Names: Graphire3 Cordless Mouse, Graphire Cordless Mouse
+* Variants: EC-130-0S (Satin Silver); EC-130-0W (Pearl White); EC-130-0M (Mica Blue); EC-130-0P (Rose Pink); EC-130-0K (Premium Black); EC-130-0T (Grey)
+* Designed for: Graphire3 (CTE-430, CTE-630)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP130
+* Names: Graphire3 Pen, Graphire Pen
+* Variants: EP-130E-0S (Satin Silver); EP-130E-0W (Pearl White); EP-130E-0M (Mica Blue); EP-130E-0P (Rose Pink); EP-130E-0K (Premium black); EP-130E-0T (Grey)
+* Replacement nibs: PSI-A007 (Polyacetal)
+* Designed for: Graphire3 (CTE-430, CTE-630, CTE-630BT)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EC120
+* Names: Graphire2 Cordless Mouse
+* Variants: EC-120-0W (White); EC-120-0V (Silver); EC-120-0H (Graphite); EC-120-0B (Sapphire Blue)
+* Designed for: Graphire2 (CTE-430, CTE-630)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP120
+* Names: Graphire2 Pen
+* Variants: EP-120E-0W (White); EP-120E-0V (Silver); EP-120E-0H (Graphite); EP-120E-0B (Sapphire Blue)
+* Replacement nibs: PSI-A007 (Polyacetal)
+* Designed for: Graphire2 (ET-0405A, ET-0507A)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EC100
+* Names: Graphire Cordless Mouse
+* Variants: EC-100 (Slate); EC-100-00 (Mint Blue); EC-100-0T-00 (Tangerine); EC-100-0S-00 (Strawberry); EC-100-0G-00 (Grape); EC-100-0B-00 (Blueberry); EC-100-0L-00 (Lime); EC-100-0H (Graphite); EC-100-1V (Silver); EC-100-1W (Snow White); EC-100-1B (Indigo Blue); EC-100-1L (Sage Green); EC-100-1S (Ruby Red)
+* Designed for: Graphire (ET-0405)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP100
+* Names: Graphire Pen
+* Variants: EP-100E (Slate); EP-100E-00 (Mint Blue); EP-100E-0T-00 (Tangerine); EP-100E-0S-00 (Strawberry); EP-100E-0G-00 (Grape); EP-100E-0B-00 (Blueberry); EP-100E-0L-00 (Lime); EP-100E-0H (Graphite); EP-100E-1V (Silver); EP-100E-1W (Snow White); EP-100E-1B (Indigo Blue); EP-100E-1L (Sage Green); EP-100E-1S (Ruby Red)
+* Replacement nibs: PSI-A007 (Polyacetal)
+* Designed for: Graphire (ET-0405)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
+
+# EP200
+* Names: Graphire Inking Pen, Graphire2 Inking Pen, Graphire3 Inking Pen
+* Variants: EP-200-00-01
+* Replacement nibs: PSI-A011 (Polyacetal); PSI-A023 (Ink refill, black)
+* Designed for: Graphire (ET-0405)
+* Compatible with: 1st-gen "Bamboo Fun" tablets (CTE-450, CTE-650), 1st-gen "Bamboo" tablets (MTE-450); Graphire4 (CTE-440, CTE-640); Graphire3 (CTE-430, CTE-630); Graphire2 (ET-0405A, ET-0507A); Graphire (ET-0405)
