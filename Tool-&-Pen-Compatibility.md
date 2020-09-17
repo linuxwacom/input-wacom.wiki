@@ -5,6 +5,7 @@ The pens in this section should be cross-compatible with third-generation "Intuo
  * 3rd-gen "Intuos" tablets: (CTL-4100, CTL-4100WL, CTL-6100, CTL-6100WL)
 
 ### LP1100
+[[/images/LP1100.jpg]]
 * **Names:**
 * **Variants:** LP-1100-0K / LP-1100 (Black, No eraser)
 * **Replacement nibs:**
@@ -16,6 +17,7 @@ The pens in this section should be cross-compatible with second-generation "Intu
  * 2nd-gen "Intuos" tablets (CTL-490, CTH-490, CTL-690, CTH-690)
 
 ### LP190
+[[/images/LP190.jpg]]
 * **Names:**
 * **Variants:** LP-190-0K / LP-190 (Black, No eraser)
 * **Replacement nibs:**
@@ -31,6 +33,7 @@ The pens in this section should be cross-compatible with first-generation "Intuo
  * 2nd-gen "Bamboo" tablets (CTL-460, CTH-460, CTH-660)
 
 ### LP180
+[[/images/LP180.jpg]]
 * **Names:**
 * **Variants:** LP-180-0S / LP-180 (Silver, No eraser); LP-180E-0S / LP-180E (Silver, Eraser)
 * **Replacement nibs:**
@@ -38,6 +41,7 @@ The pens in this section should be cross-compatible with first-generation "Intuo
 * **Compatibility:** See section header for "L-Series Tools (Gen 1)"
 
 ### LP171
+[[/images/LP171.jpg]]
 * **Names:** 
 * **Variants:** LP-171-0K (No eraser, black)
 * **Replacement nibs:** 
@@ -45,6 +49,7 @@ The pens in this section should be cross-compatible with first-generation "Intuo
 * **Compatibility:** See section header for "L-Series Tools (Gen 1)"
 
 ### LP170
+[[/images/LP170.jpg]]
 * **Names:** "Pen, standard, without eraser"; "Pen, premium, with eraser"
 * **Variants:** LP-170-0K / LP-170 (No eraser, Black); LP-170G (No eraser, Green); LP-170E-0K / LP-170E (Eraser, Black); LP-170E-0W (Eraser, White); LP-170E-0P (Eraser, Pink); LP-170ES (Eraser, Silver)
 * **Replacement nibs:** ACK-204-01K (Black); ACK-204-01W (White)
