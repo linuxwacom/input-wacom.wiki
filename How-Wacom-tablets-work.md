@@ -76,12 +76,9 @@ Any additional axes are for pad-specific features:
 The buttons exported by the Pad tool are referred to as "Express Keys" on the [http://www.wacom.com Wacom website]. The buttons can be configured to send keys with configuration tools such as [xsetwacom](https://github.com/linuxwacom/xf86-input-wacom/wiki/xsetwacom).
 
 ## Touch ##
-The touch tool is the input caused by finger touches.
+The touch tool is the input caused by finger touches. Early days touch devices supported single finger touches. Wacom also had two finger touch tablets. Touch devices that support two or more fingers are called multi-touch devices. Not all Wacom tablets support touch tool.
 
->Fixme: 
-* Is this correct?
-* What about 2FGT?}}
-The touch tool usually support x and y.
+The touch tool usually support x and y, if it only supports single touch.
 
-Not all Wacom models support a touch tool.
+Wacom multitouch devices report touch events in Protocol B format (https://www.kernel.org/doc/html/latest/input/multi-touch-protocol.html). Multitouch Linux Kernel event definition can be found at https://www.kernel.org/doc/html/latest/input/multi-touch-protocol.html#event-semantics.
 
