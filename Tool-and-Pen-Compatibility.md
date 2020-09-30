@@ -1,5 +1,82 @@
 # Professional Products
 
+## Wacom Pro Pen slim (https://estore.wacom.com/en-US/accessories/accessories-pens/wacom-pro-pen-slim-kp301e00dz.html)
+
+This pen is tilt sensitive; supports 8192 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P)
+ * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620)
+ * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
+ * Wacom Cintiq Pro 32 (DTH3220)
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H)
+ * Wacom Cintiq 16 (DTK-1660)
+ * Wacom Cintiq 22 (DTK-2260)
+
+## Wacom Pro Pen 2 (https://estore.wacom.com/en-US/accessories/accessories-pens/wacom-pro-pen-2-with-pen-case-kp504e.html)
+
+This pen is tilt sensitive; supports 8192 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P)
+ * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620)
+ * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
+ * Wacom Cintiq Pro 32 (DTH3220)
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H)
+ * Wacom Cintiq 16 (DTK-1660)
+ * Wacom Cintiq 22 (DTK-2260)
+ * DTK-1660E Interactive Pen Display for Business
+
+## Wacom Pro Pen 3D (https://estore.wacom.com/en-US/accessories/accessories-pens/wacom-pro-pen-3d-kp505.html)
+
+This pen is tilt sensitive; supports 8192 levels of pressure; has three programmable side switches for 3D creativity.  It is compatible with:
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P)
+ * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620)
+ * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
+ * Wacom Cintiq Pro 32 (DTH3220)
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H)
+ * Wacom Cintiq 16 (DTK-1660)
+ * Wacom Cintiq 22 (DTK-2260)
+
+## Wacom Art Pen (https://estore.wacom.com/en-US/accessories/accessories-pens/art-pen-kp701e2.html)
+
+This pen is rotation and tilt sensitive; supports 2048 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
+ * wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851)
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P)
+ * Wacom Cintiq 13 (DTK1301)
+ * Wacom Cintiq 22 (DTK2200, DTH2200)
+ * Wacom Cintiq 27 (DTK2700, DTH2700)
+ * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620)
+ * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
+ * Wacom Cintiq Pro 32 (DTH3220)
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620)
+ * Wacom Cintiq 16 (DTK-1660)
+ * Wacom Cintiq 22 (DTK-2260)
+
+## Wacom Grip Pen (https://estore.wacom.com/en-US/accessories/accessories-pens/intuos4-5-dtk2100-grip-pen-std-nibs-kp501e2.html)
+
+This pen is tilt sensitive; supports 2048 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
+ * Wacom Intuos Pro (PTH451, PTH651, PTH851)
+ * Wacom Intuos5
+ * Wacom Intuos4
+ * Wacom Cintiq 13HD
+ * Wacom Cintiq 22HD
+ * Wacom Cintiq 24HD
+ * Wacom Cintiq 27QHD
+ * Wacom Cintiq Companion
+ * Wacom Cintiq Companion Hybrid.
+
+## Wacom Airbrush Pen (https://estore.wacom.com/en-US/accessories/accessories-pens/wacom-airbrush-pen-kp400e2.html)
+
+This pen is tilt sensitive; supports 2048 levels of pressure; has a programmable side switch, a finger wheel and an eraser. It is compatible with:
+ * Wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851)
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P)
+ * Wacom Cintiq 13 (DTK1301)
+ * Wacom Cintiq 22 (DTK2200, DTH2200)
+ * Wacom Cintiq 27 (DTK2700, DTH2700)
+ * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620)
+ * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
+ * Wacom Cintiq Pro 32 (DTH3220)
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620)
+ * Wacom Cintiq 16 (DTK-1660)
+ * Wacom Cintiq 22 (DTK-2260)
+
 # Consumer Products
 
 ## L-Series Tools (Gen 3)
