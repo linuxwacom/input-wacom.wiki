@@ -23,7 +23,7 @@ This pen is tilt sensitive; supports 8192 levels of pressure; has two programmab
  * Wacom Cintiq 22 (DTK-2260): has tablet expresskeys
 
 ## Wacom Pro Pen 3D
-[[/images/pro_pen.jpg]]
+[[/images/pro_pen_3d.jpg.jpg]]
 This pen is tilt sensitive; supports 8192 levels of pressure; has three programmable side switches for 3D creativity. It is compatible with:
  * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
