@@ -3,76 +3,76 @@
 ## Wacom Pro Pen Slim
 [[/images/pro_pen_slim.jpg]]
 This pen is tilt sensitive; supports 8192 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
- * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys, touch ring, and LEDs
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
  * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
  * Wacom Cintiq Pro 32 (DTH3220)
- * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and touch ring
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and Radial Menus
  * Wacom Cintiq 16 (DTK-1660)
  * Wacom Cintiq 22 (DTK-2260): has tablet expresskeys
 
 ## Wacom Pro Pen 2
 [[/images/pro_pen_2.jpg]]
 This pen is tilt sensitive; supports 8192 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
- * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys, touch ring, and LEDs
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
  * Wacom Cintiq Pro 24 (DTK2420, DTH2420): has touch keys
  * Wacom Cintiq Pro 32 (DTH3220): has touch keys
- * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and touch ring
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and Radial Menus
  * Wacom Cintiq 16 (DTK-1660)
  * Wacom Cintiq 22 (DTK-2260): has tablet expresskeys
 
 ## Wacom Pro Pen 3D
 [[/images/pro_pen_3d.jpg.jpg]]
 This pen is tilt sensitive; supports 8192 levels of pressure; has three programmable side switches for 3D creativity. It is compatible with:
- * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys, touch ring, and LEDs
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
  * Wacom Cintiq Pro 24 (DTK2420, DTH2420): has touch keys
  * Wacom Cintiq Pro 32 (DTH3220): has touch keys
- * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and touch ring
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620, DTHW1621H): has tablet expresskeys and Radial Menus
  * Wacom Cintiq 16 (DTK-1660)
  * Wacom Cintiq 22 (DTK-2260): has tablet expresskeys
 
 ## Wacom Art Pen
 [[/images/art_pen.jpg]]
 This pen is rotation and tilt sensitive; supports 2048 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
- * wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851): has tablet expresskeys and touch ring
- * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
- * Wacom Cintiq 13 (DTK1301): has tablet expresskeys and touch ring
+ * wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851): has tablet expresskeys, touch ring, and LEDs
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys, touch ring, and LEDs
+ * Wacom Cintiq 13 (DTK1301): has tablet expresskeys and radial menus
  * Wacom Cintiq 22 (DTK2200, DTH2200): has tablet expresskeys
  * Wacom Cintiq 27 (DTK2700, DTH2700)
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
  * Wacom Cintiq Pro 24 (DTK2420, DTH2420): has touch keys
  * Wacom Cintiq Pro 32 (DTH3220): has touch keys
- * Wacom MobileStudio Pro (DTHW1320, DTHW1620): has tablet expresskeys and touch ring
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620): has tablet expresskeys and radial menus
  * Wacom Cintiq 16 (DTK-1660)
  * Wacom Cintiq 22 (DTK-2260): has tablet expresskeys
 
 ## Wacom Grip Pen
 [[/images/grip_pen.jpg]]
 This pen is tilt sensitive; supports 2048 levels of pressure; has two programmable side switches and an eraser. It is compatible with:
- * Wacom Intuos Pro (PTH451, PTH651, PTH851): has tablet expresskeys and touch ring
- * Wacom Intuos5: has tablet expresskeys and touch ring
- * Wacom Intuos4: has tablet expresskeys, touch ring, and leds
- * Wacom Cintiq 13HD: has tablet expresskeys and touch ring
+ * Wacom Intuos Pro (PTH451, PTH651, PTH851): has tablet expresskeys, touch ring, and LEDs
+ * Wacom Intuos5: has tablet expresskeys, touch ring, and LEDs
+ * Wacom Intuos4: has tablet expresskeys, touch ring, OLEDs, and LEDs
+ * Wacom Cintiq 13HD: has tablet expresskeys and radial menus
  * Wacom Cintiq 22HD: has tablet expresskeys
  * Wacom Cintiq 24HD: has touch keys
  * Wacom Cintiq 27QHD
- * Wacom Cintiq Companion: has tablet expresskeys and touch ring
- * Wacom Cintiq Companion Hybrid: has tablet expresskeys and touch ring
+ * Wacom Cintiq Companion: has tablet expresskeys and radial menus
+ * Wacom Cintiq Companion Hybrid: has tablet expresskeys and radial menus
 
 ## Wacom Airbrush Pen
 [[/images/airbrush_pen.jpg]]
 This pen is tilt sensitive; supports 2048 levels of pressure; has a programmable side switch, a finger wheel and an eraser. It is compatible with:
- * Wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851): has tablet expresskeys and touch ring
- * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys and touch ring
- * Wacom Cintiq 13 (DTK1301): has tablet expresskeys and touch ring
+ * Wacom Intuos Pro (PTH451, PTH651, PTH651SE, PTH851): has tablet expresskeys, touch ring, and LEDs
+ * Wacom Intuos Pro (PTH660, PTH660P, PTH860, PTH860P): has tablet expresskeys, touch ring, and LEDs
+ * Wacom Cintiq 13 (DTK1301): has tablet expresskeys and radial menus
  * Wacom Cintiq 22 (DTK2200, DTH2200): has tablet expresskeys
  * Wacom Cintiq 27 (DTK2700, DTH2700)
  * Wacom Cintiq Pro 13&16 (DTH1320, DTH1620): has touch keys
  * Wacom Cintiq Pro 24 (DTK2420, DTH2420)
  * Wacom Cintiq Pro 32 (DTH3220)
- * Wacom MobileStudio Pro (DTHW1320, DTHW1620): has tablet expresskeys and touch ring
+ * Wacom MobileStudio Pro (DTHW1320, DTHW1620): has tablet expresskeys and radial menus
 
 # Consumer Products
 
