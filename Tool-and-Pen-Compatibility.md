@@ -111,7 +111,7 @@ The pens in this section should be cross-compatible with first-generation "Intuo
 ### LP180
 [[/images/LP180.jpg]]
 * **Names:**
-* **Variants:** LP-180-0S / LP-180 (Silver, No eraser); LP-180E-0S / LP-180E (Silver, Eraser)
+* **Variants:** LP-180-0S / LP-180 (Silver, No eraser); LP-180E-0S / LP-180E (Silver, Eraser); ???? (Red, Eraser)
 * **Replacement nibs:**
 * **Designed for:** 1st-gen "Intuos" tablets (CTL-480, CTH-480, CTL-680, CTH-680)
 * **Compatibility:** See section header for "L-Series Tools (Gen 1)"
