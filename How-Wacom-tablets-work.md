@@ -1,4 +1,4 @@
-Wacom tablets are available in serial and USB configurations. They are also sold as embedded products in certain tablet PC's. I will cover all three types, but the serial case is the most straightforward, so we'll start there.
+Wacom tablets are mainly available in USB configuration now. They are also sold as embedded products in certain tablet PC's in i2c and serial configurations. We will cover all three types.
 
 # Tablet types #
 ## USB Tablets ##
@@ -7,7 +7,7 @@ Initially at least, the USB Wacom tablet is an HID compliant device, and when fi
 
 The first thing that the driver does is register itself with the USB subsystem and wait for work to do. When the user plugs the device in, or the device is first detected, the USB subsystem shops the vendor and device identifier around, checking it against different drivers. The Wacom driver takes responsibility for the tablet and then notifies the event system that it will be providing data. It then asks the tablet to switch from HID-compliant mode to "mode 2", a wacom-specific protocol which allows for values like pressure, Z rotation, and tilt. As information arrives, the Wacom driver dutifully converts the data into real-world values and hands it on to the event system.
 
-From here, any usermode application can get access to the event data by opening /dev/input/event0. A stream of events including mouse movements, clicks, and proximity updates can be read from the device. Similar to the serial case, the [Wacom X Driver](https://github.com/linuxwacom/xf86-input-wacom) has the ability to read this device, and performs filtering on the data before converting the Linux input events into X input events.
+From here, any user mode application can get access to the event data by opening /dev/input/event0. A stream of events including mouse movements, clicks, and proximity updates can be read from the device. Similar to the serial case, the [Wacom X Driver](https://github.com/linuxwacom/xf86-input-wacom) has the ability to read this device, and performs filtering on the data before converting the Linux input events into X input events.
 
 By breaking the responsibility for the data into three distinct levels, the kernel code remains simple and robust, the applications generalized, and the fancy features commonly accessible to all GUI applications in the X window system itself. This document walks down the entire data path from the USB kernel driver to the gimp application.
 
