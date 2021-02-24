@@ -223,7 +223,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03ac| DTH-W1620| MobileStudio Pro 16| touch sensor| 4.10| 2.6.32| 1.2? |
 | 056a:4001|||| 3.8| 2.6.30*|
 | 056a:4004|||| 3.16| 2.6.30*| 0.10 |
-| 056a:4800|| HP EliteBook x360 G3 | | 3.17 | 3.17 | 0.15 |
+| 056a:4800||| | 3.17 | 3.17 | 0.15 |
 | 056a:4807|| Dell Latitude 11 5175 | | 3.17 | 3.17 | 0.31 |
 | 056a:4809|| Dell Venue 8 Pro 5855 | | 3.17 | 3.17 | 0.26 |
 | 056a:4814|| HP Elite x2 1012 G1 | | 3.17 | 3.17 | 0.25 |
