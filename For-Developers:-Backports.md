@@ -116,7 +116,12 @@ or
 (kernel.git)~ sed -i 's!drivers/input/touchscreen!4.5!' *.patch
 ~~~
 
-Secondly, we need to edit the files to add in the "Imported" message and a new "Signed-off-by" line to the end of the commit message. When writing the "Imported" message, the first 12 characters of the commit ID (listed in full on the first line of the patch file) should be used.
+Secondly, we need to edit the files to add additional metadata that allows us to track who was responsible for the input process. After the last "Signed-off-by" line in the commit comments, add the following. The commit ID should be the first 12 characters of the commit ID upstream -- this can be found on the first line of the patch file.
+
+~~~
+[<email-address>: Imported into input-wacom repository (<commit-id>)]
+Signed-off-by: <name> <email-address>
+~~~
 
 **Step 5:** At this point the files are ready and you can attempt to import them into the input-wacom repository. Switch to the appropriate mirror branch (e.g. "for-4.6" for patches destined for the Linux 4.6 release) and then use "git am" to apply them. If an appropriate mirror branch does not yet exist, see "Creating New input-wacom Branches" below.
 
@@ -160,6 +165,10 @@ As of September 2021, input-wacom ships three driver trees: "4.5", "3.17", and "
 Whereas imports to the newest tree (4.5) are done on the "for-<release>" branches, backports to the older kernels are done on master. To begin, find all of the existing patches on the "for-<release>" branches (see above) which have not been merged into master. Our job will be to determine how, and if, to 'backport' (or replicate these changes) for the older kernels.
 
 The following types of changes will be encountered: new features, new devices, bug fixes, upstream code refactoring, and upstream code cleanup. In general, we only backport new features, new devices and bug fixes which are relevant to the older kernels. Upstream code refactoring and cleanup are considered on a case-by-case basis.
+
+When backporting patches, I generally recommend attempting to follow a process similar to importing if possible. Export the "for-<release>" version of patch, edit its commit summary to include `backport: ` at the beginning, change the file paths (e.g. from `4.5/` to `3.17/`), and add backport metadata just below the import metadata (though this time use "Backported from" instead of "Imported into" and use the commit ID of the input-wacom import commit). With some luck, the patch will apply cleanly. You can then repeat the process for the 3.7 branch (though this is unlikely to apply cleanly).
+
+A single upstream commit should result in a single "import" commit to the newest tree, and then a single "backport" commit to all other trees. You may need to squash a 3.17 and 3.7 version of the backport into a single commit after following the advice in the paragraph above.
 
 ## Some bits of knowledge about backporting ##
 
