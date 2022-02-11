@@ -1,5 +1,5 @@
 In this section we will determine which driver, if any, claims control over the tablet. There are at least two drivers that are interested:
-* (usb)hid.o which may think it is an HID device (for kernel 2.6.17 or older),
+* hid-generic.o which may take it is as an HID device (for kernel 4.12 or later, if wacom kernel driver is not present),
 * the wacom driver which should identify the tablet as its own.
 
 To see which driver is driving the tablet, issuing ''more /proc/bus/usb/devices'' should list something similar to the following:
@@ -35,12 +35,10 @@ Alternatively, ''more /proc/bus/input/devices'' gives you
 
 where, again, ''Vendor=056a'' indicates a Wacom device. ''Name="Wacom Intuos2 6x8"'' means an Intuos2 6x8 tablet reported to ''/dev/input/event3''. If there is no Wacom after ''Name='', you need to update the kernel driver.  Check if your distribution offers an updated wacom.ko through kernel module backports from upstream kernels or other distribution package.  For example Ubuntu users could try [https://launchpad.net/~doctormo/+archive/wacom-plus Martin Owens' PPA].  If no newer wacom.ko is available in your distribution use input-wacom (this repo).
 
-On older 2.6 kernel systems, unplug then replug your tablet after issuing tail -f /var/log/messages, you should see a flurry of activity. The exact output depends a lot on your particular kernel and distribution.
-
-    This is Suse 10.2 (2.6.25.20-0.7):
+Issuing tail -f /var/log/messages, then unplug and replug your table; Or unplug and replug your table then issuing dmesg, you should see a flurry of activity. The exact output depends a lot on your particular kernel and distribution.
 
 <pre>
-    [jej@ayukawa usb]# tail /var/log/messages
+    [jej@ayukawa usb]# tail -f /var/log/messages
     usb 2-2: USB disconnect, address 2
     usb 2-2: new full speed USB device using uhci_hcd and address 3
     usb 2-2: configuration #1 chosen from 1 choice
