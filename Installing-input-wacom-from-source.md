@@ -1,6 +1,6 @@
-The **input-wacom** driver is a set of loadable kernel modules which allows new tablets to be used with systems using kernels as old as Linux 2.6.30. While this gets many of the updates that are pushed to the upstream Linux kernel driver, some differences may exist. This will be particularly apparent for users of older kernels. Because of this, we recommend upgrading your kernel if possible and only installing this driver when absolutely necessary.
+The **input-wacom** driver is a set of loadable kernel modules which allows new tablets to be used with systems using kernels as old as Linux 3.7. While this gets many of the updates that are pushed to the upstream Linux kernel driver, some differences may exist. This will be particularly apparent for users of older kernels. Because of this, we recommend upgrading your kernel if possible and only installing this driver when absolutely necessary.
 
-This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Kernel-Drivers]]. The former is used for the vast majority of tablets (USB-attached for 2.6.30 - 3.16; USB/Bluetooth/I2C-attached for 3.17+), while the latter is used for older tablet PCs whose digitizers are connected via an internal serial interface. The [[hid-wacom.ko and wacom_i2c.ko|Kernel-Drivers]] modules (legacy modules for Bluetooth and I2C tablets, respectively) are ''not'' included with this driver.
+This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Kernel-Drivers]]. The former is used for the vast majority of tablets (USB-attached for 3.7 - 3.16; USB/Bluetooth/I2C-attached for 3.17+), while the latter is used for older tablet PCs whose digitizers are connected via an internal serial interface. The [[hid-wacom.ko and wacom_i2c.ko|Kernel-Drivers]] modules (legacy modules for Bluetooth and I2C tablets, respectively) are ''not'' included with this driver.
 
 ## Installation ##
 ### Prerequisites ###
@@ -36,7 +36,7 @@ If your system requires kernel modules to be signed to satisfy secure boot requi
 
 
 ### Module Loading ###
-The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command with a tablet connected. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.38.0" indicates that version 0.38.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
+The updated driver should automatically load after rebooting the system. You can verify the version number of the loaded kernel module by running the following command with a tablet connected. Version numbers like "v2.00" indicate that the stock kernel module is still in use. A version number like "v2.00-0.48.0" indicates that version 0.48.0 of the input-wacom driver is loaded. Consult the "Troubleshooting" section below if the version number does not match what you expect.
 
 ```sh
 grep "" /sys/module/wacom*/version
