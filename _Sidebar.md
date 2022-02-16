@@ -16,10 +16,11 @@
   * [[Capturing a HID Recording]]
 * **Contributing**
   * [[submit a bug]]
-  * [[Using Git|For Developers: Using Git]]
-  * [[Development Process|For Developers: input wacom development process]]
-  * [[Making Backports|For Developers: Backports]]
-  * [[Making Releases|For Developers: Making input-wacom releases]]
+  * [[For Developers: Using Git]]
+  * [[For Developers: input wacom development process]]
+  * [[For Developers: Backports]]
+  * [[For Developers: Submitting patches]]
+  * [[For Developers: Making input-wacom releases]]
 
 # Support
 * [[Mailing lists and support]]
