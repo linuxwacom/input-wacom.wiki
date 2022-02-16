@@ -9,7 +9,7 @@ $ git clone https://github.com/linuxwacom/input-wacom.git
 $ cd input-wacom
 ~~~
 
-Please see our guide for [[writing commit messages|For Developers: Commit Messages]] when making changes. Also review [[installing input wacom from source]] for info on how to build and install the driver.
+Please see our guide for [[submitting patches|For Developers: Submitting Patches]]. Also review [[installing input wacom from source]] for info on how to build and install the driver.
 
 ### Submitting Upstream ###
 We try to keep the 4.5 and 3.17 drivers as close to upstream as possible. Therefore, patches to input-wacom which touch the 4.5/3.17 folders must be accepted to the Linux kernel first.
