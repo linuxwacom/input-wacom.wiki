@@ -19,7 +19,8 @@
   * [[For Developers: Using Git]]
   * [[For Developers: input wacom development process]]
   * [[For Developers: Backports]]
-  * [[For Developers: Submitting patches]]
+  * [[For Developers: Unit Testing]]
+  * [[For Developers: Submitting Patches]]
   * [[For Developers: Making Releases]]
 
 # Support
