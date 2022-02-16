@@ -20,7 +20,7 @@
   * [[For Developers: input wacom development process]]
   * [[For Developers: Backports]]
   * [[For Developers: Submitting patches]]
-  * [[For Developers: Making input-wacom releases]]
+  * [[For Developers: Making Releases]]
 
 # Support
 * [[Mailing lists and support]]
