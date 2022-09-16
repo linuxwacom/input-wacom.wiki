@@ -163,6 +163,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03b3| DTH167 | Cintiq Pro 16| touch sensor| 4.11| 3.7| 1.13 |
 | 056a:03c5| CTL-4100WL| Intuos BT S| **[FW ISSUE](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 3.7| 1.13 |
 | 056a:03c7| CTL-6100WL| Intuos BT M| **[FW ISSUE](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 3.7| 1.13 |
+| 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
@@ -179,11 +180,12 @@ Basic information on the format of model numbers can be found in the [[model num
 |056a:00bd| PTK-540WL| Intuos4 Wireless|| 2.6.35| 3.17| 0.5 |
 |056a:0360| PTH-660| Intuos Pro medium| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 0.26 |
 |056a:0361| PTH-860| Intuos Pro large| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 0.26 |
-| 056a:0377| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
-| 056a:0379| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
+|056a:0377| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
+|056a:0379| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
 |056a:0393| PTH-460| Intuos Pro small| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 0.43 |
-| 056a:03c6| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
-| 056a:03c8| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
+|056a:03c6| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
+|056a:03c8| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
+|056a:03dd| PTH-460| Intuos Pro small| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 2.5 |
 ## Tablet PCs
 
 | ID| Model Number(s)| Model Name(s)| Note| Linux| input-wacom | libwacom|
