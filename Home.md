@@ -13,8 +13,5 @@ Please see the sidebar for other topics, and see the Wacom X Driver, and libwaco
 
 input-wacom contains the downstream and backport versions of the Linux Kernel Wacom driver. Please see the [[development process page | https://github.com/linuxwacom/input-wacom/wiki/For-Developers:-input-wacom-development-process]]. Also, please note the topics beginning with "For Developers" in the sidebar.
 
-### Sourceforge ###
-This project was formerly hosted on Sourceforge, for historical information you may want to check the [Sourceforge wiki archive](https://github.com/jigpu/linuxwacom-wiki-archive/tree/master/wiki). 
-
 ### About the Linux Wacom Project ###
 **The Linux Wacom Project** manages the drivers, libraries, and documentation for configuring and running Wacom tablets under the Linux operating system. Our drivers are included in most major distributions and provide out-of-the box support for a wide variety of Wacom tablets and TabletPCs. The project consist of a  the X driver and libwacom.
