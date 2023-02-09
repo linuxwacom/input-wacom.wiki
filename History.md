@@ -7,3 +7,7 @@ However, some (mainly enterprise) users need to run specific kernels or X server
 
 
 Some more information is available here: http://who-t.blogspot.com/2010/09/wacom-support-in-linux.html
+
+### Sourceforge ###
+
+This project was formerly hosted on Sourceforge. It was moved to Github in 2017. For historical information you may want to check the [Sourceforge wiki archive](https://github.com/jigpu/linuxwacom-wiki-archive/tree/master/wiki). 
