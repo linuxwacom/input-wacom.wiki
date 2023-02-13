@@ -22,9 +22,6 @@
   * [[For Developers: Submitting Patches]]
   * [[For Developers: Making Releases]]
 
-# Support
-* [[Mailing lists and support]]
-
 # References
 * [[Device IDs]]
 * [[Tool and Pen Compatibility]]
