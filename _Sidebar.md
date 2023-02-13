@@ -27,12 +27,12 @@
 * [[Tool and Pen Compatibility]]
 * [[FAQ]]
 * [[History]]
-* [[Kernel drivers]]
 
 # Advanced
 * [[Kernel tablet events|Kernel Input Event Overview]]
 * [[Kernel Datastream Example]]
 * [[Wacom Protocols]]
+* [[Kernel drivers]]
 * [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
 * [[How Wacom tablets work]]
 
