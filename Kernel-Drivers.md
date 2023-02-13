@@ -1,4 +1,4 @@
-Last Edit February 2012
+Last Updated February 2012, this information may still be useful if you have an older or built-in device. At this point, most users with a stand-alone Wacom device will be using a USB or Bluetooth connection.
 
 There exist a number of different kernel drivers that work with Wacom hardware.
 
