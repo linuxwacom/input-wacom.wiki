@@ -31,9 +31,9 @@
 # Advanced
 * [[Kernel tablet events|Kernel Input Event Overview]]
 * [[Kernel Datastream Example]]
-* [[Wacom Protocols]]
-* [[ISDv4 Protocol|For Developers: ISDV4 Protocol]]
 * [[How Wacom tablets work]]
+* [[Wacom Protocols]]
+* [[[ISDv4 Protocol|For Developers: ISDV4 Protocol]]]
 
 # Miscellaneous
 * [[Notes on the Driver|For Developers: Notes on the driver]]
