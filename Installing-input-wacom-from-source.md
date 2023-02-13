@@ -57,7 +57,7 @@ Upgrading the X driver might also be necessary. Please see the instructions for 
 See [[For-Developers:-Submitting-Patches]]
 
 ## Troubleshooting ##
-If the kernel driver does not seem to load after a reboot, please try running the following commands. This will force the kernel to reload the modules from the disk, which may be necessary if an old version is cached in your distribution's initramfs. If you experience this issue, please contact the linuxwacom developers.
+If the kernel driver does not seem to load after a reboot, please try running the following commands. This will force the kernel to reload the modules from the disk, which may be necessary if an old version is cached in your distribution's initramfs. 
 
 ```sh
 sudo rmmod wacom
