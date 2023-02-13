@@ -3,7 +3,7 @@ Developers may as you to create a recording of the HID events sent by your devic
 To capture a HID recording:
 
 1. Clone the hid-tools repository: `git clone https://gitlab.freedesktop.org/libevdev/hid-tools`
-2. Install the "python-parse" or "python3-parse" through your distro's package manager
+2. Install the "python-parse" or "python3-parse" package through your distro's package manager
 3. From inside the hid-tools directory, run `sudo ./hid-recorder` and then press **CTRL+C** rather than selecting any single device
 4. Note the paths of any Wacom devices listed (e.g. `/dev/hidraw3` and `/dev/hidraw4`)
 5. Run `sudo ./hid-recorder PATH1 PATH2 [...etc...] | tee recording.log`. You should see a bunch of data printed to the screen; all this data describes the HID device(s) and their report formats
