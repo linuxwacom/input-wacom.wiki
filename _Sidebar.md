@@ -1,9 +1,8 @@
 # Guides
 * [[Installing input-wacom from source]]
-* **Tablet Operation**
+* **Tips & Tricks**
   * [[ExpressKey Remote]]
   * [[Touch Arbitration for USB Tablets]]
-* **Tips & Tricks**
   * [[Display Settings (Brightness, Contrast, etc.)]]
   * [[Fixed device files with udev]]
   * [[Secure Boot]]
