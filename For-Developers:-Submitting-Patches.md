@@ -1,3 +1,7 @@
+Almost all changes to the latest branch will need to be accepted upstream first, so make sure to consider the appropriate repo for your changes before beginning work on your patch. 
+
+### Requirements ###
+
 A patchset that is suitable for merging has to meet a number of formal requirements:
 
 * Each commit in the patchset **must** have a [[well-formatted and meaningful commit message|For Developers: Commit Messages]].
