@@ -28,7 +28,7 @@ If you want to work on a branch other than the default ''master'' branch, use
 This will create a local branch ''branchname'' and set it up to track the origin's branch of the same name. Note that if you are working with branches, we really encourage you to get familiar with git first.
 
 ### Create a fork
-If you know you will be creating a pull request, you can start by creating your own fork of input-wacom on github, and begin your work on your own fork.
+If you know you will be creating a pull request, you can start by creating your own fork of input-wacom on github, and begin your work on your own fork. See [Pull Requests](https://github.com/linuxwacom/input-wacom/wiki/For-Developers%3A-Submitting-Patches#pull-requests).
 
 ## Hacking the code ##
 During hacking, the two commands you will most likely need are ''diff'' and ''checkout'':
