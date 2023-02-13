@@ -51,6 +51,8 @@ Recently, several Tablet PC's that used to use serial ISDV4 links are now using 
 
 See the [USB Protocol](https://github.com/jigpu/linuxwacom-wiki-archive/blob/master/wiki/USB_Protocol.md) page for further information.
 
+## Protocols by driver names ##
+
 Last Updated February 2012, this information may still be useful if you have an older or built-in device. At this point, most users with a stand-alone Wacom device will be using a USB or Bluetooth connection.
 
 There exist a number of different kernel drivers that work with Wacom hardware.
