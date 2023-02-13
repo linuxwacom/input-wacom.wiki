@@ -36,5 +36,5 @@
 * [[Additional ISDv4 Protocol Details|For Developers: ISDV4 Protocol]]
 
 # Miscellaneous
-* [[Notes on the Driver|Notes on in range]]
+* [[Notes on in range]]
 * [[Issue: Newer Wacom Devices on Centos 7.4  and RHEL 7.4]]
