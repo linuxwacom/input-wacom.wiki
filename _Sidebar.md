@@ -1,12 +1,12 @@
 # Guides
 * [[Installing input-wacom from source]]
 * **Tips & Tricks**
-  * [[ExpressKey Remote]]
   * [[Touch Arbitration for USB Tablets]]
   * [[Display Settings (Brightness, Contrast, etc.)]]
-  * [[Fixed device files with udev]]
-  * [[Secure Boot]]
   * [[sysfs: Serial number and firmware version from Linux]]
+  * [[Fixed device files with udev]]
+  * [[ExpressKey Remote]]
+  * [[Secure Boot]]
 * **Debugging**
   * [[Common Issues]]
   * [[Testing Tablet Detection]]
