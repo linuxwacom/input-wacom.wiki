@@ -8,7 +8,7 @@ The '''evemu-record''' tool can be used to capture input events from the kernel 
 | Distro Specific Commands |
 | ------ |
 | Fedora, Red Hat, Mageia | 
-| <code>$ sudo -s 'yum makecache && yum install evemu'</code> | 
+| <code>$ sudo dnf makecache && sudo dnf install evemu</code> | 
 | Ubuntu, Mint, Debian | 
 | <code>$ sudo apt-get update && sudo apt-get install evemu-tools</code> |
 | SUSE |
