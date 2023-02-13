@@ -3,13 +3,14 @@ Developers may as you to create a recording of the HID events sent by your devic
 To capture a HID recording:
 
 1. Clone the hid-tools repository: `git clone https://gitlab.freedesktop.org/libevdev/hid-tools`
-2. From inside the hid-tools directory, run `sudo ./hid-recorder` and then press **CTRL+C** rather than selecting any single device
-3. Note the paths of any Wacom devices listed (e.g. `/dev/hidraw3` and `/dev/hidraw4`)
-4. Run `sudo ./hid-recorder PATH1 PATH2 [...etc...] | tee recording.log`. You should see a bunch of data printed to the screen; all this data describes the HID device(s) and their report formats
-5. Perform the specific actions requested by the developer. This may be e.g. touching the screen a certain number of times, tapping the screen with a specific pen button held, or pressing various ExpressKyes.
-6. When all actions have been completed, press **CTRL+C** to stop the recording
-7. Run `gzip recording.log` to compress the logfile prior to upload
-8. Attach the `recording.log.gz` file to your issue for analysis
+2. Install the "python-parse" or "python3-parse" through your distro's package manager
+3. From inside the hid-tools directory, run `sudo ./hid-recorder` and then press **CTRL+C** rather than selecting any single device
+4. Note the paths of any Wacom devices listed (e.g. `/dev/hidraw3` and `/dev/hidraw4`)
+5. Run `sudo ./hid-recorder PATH1 PATH2 [...etc...] | tee recording.log`. You should see a bunch of data printed to the screen; all this data describes the HID device(s) and their report formats
+6. Perform the specific actions requested by the developer. This may be e.g. touching the screen a certain number of times, tapping the screen with a specific pen button held, or pressing various ExpressKyes.
+7. When all actions have been completed, press **CTRL+C** to stop the recording
+8. Run `gzip recording.log` to compress the logfile prior to upload
+9. Attach the `recording.log.gz` file to your issue for analysis
 
 ## Example
 ~~~
