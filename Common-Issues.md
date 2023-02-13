@@ -1,3 +1,4 @@
+# Common Tablet PC Issues
 ## A low battery is reported when I bring my tablet PC pen into proximity
 **Symptoms:**
 * When I bring my tablet PC pen into proximity, a low-battery warning often appears
@@ -29,7 +30,7 @@ At the moment there is no way to get the Bluetooth button on the eraser end of y
 
 ## The upper button on the side of my pen does nothing
 **Symptoms:**
-* Nothing seems to happen when you press the top button on the pen and you have a tablet PC
+* Nothing seems to happen when you press the top button on the tablet PC pen 
 
 **Causes:**
 * Most tablet PC pens are configured to have the upper button enable eraser functionality. Unless you are inside an application like GIMP or Krita which treats the eraser differently, pressing the button will not appear to do anything. You must hold the button as long as you want to eraser inside these applications.
@@ -37,7 +38,7 @@ At the moment there is no way to get the Bluetooth button on the eraser end of y
 **Solutions:**
 * If you would prefer the upper button to perform a right-click, a partial workaround is to use xsetwacom to change its behavior. If you run `xsetwacom set <eraser> button 1 3`, you should be able to right-click by holding the button and tapping the screen. It is not possible at this time to trigger a right-click only by pressing the button.
 
-
+# Common Wacom branded Display and Opaque Tablet Issues 
 ## The bottom button of my pen does nothing
 **Symptoms:**
 * Nothing seems to happen when you press the lower button on the side of your pen
