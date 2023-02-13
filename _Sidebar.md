@@ -33,7 +33,7 @@
 * [[Kernel Datastream Example]]
 * [[How Wacom tablets work]]
 * [[Wacom Protocols]]
-* [[More ISDv4 Protocol Details|For Developers: ISDV4 Protocol]]
+* [[Additional ISDv4 Protocol Details|For Developers: ISDV4 Protocol]]
 
 # Miscellaneous
 * [[Notes on the Driver|For Developers: Notes on the driver]]
