@@ -4,7 +4,9 @@ The **input-wacom** driver is a Linux kernel driver which provides up-to-date ha
 Most users will not need to install this driver. Your distribution will have already installed a version of this driver which is compatible with most Wacom devices. If necessary, however, the driver can be installed by following our [[installation guide|Installing input wacom from source]].
 
 ### Bugs ###
-To submit a bug, create an [issue](https://github.com/linuxwacom/input-wacom/issues) on Github.
+To submit a bug, create an [issue](https://github.com/linuxwacom/input-wacom/issues) on Github. Though it is not necessary to begin, you may wish to gather information about your system with the sysinfo script:
+
+<code> bash <(curl -s https://raw.githubusercontent.com/linuxwacom/wacom-hid-descriptors/master/scripts/sysinfo.sh)</code>
 
 ### Wiki Navigation ###
 Please see the sidebar for other topics, and see the Wacom X Driver, and libwacom for issues associated with those projects. There is also a small [[FAQ]] which we hope will grow over time.
