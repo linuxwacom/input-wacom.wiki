@@ -264,6 +264,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:50fd|| Lenovo Yoga 720|| 3.17 | 3.17 | 0.31 |
 | 056a:5110|| Lenovo Yoga 920|| 3.17 | 3.17 | 0.28 |
 | 056a:5146|| Lenovo ThinkPad X1 Yoga 3rd || 3.17 | 3.17 | 0.30 |
+| 056a:51f6|| Lenovo ThinkPad L13 Yoga 2nd AMD|| | | |
 | 17ef:6004|||| 2.6.38 | 2.6.30|
 | 2d1f:0012|| Acer Spin 11 CP311 || ? | N/A |
 | FUJ02E9||||||
