@@ -271,7 +271,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | FUJ02E5||||||
 | FUJ02E7||||||
 | PNP0501||||||
-| WACF004||||||
+| WACF004|| Lenovo Thinkpad X61t (probably more) | Penabled ? | 2.6.? ||
 | WACF008||||||
 | WACF009||||||
 | WACF00A||||||
