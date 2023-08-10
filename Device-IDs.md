@@ -8,10 +8,10 @@ Basic information on the format of model numbers can be found in the [[model num
 
 | Device ID| Model Number| Model Name| Notes| Linux| input-wacom| libwacom|
 |-|-|-|-|-|-|-|
-| 0531:0100| CTC4110WL| Wacom One Pen tablet small| | | |
-| 0531:0102| CTC6110WL| Wacom One Pen tablet medium| | | |
-| 0531:0104| CTC4110WL| Wacom One Pen tablet small| | | |
-| 0531:0105| CTC6110WL| Wacom One Pen tablet medium| | | |
+| 0531:0100| CTC4110WL| Wacom One Pen tablet small| PC Mode | | |
+| 0531:0102| CTC6110WL| Wacom One Pen tablet medium| PC Mode | | |
+| 0531:0104| CTC4110WL| Wacom One Pen tablet small| Android Mode | | |
+| 0531:0105| CTC6110WL| Wacom One Pen tablet medium| Android Mode | | |
 | 056a:0003| PTU-600| Cintiq Partner| | 2.6.22| 2.6.30|
 | 056a:0010| ET-0405| Graphire| | 2.6.22| 2.6.30| 0.25 |
 | 056a:0011| ET-0405A| Graphire2 (4x5)| | 2.6.22| 2.6.30| 0.28 |
