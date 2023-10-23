@@ -166,13 +166,15 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03b2| DTH167 | Cintiq Pro 16| pen sensor| 4.11| 3.7| 1.13 |
 | 056a:03b3| DTH167 | Cintiq Pro 16| touch sensor| 4.11| 3.7| 1.13 |
 | 056a:03C0| DTH271 | Cintiq Pro 27| pen/touch sensor| 5.19| 3.7| 2.5 |
+| 056a:03C4| DTH172 | Cintiq Pro 17| pen/touch sensor| 5.19| 3.17| 2.9.0 |
 | 056a:03c5| CTL-4100WL| Intuos BT S| **[FW ISSUE](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 3.7| 1.13 |
 | 056a:03c7| CTL-6100WL| Intuos BT M| **[FW ISSUE](https://github.com/linuxwacom/xf86-input-wacom/wiki/Known-Issues#android-misdetect)** 3rd-generation (USB interface)| 4.10| 3.7| 1.13 |
 | 056a:03cb| DTH134| Wacom One 13|pen/touch sensor| 4.11| 3.17| 2.8 |
 | 056a:03ce| DTC121| Wacom One 12|pen sensor| 4.11| 3.17| 2.8 |
+| 056a:03d0| DTH271 | Cintiq Pro 22| pen/touch sensor| 5.19| 3.17| 2.9.0 |
+| 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
 | 056a:03ec| DTH134| DTH134|pen/touch sensor| 4.11| 3.17| 2.8 |
 | 056a:03ed| DTC121| DTC121|pen sensor| 4.11| 3.17| 2.8 |
-| 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
