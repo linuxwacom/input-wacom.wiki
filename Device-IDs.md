@@ -175,7 +175,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
 | 056a:03ec| DTH134| DTH134|pen/touch sensor| 4.11| 3.17| 2.9 |
 | 056a:03ed| DTC121| DTC121|pen sensor| 4.11| 3.17| 2.9 |
-| 056a:03F0| DTC135K0C| DTH135K0C|pen/touch sensor|6.8| 4.5||
+| 056a:03F0| DTC135K0C|Movink|pen/touch sensor|6.8| 4.5||
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
