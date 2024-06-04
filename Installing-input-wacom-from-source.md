@@ -1,6 +1,6 @@
-The **input-wacom** driver is a set of loadable kernel modules which allows new tablets to be used with systems using kernels as old as Linux 3.7. While this gets many of the updates that are pushed to the upstream Linux kernel driver, some differences may exist. This will be particularly apparent for users of older kernels. Because of this, we recommend upgrading your kernel if possible and only installing this driver when absolutely necessary.
+The **input-wacom** driver is a set of loadable kernel modules which allows new tablets to be used with systems using kernels as old as Linux 3.17. While this gets many of the updates that are pushed to the upstream Linux kernel driver, some differences may exist. This will be particularly apparent for users of older kernels. Because of this, we recommend upgrading your kernel if possible and only installing this driver when absolutely necessary.
 
-This driver builds two separate kernel modules: [[wacom.ko and wacom_w8001.ko|Kernel-Drivers]]. The former is used for the vast majority of tablets (USB-attached for 3.7 - 3.16; USB/Bluetooth/I2C-attached for 3.17+), while the latter is used for older tablet PCs whose digitizers are connected via an internal serial interface. The [[hid-wacom.ko and wacom_i2c.ko|Kernel-Drivers]] modules (legacy modules for Bluetooth and I2C tablets, respectively) are ''not'' included with this driver.
+This driver builds three separate kernel modules: wacom.ko, wacom_i2c.ko, and wacom_w8001.ko|Kernel-Drivers. The first one is used for the vast majority of tablets (USB/Bluetooth/I2C-attached for 3.17+), while the latter two are used for older tablet PCs whose digitizers are connected via i2c or an internal serial interface. The hid-wacom.ko|Kernel-Drivers modules (legacy modules for Bluetooth tablets) are ''not'' included with this driver.
 
 ## Installation ##
 ### Prerequisites ###
@@ -61,7 +61,5 @@ If the kernel driver does not seem to load after a reboot, please try running th
 
 ```sh
 sudo rmmod wacom
-sudo rmmod wacom_w8001
 sudo modprobe wacom
-sudo modprobe wacom_w8001
 ```
