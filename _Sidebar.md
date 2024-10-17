@@ -13,6 +13,7 @@
   * [[Analysing kernel events]]
   * [[Using git bisect]]
   * [[Capturing a HID Recording]]
+  * [[Getting Crash Dumps on Ubuntu]]
 * **Contributing**
   * [[submit a bug]]
   * [[For Developers: Using Git]]
