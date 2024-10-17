@@ -6,8 +6,8 @@ When components of the Ubuntu desktop crash, we recommend following this guide t
 
 The system will automatically try to start the retrace tool after any crash. You should see a window similar to one of the following appear after a few seconds.
 
-<app-retrace.png>
-<desktop-retrace.png>
+[[/images/app-retrace.png]]
+[[/images/system-retrace.png]]
 
 If the window never pops up, or the whole desktop crashed (which prevents the tool from being automatically started), you will need to manually run the tool:
 
@@ -19,7 +19,7 @@ If the window never pops up, or the whole desktop crashed (which prevents the to
 
 **Step 4:** Another window will pop up looking like the following. Make a note of the filename listed next to the "fully symbolic stack trace" option (e.g. `/var/crash/_usr_bin_nautilus.1000.crash` in this example).
 
-<retrace-options.png>
+[[/images/retrace-options.png]]
 
 **Step 5:** Select the "fully symbolic stack trace" option and then click "**OK**".
 
