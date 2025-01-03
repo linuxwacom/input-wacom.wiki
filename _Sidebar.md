@@ -38,4 +38,5 @@
 
 # Miscellaneous
 * [[Notes on in range]]
+* [[Disable Intuos Pro M and L Storage Interface]]
 * [[Issue: Newer Wacom Devices on Centos 7.4  and RHEL 7.4]]
