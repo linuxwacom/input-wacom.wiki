@@ -31,43 +31,73 @@ In order for the input-wacom driver to load with secure boot enabled, the system
 ## Ubuntu, Mint, Debian
 Ubuntu provides a helper tool that simplifies much of the configuration process. Use the following instructions to set up your system:
 
-1. Run `sudo update-secureboot-policy --new-key` to create a key
-  * **NOTE:** This will check to see if a key already exists and reuse it if possible.
+1. Create the mokconfig.cnf file and paste these contents into it
+~~~
+# This definition stops the following lines failing if HOME isn't
+# defined.
+HOME                    = .
+RANDFILE                = $ENV::HOME/.rnd 
+[ req ]
+distinguished_name      = req_distinguished_name
+x509_extensions         = v3
+string_mask             = utf8only
+prompt                  = no
 
-2. Run `sudo update-secureboot-policy --enroll-key` to enroll the key into the MOK database
-  * **NOTE:** If the command indicates that secure boot is not enabled, you will need to enable it first.
-  * **NOTE:** If the command indicates that no DKMS modules are installed, you will need to run `sudo mokutil --import /var/lib/shim-signed/mok/MOK.der` instead
-  * **NOTE:** If the command completes with no message, the key has already been imported. Skip to "[Compiling a Signed Module](#compiling-a-signed-module)" below.
+[ req_distinguished_name ]
+countryName             = <YOURcountrycode>
+stateOrProvinceName     = <YOURstate>
+localityName            = <YOURcity>
+0.organizationName      = <YOURorganization>
+commonName              = Secure Boot Signing Key
+emailAddress            = <YOURemail>
 
-3. Enter a temporary password at the `input password: ` prompt, and repeat it when asked.
+[ v3 ]
+subjectKeyIdentifier    = hash
+authorityKeyIdentifier  = keyid:always,issuer
+basicConstraints        = critical,CA:FALSE
+extendedKeyUsage        = codeSigning,1.3.6.1.4.1.311.10.3.6
+nsComment               = "OpenSSL Generated Certificate"
+~~~
+
+2. Run the following command to create the public and private key pair.
+~~~
+openssl req -config ./mokconfig.cnf \
+        -new -x509 -newkey rsa:2048 \
+        -nodes -days 36500 -outform DER \
+        -keyout "MOK.priv" \
+        -out "MOK.der"
+~~~
+
+3. Run `sudo mokutil --import MOK.der` to enroll the key into the MOK database.
+
+4. Enter a temporary password at the `input password: ` prompt, and repeat it when asked.
   * **NOTE:** This password will only be used once at the next reboot to ensure you are physically present. It is okay to use something simple like `password` or `12345`.
 
-4. Reboot the computer. A blue screen titled "Perform MOK management" will start instead of Linux.
+5. Reboot the computer. A blue screen titled "Perform MOK management" will start instead of Linux.
   * **NOTE:** If you do not respond within 10 seconds the computer continue the boot process and load Linux. If this happens you can simply go back to step 2.
 
-5. Select the "Enroll MOK" option, and then "Continue", and "Yes".
+6. Select the "Enroll MOK" option, and then "Continue", and "Yes".
 
-6. When asked for a password, type in the temporary password from step 3.
+7. When asked for a password, type in the temporary password from step 3.
 
-7. Select "Reboot"
+8. Select "Reboot"
 
 
 ### Fedora, SUSE, Arch Linux, etc.
 1. Run the following command to create an OpenSSL configuration file:
 ~~~
-$ cat << EOF > sboot_openssl.config
+# cat << EOF > configuration_file.config
 [ req ]
-default_bits = 2048
+default_bits = 4096
 distinguished_name = req_distinguished_name
 prompt = no
 string_mask = utf8only
 x509_extensions = myexts
-default_md = sha256
-default_days = 36500
-utf8 = yes
 
 [ req_distinguished_name ]
-CN = $(uname -n) Secure Boot Module Signature key
+O = Organization
+CN = Organization signing key
+emailAddress = E-mail address
 
 [ myexts ]
 basicConstraints=critical,CA:FALSE
@@ -76,9 +106,9 @@ subjectKeyIdentifier=hash
 authorityKeyIdentifier=keyid
 EOF
 ~~~
-2. Run `sudo openssl req -x509 -new -nodes -batch -config sboot_openssl.config -out /root/MOK.der -outform der -keyout /root/MOK.priv` to generate a keypair for secure boot.
+2. Run `openssl req -x509 -new -nodes -utf8 -sha256 -days 36500 -batch -config configuration_file.config -outform DER -out public_key.der -keyout private_key.priv` to generate a keypair for secure boot.
 
-3. Run `sudo mokutil --import /root/MOK.der` to enroll the key into the MOK database.
+3. Run `sudo mokutil --import public_key.der` to enroll the key into the MOK database.
 
 4. Enter a temporary password at the `input password: ` prompt, and repeat it when asked.
   * **NOTE:** This password will only be used once at the next reboot to ensure you are physically present. It is okay to use something simple like `password` or `12345`.
