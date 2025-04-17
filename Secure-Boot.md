@@ -31,7 +31,7 @@ In order for the input-wacom driver to load with secure boot enabled, the system
 ## Ubuntu, Mint, Debian
 Ubuntu provides a helper tool that simplifies much of the configuration process. Use the following instructions to set up your system:
 
-1. Create the mokconfig.cnf file and paste these contents into it and replace the <YOURxxxx> tags with your information
+1. Create the mokconfig.cnf file and paste these contents into it and replace the fields with YOUR on them in [ req_distinguished_name ] with your information
 ~~~
 # This definition stops the following lines failing if HOME isn't
 # defined.
