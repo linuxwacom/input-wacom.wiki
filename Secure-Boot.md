@@ -32,6 +32,7 @@ In order for the input-wacom driver to load with secure boot enabled, the system
 Ubuntu provides a helper tool that simplifies much of the configuration process. Use the following instructions to set up your system:
 
 1. Create the mokconfig.cnf file and paste these contents into it and replace the fields with YOUR on them in [ req_distinguished_name ] with your information
+  * **NOTE:** Remove <> for YOUR info. YOURcountrycode should only have 2 letters. For example, USA is not an acceptable country code. You can only use US. Please check your country code "[here](https://www.countrycode.org)".
 ~~~
 # This definition stops the following lines failing if HOME isn't
 # defined.
