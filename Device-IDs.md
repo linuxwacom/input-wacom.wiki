@@ -175,7 +175,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
 | 056a:03e6| DTK168 | Wacom Cintiq 16 | | 5.19| 4.11 | 2.16.0 |
 | 056a:03e7| DTK246 | Wacom Cintiq 24 | | 5.19| 4.11 | 2.16.0 |
-| 056a:03ee| DTK168E | Wacom DTK168E | | 5.19| 4.11 | 2.16.0 |
+| 056a:03ee| DTK168E | Wacom DTK168E  | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ef| DTK246E | Wacom DTK246E | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ec| DTH134| DTH134|pen/touch sensor| 4.11| 3.17| 2.9 |
 | 056a:03ed| DTC121| DTC121|pen sensor| 4.11| 3.17| 2.9 |
