@@ -173,14 +173,18 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03ce| DTC121| Wacom One 12|pen sensor| 4.11| 3.17| 2.8 |
 | 056a:03d0| DTH227 | Cintiq Pro 22| pen/touch sensor| 5.19| 3.17| 2.9.0 |
 | 056a:03dc| PTH-460| Intuos Pro Small|2nd-generation (USB interface)| 4.11| 3.7| 2.5 |
-
-| 056a:03e6| DTK168| Wacom Cintiq 16| | 4.11|  |   |
+| 056a:03e6| DTK168 | Wacom Cintiq 16 | | 5.19| 4.11 | 2.16.0 |
+| 056a:03e7| DTK246 | Wacom Cintiq 24 | | 5.19| 4.11 | 2.16.0 |
+| 056a:03ee| DTK168E | Wacom DTK168E | | 5.19| 4.11 | 2.16.0 |
+| 056a:03ef| DTK246E | Wacom DTK246E | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ec| DTH134| DTH134|pen/touch sensor| 4.11| 3.17| 2.9 |
 | 056a:03ed| DTC121| DTC121|pen sensor| 4.11| 3.17| 2.9 |
 | 056a:03f0| DTH135| Movink|pen/touch sensor|6.8| 4.5| 2.12.0 |
 | 056a:03f5| PTK470 | Intuos Pro Small |3rd-gen (USB interface)|6.12| 4.18| TBD |
 | 056a:03f7| PTK670 | Intuos Pro Medium |3rd-gen (USB interface)|6.12| 4.18| TBD |
 | 056a:03f9| PTK870 | Intuos Pro Marge |3rd-gen (USB interface)|6.12| 4.18| TBD |
+| 056a:03fd| DTH246 | Wacom Cintiq 24 touch | | 5.19| 4.11 | 2.16.0 |
+| 056a:03ff| DTH246E | Wacom DTH246E | | 5.19| 4.11 | 2.16.0 |
 | 056a:0401| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
 | WCOM0008||||||
 | WCOM4000||||||
