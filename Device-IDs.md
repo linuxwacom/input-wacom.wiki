@@ -182,7 +182,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03f0| DTH135| Movink|pen/touch sensor|6.8| 4.5| 2.12.0 |
 | 056a:03f5| PTK470 | Intuos Pro Small |3rd-gen (USB interface)|6.12| 4.18| TBD |
 | 056a:03f7| PTK670 | Intuos Pro Medium |3rd-gen (USB interface)|6.12| 4.18| TBD |
-| 056a:03f9| PTK870 | Intuos Pro Marge |3rd-gen (USB interface)|6.12| 4.18| TBD |
+| 056a:03f9| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
 | 056a:03fd| DTH246 | Wacom Cintiq 24 touch | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ff| DTH246E | Wacom DTH246E | | 5.19| 4.11 | 2.16.0 |
 | 056a:0401| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
