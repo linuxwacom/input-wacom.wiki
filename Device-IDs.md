@@ -186,6 +186,7 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03fd| DTH246 | Wacom Cintiq 24 touch | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ff| DTH246E | Wacom DTH246E | | 5.19| 4.11 | 2.16.0 |
 | 056a:0401| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
+| 056a:03ce| DTC141| Wacom One 14|pen sensor| 4.11| 4.18| TBD |
 | WCOM0008||||||
 | WCOM4000||||||
 | WCOM501D|||||||
