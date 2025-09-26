@@ -180,12 +180,12 @@ Basic information on the format of model numbers can be found in the [[model num
 | 056a:03ec| DTH134| DTH134|pen/touch sensor| 4.11| 3.17| 2.9 |
 | 056a:03ed| DTC121| DTC121|pen sensor| 4.11| 3.17| 2.9 |
 | 056a:03f0| DTH135| Movink|pen/touch sensor|6.8| 4.5| 2.12.0 |
-| 056a:03f5| PTK470 | Intuos Pro Small |3rd-gen (USB interface)|6.12| 4.18| TBD |
-| 056a:03f7| PTK670 | Intuos Pro Medium |3rd-gen (USB interface)|6.12| 4.18| TBD |
-| 056a:03f9| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
+| 056a:03f5| PTK470 | Intuos Pro Small |3rd-gen (USB interface)|6.12| 4.18| 2.15.0 |
+| 056a:03f7| PTK670 | Intuos Pro Medium |3rd-gen (USB interface)|6.12| 4.18| 2.15.0 |
+| 056a:03f9| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| 2.15.0 |
 | 056a:03fd| DTH246 | Wacom Cintiq 24 touch | | 5.19| 4.11 | 2.16.0 |
 | 056a:03ff| DTH246E | Wacom DTH246E | | 5.19| 4.11 | 2.16.0 |
-| 056a:0401| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| TBD |
+| 056a:0401| PTK870 | Intuos Pro Large |3rd-gen (USB interface)|6.12| 4.18| 2.15.0 |
 | 056a:03ce| DTC141| Wacom One 14|pen sensor| 4.11| 4.18| TBD |
 | WCOM0008||||||
 | WCOM4000||||||
@@ -211,9 +211,9 @@ Basic information on the format of model numbers can be found in the [[model num
 |056a:03c6| CTL-4100WL| Intuos BT S| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
 |056a:03c8| CTL-6100WL| Intuos BT M| 3rd-generation (Bluetooth interface)| 4.17| 3.17| 0.30 |
 |056a:03dd| PTH-460| Intuos Pro small| 2nd-generation (Bluetooth interface)| 4.11| 3.17| 2.5 |
-|056a:03f6| PTK470 | Intuos Pro Small |3rd-gen (Bluetooth interface)|6.12| 4.18| TBD |
-|056a:03f8| PTK670 | Intuos Pro Medium |3rd-gen (Bluetooth interface)|6.12| 4.18| TBD |
-|056a:03fa| PTK870 | Intuos Pro Large |3rd-gen (Bluetooth interface)|6.12| 4.18| TBD |
+|056a:03f6| PTK470 | Intuos Pro Small |3rd-gen (Bluetooth interface)|6.12| 4.18| 2.15.0 |
+|056a:03f8| PTK670 | Intuos Pro Medium |3rd-gen (Bluetooth interface)|6.12| 4.18| 2.15.0 |
+|056a:03fa| PTK870 | Intuos Pro Large |3rd-gen (Bluetooth interface)|6.12| 4.18| 2.15.0 |
 ## Tablet PCs
 
 | ID| Model Number(s)| Model Name(s)| Note| Linux| input-wacom | libwacom|
