@@ -75,8 +75,7 @@ These patches are now ready for submission ([[For-Developers:-Submitting-Patches
 
 ## Recommended reading ##
 * http://who-t.blogspot.com/2009/12/on-commit-messages.html A guide to writing commit messages
-* http://www.kernel.org/pub/software/scm/git/docs/v1.2.6/tutorial.html An excellent introduction to git can be found 
-* http://www.freedesktop.org/wiki/Infrastructure/git/Developers freedesktop.org's git tutorial provides the same use-cases that apply to xf86-input-wacom development.
+* https://git-scm.com/book/en/v2 A comprehensive guide to git
 
 # Advanced topics #
 The following are advanced topic for using git. Before attemping any of these, we recommend reading the [[recommended reading |For-Developers:-Using-Git#recommended-reading]] first and getting familiar with git. This section is more a quick reminder and an outline of how we handle things in the linuxwacom project than a real tutorial.
